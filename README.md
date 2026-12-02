@@ -1,5 +1,15 @@
 <a href="https://www.linkedin.com/in/nivi-I/"><img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/2a8859b9-ac1c-411d-adea-71a05a184ff4" /></a>
 
+**EV Analysis**
+<img width="1278" height="720" alt="EV Analysis" src="https://github.com/user-attachments/assets/e8eb8c11-8250-4d5f-a9df-7f7d9b3e78ac" />
+
+Cleaning Steps Used
+
+No Cleaning required
+
+Measures Used
+
+
 **Product Demand Analysis**
 <img width="1211" height="678" alt="Product Demand Analysis" src="https://github.com/user-attachments/assets/6ff36116-6b81-4aaf-99c2-a5fc77965a8c" />
 
