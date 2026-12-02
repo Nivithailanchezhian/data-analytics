@@ -1,0 +1,51 @@
+Recall_Id,Vehicle_Id,Recall_Date,Affected_Model_Year,Component,Defect_Description,Safety_Risk,Remedy,Recall_Status,Affected Units
+REC001,EV001,18-08-2022,2021,Battery Management System(BMS),Cell Voltage imbalance during fast charging cycles,Sudden loss of drive power, BMS firmware update at authorized service center,Completed,3450
+REC002,EV002,12-09-2023,2023,Brake Booster & Wiring Harness,Improper routing causing chafing near steering column,Reduced braking efficiency,Inspect and reroute wiring harness th protective sleeve,Completed,1820
+REC003,EV003,16-10-2020,2019,High-Voltage Battery Pack,Internal cell short-circuit due to folded anode tab,Increased risk of battery thermal runaway and fire,Full high-voltage battery pack replacement,Completed,25683
+REC004,EV004,14-03-2024,2022,Integrated Charging Control Unit(ICCU),Overcurrent damage to ICCU transistor halting 12V battery charging,Loss of motive power while driving,Inspect and replace ICCU and fuse:update software,In Progress,19724
+REC005,EV005,05-11-2021,2020,Thermal management Coolant Valve,Coolant valve actuator sticking under extreme temperatures,Battery overheating and reduced power output,Replace coolant control value assembly,Completed,4150
+REC006,EV006,22-06-2023,2022,Power Steering Gear Assembly,Improper torque on steering column mounting bolts,Degraded steering control,Re-torque steering column bolts and inspect rack,Completed,16890
+REC007,EV007,13-12-2023,2020,Autosteer  / ADAS Software,Insufficient driver engagement controls in Autosteer feature,Increased risk of collision during misuse,Over-the-Air(OTA) software update to enhance alerts,Completed,2031220
+REC008,EV008,19-07-2023,2019,Vehicle Control Module(VCM),Unintended acceleration when switching out of Cruise Control,Unexpected vehicle surge increasing crash risk,Reprogram Vehicle Control Module software,Completed,45200
+REC009,EV009,29-07-2022,2022,High-Voltage attery Cell Module,Cathode plate damage during cell manafacturing,Short-circuit leading to thermal event,Replace affected battery cell modules,Completed,14600
+REC010,EV010,03-05-2023,2021,Door Handle Electronics,Water ingress into door handle circuit board,Doors may unexpectedly unlock at low speeds,Replace door handles and update body control software,Completed,35324
+REC011,EV011,15-06-2023,2022,Electric Drivetrain Software,Inverter monitoring software falsely triggers fault shutdown,Sudden loss of propulsion without warning,Update electric drivetrain control unit software,Completed,7420
+REC012,EV012,10-06-2024,2024,Instrument Cluster Display,Speedometer display enters test mode at startup,Driver unable to view critical speed and warning data,Over-the-Air(OTA)infotainment software patch,Completed,71984
+REC013,EV013,14-08-2023,2022,High-Voltage Battery Contractor,Contactor relay welding under high load conditions,Inability to disconnect high-voltage power in a crash,Replace battery junction box contactor,Completed,18450
+REC014,EV014,08-04-2024,2023,Pedestrain Accustic Alert System,Eternal warning speaker volume drops below regulatory limit,Increased risk of pedestrian collision at low speeds,Update accustic vehicle alerting system firmware,Completed,3210
+REC015,EV015,23-06-2022,2022,Wheel Hub Bolts,Hub bolts may loosen during sharp turns and hard braking,Potential wheel detachment while driving,Replace hub bolts with redesigned washers and re-torque,Completed,2700
+REC016,EV016,12-04-2023,2022,12V Charging Cable Control Box,Overheating of household charging cable plug prong,Thermal damage or fire hzard at wall outlet,Replace charging cable control module,Completed,11480
+REC017,EV017,14-06-2022,2021,High-Voltage Battery Main Contactors,Overheating of main contactors during DC fast charging,Loss of motive power while in motion,Software update and replacement of HVBJB assembly,Completed,48924
+REC018,EV018,20-08-2021,2019,High-Voltage Battery Modules,Torn anode tab and folded separator in battery cells,High risk of battery fire when parked or charging,Replace defective lithium-ion battery modules,Completed,141000
+REC019,EV019,02-05-2024,2021,Front Brake Hoses,Cracks developing in front brake hoses over time,Brake fluid leak and extended stopping distance,Replace front brake hoses with updated parts,In Progress,31689
+REC020,EV020,02-10-2020,2020,Inverter Power Electronics,Faulty inverter hardware causing sudden system shutdown,Loss of  drive power at highway speeds,Replace front and rear axle inverters,Completed,2186
+REC021,EV021,07-10-2022,2022,Front Upper Control Arm Fastener,Insufficiently torqued steering knuckle fastener,Loss of steering control,Inspect and Properly torque front suspension fasteners,Completed,12212
+REC022,EV022,24-03-2023,2022,High-Voltage Coolant Heater,Internal heater element short-circuit,Loss of cabin defrosting and potential thermal issue,Replace high-voltage coolant heater unit,Completed,5515
+REC023,EV023,10-11-2023,2022,Air Suspension Compressor,Moisture accumulation causing compressor relay failure,Uneven ride height affecting handling stability,Install upgradedair dryer and replace compressor,Completed,8940
+REC024,EV024,18-07-2024,2023,ADAS Front Radar Calibration,Misalignment of front millimeter-wave radar sensor,Delayed Autonomous Emergency Braking(AEB) response,Recalibrate front radar sensor and update ADAS firmware,Completed,14250
+REC025,EV025,30-09-2022,2021,Electronic Parking Brake(EPB),Software glitch preventing parking brake engagement on inclines,Vehicle rollaway risk when parked,Reflash Electronic Stability Control(ESC)software,Completed,19640
+REC026,EV026,25-01-2024,2022,Power Liftage Strut,Premature wear in electric tailgate spindle drive,Liftgate may unexpectedly drop when open,Replace left and right power liftgate struts,Completed,15320
+REC027,EV027,11-10-2023,2022,On-Board Charger(OBC),Capacitor degradation in AC charging circuit,Interrupted home charging and blown fuse,Replace On-Board charger unit,Completed,28450
+REC028,EV028,19-04-2021,2019,Accelerator Pedal Position Sensor,Sensor signal drift due to dust intrusion,Delayed throttle response or limp-home mode activation,Replace sealed accelerator pedal assembly,Completed,34120
+REC029,EV029,04-08-2023,2021,Charging Port Lock Actuator,Actuator pin jamming during DC fast charger release,Inability to unplug charging connector,Replace charging port locking mechanism,Completed,18950
+REC030,EV030,14-12-2022,2021,Rear Axle Drive Motor Seal,Oil seepage into electric motor stator housing,Motor overheating and reduced torque,Replace drive unit oil seal and inspect stator,Completed,6740
+REC031,EV031,11-02-2025,2024,Infotainment & Rearview Camera,Software freeze deplaying rearview camera feed in reverse,Reduced rear visibility increasing backing crash risk,Deploy OTA software update v2.4.1,Completed,9820
+REC032,EV032,16-05-2024,2023,Center Display Screen,Screen goes blank due to graphics processor memory leak,Loss of speedometer and warning indicator visibility,OTA firmware update to resolve memory leak,Completed,4297
+REC033,EV033,27-05-2023,2022,Battery Pack Bottom Shield,Insufficient fastener torque on underbody skid plate,Potential detachment of battery shield on rough roads,Install reinforced bolts and torque to specification,Completed,24680
+REC034,EV034,03-04-2025,2024,Tire Pressure Monitoring System(TPMS),Incorrect loww-pressure warning threshold in ECU,Driver mot alerted to underinflated tries,Reprogram BCM tire pressure parameters,Completed,11340
+REC035,EV035,19-06-2025,2024,Range-Extender Fuel Pump Relay,Intermittent relay contact in generator control unit,Reduced battery recharging performamce in hybrid mode,Replace generator control relay,In Progress,15890
+REC036,EV036,09-05-2022,2021,Brake Light Switch,Switch contact wear causing delayed brake lamp illumination,Following drivers not warned of braking,Replace brake pedal light switch,Completed,142500
+REC037,EV037,15-11-2024,2024,Smart Parking Assist Software,Perception algorithm misjudges pillar distance in tight spaces,Minor bumper scrape risk during automated parking,OTA software update to improve ultrasonic fusion,Completed,30931
+REC038,EV038,22-03-2025,2024,DC Fast Charge Thermal Sensor,Sensor calibration error triggering premature vharging slowdown,Extended fast charging  times,Update Battery Management System(BMS) software,Completed,8450
+REC039,EV039,08-07-2021,2020,On-Board Charger Software,Software incompatibility with public AC stations,Charging session fails to initiate,Update On-Board Charger firmware,Completed,22410
+REC040,EV040,29-11-2022,2021,Infotainment Control Unit,Display rest loop disabling defroster,Reduced windshield visibility,Update infotainment software,Completed,16890
+REC041,EV041,17-03-2022,2021,Rearview Camera Processing,Camera distortion in low-light,Impaired rear visibility,Update video firmware,Completed,13240
+REC042,EV042,21-09-2021,2020,Battery Pack Frame Sealing,Incomplete seam sealer application,Potential moisture ingress,Apply structural sealant,Completed,12535
+REC043,EV043,24-06-2022,2022,Wheel Hub Bolts,Hub bolts loosening on sharp turns,Risk of wheel separation,Replace hub bolts & washers,Completed,2585
+REC044,EV044,03-12-2021,2020,Smart Brake Support(SBS),False obstacle detection on metal plates,Unintended emergency braking,Reprogram camera software,Completed,10420
+REC045,EV045,19-03-2024,2023,Integrated Charging Control Unit(ICCU),Transistor failure stopping 12V charging,Progressive loss of drive power,Replace ICCU&update software,In Progress,14890
+REC046,EV046,25-08-2023,2023,Anti-Lock Braking(ABS),Premature ABS activation on dry road,Increased stopping distance,OTA software update for EBCM,Completed,3322
+REC047,EV047,N/A,N/A,No commercial Recall,Prototype vehicle never released to retail,None(Prototype units only),Not Applicable,No Recall,0
+REC048,EV048,31-05-2023,2019,High-Voltage Battery Pack,cells overheating when charged > 80%,Risk of thermal runaway & fire,Install energy control software,In Progress,6367
+REC049,EV049,12-09-2024,2023,Active Rear Spoiler Actuator,Actuator gear stripping at high speed,Loss of aerodynamic stability,Replace rear spoiler actuator,Completed,4120
+REC050,EV050,28-10-2022,2022,Battery Enclosure Seal,Improperly cured urethane seal,Water entry & short-circuit,Reseal battery enclosure,Completed,10125

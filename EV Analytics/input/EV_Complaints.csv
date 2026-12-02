@@ -1,0 +1,51 @@
+Complaint_ID,Vehicle_ID,Model_Year,Complaint_Date,Market,Component,Issue_Type,Complaint_Description,Odometer_Km,Severity
+CMP001,EV001,2020,14-03-2024,India,Battery Management System,Range Drop,Sudden 25% drop in battery percentage below 30% SOC,42500,High
+CMP002,EV002,2022,22-07-2024,India,Infotainment system,Software Glitch,Touchscreen freezes during Android Auto navigation,28400,Low
+CMP003,EV003,2018,09-11-2023,South korea,Reduction Gear,Abnormal Noise,Metallic ticking sound from motor gearbox,68200,Medium
+CMP004,EV004,2021,18-05-2024,South korea,Charging System(ICCU),Charging Failure,AC home charging interrupts repeatedly,39100,High
+CMP005,EV005,2018,30-08-2023,China,HVAC / AC system,Cooling Failure,AC blows warm air during peak summer traffic,74600,Medium
+CMP006,EV006,2021,11-02-2024,China,Suspension,Steering Vibration,Mild steering vibration above 100 km/h,45300,Medium
+CMP007,EV007,2017,19-06-2023,USA,ADAS / Autopilot,Sensore  Malfunction,Phantom braking under highway bridge shadow,89400,Critical
+CMP008,EV008,2017,25-09-2023,Japan,High-Voltage Battery,Rapid Degradation,Battery capacity bars dropped after DC charges,82100,High
+CMP009,EV009,2021,04-08-2024,Germany,Drivetrain,Power loss,Drivetrain warning limits speed to limp mode,36800,Critical
+CMP010,EV010,2020,20-01-2024,Germany,Infotainment & Controls,UI Lag,Capacitive controls and screen lag on cold start,54200,Low
+CMP011,EV011,2021,12-06-2024,Germany,Air Suspension,Leveling Error,Front air suspension fails to raise in rough mode,41900,Medium
+CMP012,EV012,2023,17-04-2025,Sweden,Digital Key & Software,Connectivity Drop,Digital key fails to unlock doors on approach,18500,Low
+CMP013,EV013,2021,03-09-2024,France,Charging Port,Connector Lock Jam,Type 2 cable stays locked after charging ends,47600,Medium
+CMP014,EV014,2023,28-02-2025,United Kingdom,DC Fast Charging,Slow Charging Speed,DC charging rate caps at 42kW instead of 78kW,22400,Medium
+CMP015,EV015,2021,09-04-2024,Japan,Thermal Management,Cold Weather Range,Excessive range loss with cabin heater below 5 degree C,49800,Medium
+CMP016,EV016,2021,15-10-2024,Germany,Braking System,Pedal Inconsistency,Transition jerk between regen and friction brakes,51200,Medium
+CMP017,EV017,2019,07-12-2023,USA,High-Voltagr Junction Box,Overheating Warning,Service alert after sustained uphill driving,64700,High
+CMP018,EV018,2016,21-05-2023,USA,Steering Gear,Return-to-Center,Steering wheel sticks slightly after sharp turns,96300,High
+CMP019,EV019,2019,30-03-2024,Germany,Cabin Heater(HV),Heating Failure,Cabin heater stops working during wineter commute,58900,Medium
+CMP020,EV020,2019,11-07-2024,Sweden,TCAM Connectivity Module,GPS & LTE Loss,Loss of cellular internet and GPS signal,61400,Low
+CMP021,EV021,2021,26-08-2024,USA,Powered Tonneau Cover,Mechanical Jam,Motorized bed cover slats jam halfway,44800,Low
+CMP022,EV022,2020,05-05-2024,USA,Door Handles,Retraction Failure,Rear fush door handle fails to extend,48200,Low
+CMP023,EV023,2021,19-11-2024,China,LiDAR & ADAS,Sensore Alert ,False roof LiDAR dirty warning in light rain,43600,Medium
+CMP024,EV024,2023,14-05-2025,China,Voice Assistant & UI,False Wake-up,Voice assistant activates during conversations,21900,Low
+CMP025,EV025,2020,19-02-2024,China,12V Auxiliary Battery,Premature Drain,12V battery discharges if parked for 5 days,63400,Medium
+CMP026,EV026,2021,24-06-2024,China,Frameless Doors,Wind Noise,Wind whistle from drive window above 110 km/h,39500,Low
+CMP027,EV027,2022,28-09-2024,China,AC On-Board Charger,Charging Interruption,Home charging stops on voltage fluctuations,34200,Medium
+CMP028,EV028,2017,12-10-2023,China,Rear Suspension,Bushing Wear,Squeaking noise over speed bumps,88500,Low
+CMP029,EV029,2020,23-04-2024,China,ADAS Lane Keep Assist,Steering Pull,Lane keep assist tugs wheel on faded markings,52700,High
+CMP030,EV030,2021,08-08-2024,China,Center Console Display,Touch Lag,Lower climate screen lags in direct sunlight,49100,Low
+CMP031,EV031,2024,19-07-2025,China,Infotainment Audio,Bluetooth Delay,Audio delay on Bluetooth calls after OTA,14200,Low
+CMP032,EV032,2022,02-10-2024,Vietnam,Suspension & Ride,Rear Bounce,Rear suspension rebound over uneven road patches,31800,Medium
+CMP033,EV033,2021,11-03-2024,China,Power Windows,Auto-Reverse Glitch,Driver window reverses downward instead of closing,50400,Low
+CMP034,EV034,2024,25-08-2025,China,Regenerative Braking,Inconsistent Regen,Regen strength varies when battery is above 90%,12600,Low
+CMP035,EV035,2024,10-09-2025,China,Range Extender Engine,Vibration at idle,Cabin vibration when generator ngine kicks in,15900,Medium
+CMP036,EV036,2020,16-01-2024,China,Charging Flap,Latch Sticking,Front charging cover latch sticks in dust,56800,Low
+CMP037,EV037,2023,07-03-2025,China,Brake Pads(Track Use),Premature wear,High brake pad wear after mountain driving,19400,Medium
+CMP038,EV038,2024,18-10-2025,France,V2L  Adapter,Discharge Cut-off,vehicle-to-Load output cuts off at 2.5 kW load,11200,Low
+CMP039,EV039,2019,27-11-2023,France,AC Compressor,Relay Failure,AC compressor fails to engage due to relay fault,71300,Medium
+CMP040,EV040,2020,05-06-2024,Czech Republic,Puddle Lights,Logo Distortion,LED puddle lamp lens degrades after 3 years,57900,Low
+CMP041,EV041,2020,12-04-2024,Italy,SOS Emergency Call,Module Error,Dashboard displays SOS system service warning,53600,Medium
+CMP042,EV042,2019,02-02-2024,United Kingdom,Charge Port Door,Sensor Fault,Cluster warns charge flap open when closed,62800,Low
+CMP043,EV043,2021,15-09-2024,Japan,DC Fast Charging,Thermal throttling,Charging slows after second consecutive DC session,41200,Medium
+CMP044,EV044,2019,20-12-2023,Japan,Rear Freestyle Doors,Rattle Noise,Minor rattling from rear-hinged doors on cobbles,69500,Low
+CMP045,EV045,2021,29-07-2024,South korea,Face Connect Camera,Recognition Delay,B-pillar face camera struggles in bright sunlight,45900,Low
+CMP046,EV046,2021,04-11-2024,USA,Jewel Box Drawer,Latch Misalignment,Center console drawer fails to latch smoothly,37400,Low
+CMP047,EV047,2019,15-08-2022,United Kingdom,Telemetry Logging Unit,Data Sync Error,Prototype data logger fails to sync track data,1200,Low
+CMP048,EV048,2018,08-09-2023,United Kingdom,Battery Cooling Pump,Coolant Flow Alert ,Reduced performance warning from coolant pump,78900,High
+CMP049,EV049,2022,23-01-2025,United Kingdom,Active Front Grille,Shutter Jam,Active grille shutters stick open after debris,27600,Low
+CMP050,EV050,2020,19-08-2024,USA,Infinity Roof Panels,Water Seepage,Minor water drip near roof seal during car wash,46500,Medium

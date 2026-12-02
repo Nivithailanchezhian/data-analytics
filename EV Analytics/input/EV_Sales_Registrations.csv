@@ -1,0 +1,3316 @@
+Vehicle_ID,Year,Month,Market,Region,Sales_or_Registrations
+EV001,2020,January,India,Asia,170
+EV001,2020,February,India,Asia,129
+EV001,2020,March,India,Asia,167
+EV001,2020,April,India,Asia,127
+EV001,2020,May,India,Asia,152
+EV001,2020,June,India,Asia,203
+EV001,2020,July,India,Asia,286
+EV001,2020,August,India,Asia,308
+EV001,2020,September,India,Asia,305
+EV001,2020,October,India,Asia,344
+EV001,2020,November,India,Asia,412
+EV001,2020,December,India,Asia,573
+EV001,2021,January,India,Asia,600
+EV001,2021,February,India,Asia,680
+EV001,2021,March,India,Asia,750
+EV001,2021,April,India,Asia,720
+EV001,2021,May,India,Asia,650
+EV001,2021,June,India,Asia,850
+EV001,2021,July,India,Asia,1000
+EV001,2021,August,India,Asia,1200
+EV001,2021,September,India,Asia,1300
+EV001,2021,October,India,Asia,1500
+EV001,2021,November,India,Asia,1750
+EV001,2021,December,India,Asia,2100
+EV001,2022,January,India,Asia,2200
+EV001,2022,February,India,Asia,2350
+EV001,2022,March,India,Asia,2500
+EV001,2022,April,India,Asia,2400
+EV001,2022,May,India,Asia,2600
+EV001,2022,June,India,Asia,2800
+EV001,2022,July,India,Asia,2950
+EV001,2022,August,India,Asia,3100
+EV001,2022,September,India,Asia,3250
+EV001,2022,October,India,Asia,3400
+EV001,2022,November,India,Asia,3550
+EV001,2022,December,India,Asia,3800
+EV001,2023,January,India,Asia,3600
+EV001,2023,February,India,Asia,3500
+EV001,2023,March,India,Asia,3700
+EV001,2023,April,India,Asia,3650
+EV001,2023,May,India,Asia,3800
+EV001,2023,June,India,Asia,3900
+EV001,2023,July,India,Asia,4100
+EV001,2023,August,India,Asia,4200
+EV001,2023,September,India,Asia,4500
+EV001,2023,October,India,Asia,4700
+EV001,2023,November,India,Asia,4850
+EV001,2023,December,India,Asia,5200
+EV001,2024,January,India,Asia,5000
+EV001,2024,February,India,Asia,4900
+EV001,2024,March,India,Asia,5100
+EV001,2024,April,India,Asia,4800
+EV001,2024,May,India,Asia,4700
+EV001,2024,June,India,Asia,4600
+EV001,2024,July,India,Asia,4500
+EV001,2024,August,India,Asia,4400
+EV001,2024,September,India,Asia,4300
+EV001,2024,October,India,Asia,4550
+EV001,2024,November,India,Asia,4650
+EV001,2024,December,India,Asia,4800
+EV001,2025,January,India,Asia,4600
+EV001,2025,February,India,Asia,4500
+EV001,2025,March,India,Asia,4750
+EV001,2025,April,India,Asia,4550
+EV001,2025,May,India,Asia,4400
+EV001,2025,June,India,Asia,4350
+EV001,2025,July,India,Asia,4200
+EV001,2025,August,India,Asia,4100
+EV001,2025,September,India,Asia,4250
+EV001,2025,October,India,Asia,4400
+EV001,2025,November,India,Asia,4500
+EV001,2025,December,India,Asia,4600
+EV001,2026,January,India,Asia,4300
+EV001,2026,February,India,Asia,4200
+EV001,2026,March,India,Asia,4400
+EV001,2026,April,India,Asia,4250
+EV001,2026,May,India,Asia,4150
+EV001,2026,June,India,Asia,3796
+EV001,2026,July,India,Asia,3594
+EV001,2026,August,India,Asia,3513
+EV001,2026,September,India,Asia,3806
+EV001,2026,October,India,Asia,3351
+EV002,2023,January,India,Asia,450
+EV002,2023,February,India,Asia,520
+EV002,2023,March,India,Asia,600
+EV002,2023,April,India,Asia,550
+EV002,2023,May,India,Asia,580
+EV002,2023,June,India,Asia,610
+EV002,2023,July,India,Asia,590
+EV002,2023,August,India,Asia,570
+EV002,2023,September,India,Asia,630
+EV002,2023,October,India,Asia,620
+EV002,2023,November,India,Asia,600
+EV002,2023,December,India,Asia,580
+EV002,2024,January,India,Asia,710
+EV002,2024,February,India,Asia,730
+EV002,2024,March,India,Asia,760
+EV002,2024,April,India,Asia,690
+EV002,2024,May,India,Asia,680
+EV002,2024,June,India,Asia,670
+EV002,2024,July,India,Asia,650
+EV002,2024,August,India,Asia,640
+EV002,2024,September,India,Asia,660
+EV002,2024,October,India,Asia,680
+EV002,2024,November,India,Asia,700
+EV002,2024,December,India,Asia,730
+EV002,2025,January,India,Asia,820
+EV002,2025,February,India,Asia,800
+EV002,2025,March,India,Asia,850
+EV002,2025,April,India,Asia,810
+EV002,2025,May,India,Asia,790
+EV002,2025,June,India,Asia,780
+EV002,2025,July,India,Asia,760
+EV002,2025,August,India,Asia,750
+EV002,2025,September,India,Asia,770
+EV002,2025,October,India,Asia,790
+EV002,2025,November,India,Asia,810
+EV002,2025,December,India,Asia,830
+EV002,2026,January,India,Asia,950
+EV002,2026,February,India,Asia,920
+EV002,2026,March,India,Asia,980
+EV002,2026,April,India,Asia,940
+EV002,2026,May,India,Asia,910
+EV002,2026,June,India,Asia,890
+EV002,2026,July,India,Asia,870
+EV002,2026,August,India,Asia,860
+EV002,2026,September,India,Asia,880
+EV002,2026,October,India,Asia,1120
+EV003,2018,February,South Korea,Asia,210
+EV003,2018,March,South Korea,Asia,340
+EV003,2018,April,South Korea,Asia,450
+EV003,2018,May,South Korea,Asia,760
+EV003,2018,June,South Korea,Asia,1080
+EV003,2018,July,South Korea,Asia,990
+EV003,2018,August,South Korea,Asia,1120
+EV003,2018,September,South Korea,Asia,1310
+EV003,2018,October,South Korea,Asia,1250
+EV003,2018,November,South Korea,Asia,1420
+EV003,2018,December,South Korea,Asia,1270
+EV003,2019,January,South Korea,Asia,850
+EV003,2019,February,South Korea,Asia,920
+EV003,2019,March,South Korea,Asia,1150
+EV003,2019,April,South Korea,Asia,1300
+EV003,2019,May,South Korea,Asia,1450
+EV003,2019,June,South Korea,Asia,1520
+EV003,2019,July,South Korea,Asia,1380
+EV003,2019,August,South Korea,Asia,1210
+EV003,2019,September,South Korea,Asia,1190
+EV003,2019,October,South Korea,Asia,1050
+EV003,2019,November,South Korea,Asia,980
+EV003,2019,December,South Korea,Asia,890
+EV003,2020,January,South Korea,Asia,710
+EV003,2020,February,South Korea,Asia,780
+EV003,2020,March,South Korea,Asia,950
+EV003,2020,April,South Korea,Asia,820
+EV003,2020,May,South Korea,Asia,910
+EV003,2020,June,South Korea,Asia,1020
+EV003,2020,July,South Korea,Asia,940
+EV003,2020,August,South Korea,Asia,870
+EV003,2020,September,South Korea,Asia,890
+EV003,2020,October,South Korea,Asia,750
+EV003,2020,November,South Korea,Asia,680
+EV003,2020,December,South Korea,Asia,590
+EV003,2021,January,South Korea,Asia,420
+EV003,2021,February,South Korea,Asia,480
+EV003,2021,March,South Korea,Asia,550
+EV003,2021,April,South Korea,Asia,510
+EV003,2021,May,South Korea,Asia,490
+EV003,2021,June,South Korea,Asia,530
+EV003,2021,July,South Korea,Asia,480
+EV003,2021,August,South Korea,Asia,460
+EV003,2021,September,South Korea,Asia,490
+EV003,2021,October,South Korea,Asia,420
+EV003,2021,November,South Korea,Asia,390
+EV003,2021,December,South Korea,Asia,350
+EV003,2022,January,South Korea,Asia,310
+EV003,2022,February,South Korea,Asia,340
+EV003,2022,March,South Korea,Asia,390
+EV003,2022,April,South Korea,Asia,370
+EV003,2022,May,South Korea,Asia,410
+EV003,2022,June,South Korea,Asia,450
+EV003,2022,July,South Korea,Asia,420
+EV003,2022,August,South Korea,Asia,390
+EV003,2022,September,South Korea,Asia,430
+EV003,2022,October,South Korea,Asia,380
+EV003,2022,November,South Korea,Asia,360
+EV003,2022,December,South Korea,Asia,320
+EV003,2023,January,South Korea,Asia,290
+EV003,2023,February,South Korea,Asia,310
+EV003,2023,March,South Korea,Asia,420
+EV003,2023,April,South Korea,Asia,560
+EV003,2023,May,South Korea,Asia,890
+EV003,2023,June,South Korea,Asia,1210
+EV003,2023,July,South Korea,Asia,1150
+EV003,2023,August,South Korea,Asia,1080
+EV003,2023,September,South Korea,Asia,1290
+EV003,2023,October,South Korea,Asia,1180
+EV003,2023,November,South Korea,Asia,1220
+EV003,2023,December,South Korea,Asia,1050
+EV003,2024,January,South Korea,Asia,820
+EV003,2024,February,South Korea,Asia,790
+EV003,2024,March,South Korea,Asia,960
+EV003,2024,April,South Korea,Asia,1050
+EV003,2024,May,South Korea,Asia,1120
+EV003,2024,June,South Korea,Asia,1180
+EV003,2024,July,South Korea,Asia,1090
+EV003,2024,August,South Korea,Asia,1020
+EV003,2024,September,South Korea,Asia,1140
+EV003,2024,October,South Korea,Asia,1220
+EV003,2024,November,South Korea,Asia,1290
+EV003,2024,December,South Korea,Asia,1150
+EV003,2025,January,South Korea,Asia,920
+EV003,2025,February,South Korea,Asia,880
+EV003,2025,March,South Korea,Asia,1050
+EV003,2025,April,South Korea,Asia,1120
+EV003,2025,May,South Korea,Asia,1240
+EV003,2025,June,South Korea,Asia,1310
+EV003,2025,July,South Korea,Asia,1180
+EV003,2025,August,South Korea,Asia,1120
+EV003,2025,September,South Korea,Asia,1260
+EV003,2025,October,South Korea,Asia,1340
+EV003,2025,November,South Korea,Asia,1390
+EV003,2025,December,South Korea,Asia,1220
+EV003,2026,January,South Korea,Asia,1050
+EV003,2026,February,South Korea,Asia,980
+EV003,2026,March,South Korea,Asia,1150
+EV003,2026,April,South Korea,Asia,1220
+EV003,2026,May,South Korea,Asia,1280
+EV003,2026,June,South Korea,Asia,1350
+EV003,2026,July,South Korea,Asia,1240
+EV003,2026,August,South Korea,Asia,1190
+EV003,2026,September,South Korea,Asia,1320
+EV003,2026,October,South Korea,Asia,1850
+EV004,2021,March,South Korea,Asia,95
+EV004,2021,April,South Korea,Asia,180
+EV004,2021,May,South Korea,Asia,240
+EV004,2021,June,South Korea,Asia,410
+EV004,2021,July,South Korea,Asia,820
+EV004,2021,August,South Korea,Asia,1911
+EV004,2021,September,South Korea,Asia,2664
+EV004,2021,October,South Korea,Asia,2762
+EV004,2021,November,South Korea,Asia,2202
+EV004,2021,December,South Korea,Asia,1180
+EV004,2022,January,South Korea,Asia,390
+EV004,2022,February,South Korea,Asia,1706
+EV004,2022,March,South Korea,Asia,2689
+EV004,2022,April,South Korea,Asia,2976
+EV004,2022,May,South Korea,Asia,2874
+EV004,2022,June,South Korea,Asia,1811
+EV004,2022,July,South Korea,Asia,3049
+EV004,2022,August,South Korea,Asia,1672
+EV004,2022,September,South Korea,Asia,2281
+EV004,2022,October,South Korea,Asia,2238
+EV004,2022,November,South Korea,Asia,2190
+EV004,2022,December,South Korea,Asia,1178
+EV004,2023,January,South Korea,Asia,127
+EV004,2023,February,South Korea,Asia,1972
+EV004,2023,March,South Korea,Asia,3009
+EV004,2023,April,South Korea,Asia,2424
+EV004,2023,May,South Korea,Asia,1894
+EV004,2023,June,South Korea,Asia,1379
+EV004,2023,July,South Korea,Asia,1398
+EV004,2023,August,South Korea,Asia,948
+EV004,2023,September,South Korea,Asia,601
+EV004,2023,October,South Korea,Asia,1563
+EV004,2023,November,South Korea,Asia,2096
+EV004,2023,December,South Korea,Asia,707
+EV004,2024,January,South Korea,Asia,88
+EV004,2024,February,South Korea,Asia,165
+EV004,2024,March,South Korea,Asia,1478
+EV004,2024,April,South Korea,Asia,1121
+EV004,2024,May,South Korea,Asia,1380
+EV004,2024,June,South Korea,Asia,1424
+EV004,2024,July,South Korea,Asia,1348
+EV004,2024,August,South Korea,Asia,1210
+EV004,2024,September,South Korea,Asia,1288
+EV004,2024,October,South Korea,Asia,1412
+EV004,2024,November,South Korea,Asia,1496
+EV004,2024,December,South Korea,Asia,1310
+EV004,2025,January,South Korea,Asia,940
+EV004,2025,February,South Korea,Asia,895
+EV004,2025,March,South Korea,Asia,1120
+EV004,2025,April,South Korea,Asia,1195
+EV004,2025,May,South Korea,Asia,1310
+EV004,2025,June,South Korea,Asia,1365
+EV004,2025,July,South Korea,Asia,1290
+EV004,2025,August,South Korea,Asia,1180
+EV004,2025,September,South Korea,Asia,1245
+EV004,2025,October,South Korea,Asia,1390
+EV004,2025,November,South Korea,Asia,1440
+EV004,2025,December,South Korea,Asia,1280
+EV004,2026,January,South Korea,Asia,820
+EV004,2026,February,South Korea,Asia,790
+EV004,2026,March,South Korea,Asia,1140
+EV004,2026,April,South Korea,Asia,1210
+EV004,2026,May,South Korea,Asia,1270
+EV004,2026,June,South Korea,Asia,1325
+EV004,2026,July,South Korea,Asia,1240
+EV004,2026,August,South Korea,Asia,1160
+EV004,2026,September,South Korea,Asia,1295
+EV004,2026,October,South Korea,Asia,1380
+EV005,2019,March,China,Asia,410
+EV005,2019,April,China,Asia,680
+EV005,2019,May,China,Asia,920
+EV005,2019,June,China,Asia,1150
+EV005,2019,July,China,Asia,1340
+EV005,2019,August,China,Asia,1520
+EV005,2019,September,China,Asia,1780
+EV005,2019,October,China,Asia,2100
+EV005,2019,November,China,Asia,2450
+EV005,2019,December,China,Asia,3250
+EV005,2020,January,China,Asia,1420
+EV005,2020,February,China,Asia,610
+EV005,2020,March,China,Asia,1180
+EV005,2020,April,China,Asia,1390
+EV005,2020,May,China,Asia,1540
+EV005,2020,June,China,Asia,1680
+EV005,2020,July,China,Asia,1590
+EV005,2020,August,China,Asia,1640
+EV005,2020,September,China,Asia,1810
+EV005,2020,October,China,Asia,1920
+EV005,2020,November,China,Asia,2150
+EV005,2020,December,China,Asia,2490
+EV005,2021,January,China,Asia,1750
+EV005,2021,February,China,Asia,1480
+EV005,2021,March,China,Asia,1890
+EV005,2021,April,China,Asia,1960
+EV005,2021,May,China,Asia,2120
+EV005,2021,June,China,Asia,2280
+EV005,2021,July,China,Asia,2150
+EV005,2021,August,China,Asia,2090
+EV005,2021,September,China,Asia,2340
+EV005,2021,October,China,Asia,2480
+EV005,2021,November,China,Asia,2610
+EV005,2021,December,China,Asia,2950
+EV005,2022,January,China,Asia,1920
+EV005,2022,February,China,Asia,1680
+EV005,2022,March,China,Asia,2140
+EV005,2022,April,China,Asia,1850
+EV005,2022,May,China,Asia,2080
+EV005,2022,June,China,Asia,2390
+EV005,2022,July,China,Asia,2270
+EV005,2022,August,China,Asia,2190
+EV005,2022,September,China,Asia,2410
+EV005,2022,October,China,Asia,2530
+EV005,2022,November,China,Asia,2680
+EV005,2022,December,China,Asia,2890
+EV005,2023,January,China,Asia,1640
+EV005,2023,February,China,Asia,1720
+EV005,2023,March,China,Asia,1980
+EV005,2023,April,China,Asia,1890
+EV005,2023,May,China,Asia,2010
+EV005,2023,June,China,Asia,2160
+EV005,2023,July,China,Asia,1940
+EV005,2023,August,China,Asia,1870
+EV005,2023,September,China,Asia,2050
+EV005,2023,October,China,Asia,2190
+EV005,2023,November,China,Asia,2310
+EV005,2023,December,China,Asia,2480
+EV005,2024,January,China,Asia,1510
+EV005,2024,February,China,Asia,1380
+EV005,2024,March,China,Asia,1690
+EV005,2024,April,China,Asia,1740
+EV005,2024,May,China,Asia,1820
+EV005,2024,June,China,Asia,1910
+EV005,2024,July,China,Asia,1780
+EV005,2024,August,China,Asia,1690
+EV005,2024,September,China,Asia,1840
+EV005,2024,October,China,Asia,1960
+EV005,2024,November,China,Asia,2080
+EV005,2024,December,China,Asia,2210
+EV005,2025,January,China,Asia,1390
+EV005,2025,February,China,Asia,1280
+EV005,2025,March,China,Asia,1540
+EV005,2025,April,China,Asia,1610
+EV005,2025,May,China,Asia,1690
+EV005,2025,June,China,Asia,1760
+EV005,2025,July,China,Asia,1640
+EV005,2025,August,China,Asia,1580
+EV005,2025,September,China,Asia,1710
+EV005,2025,October,China,Asia,1830
+EV005,2025,November,China,Asia,1920
+EV005,2025,December,China,Asia,2040
+EV005,2026,January,China,Asia,1290
+EV005,2026,February,China,Asia,1180
+EV005,2026,March,China,Asia,1420
+EV005,2026,April,China,Asia,1490
+EV005,2026,May,China,Asia,1560
+EV005,2026,June,China,Asia,1630
+EV005,2026,July,China,Asia,1520
+EV005,2026,August,China,Asia,1470
+EV005,2026,September,China,Asia,1590
+EV005,2026,October,China,Asia,1680
+EV006,2021,August,China,Asia,1240
+EV006,2021,September,China,Asia,2850
+EV006,2021,October,China,Asia,4120
+EV006,2021,November,China,Asia,5640
+EV006,2021,December,China,Asia,7380
+EV006,2022,January,China,Asia,6450
+EV006,2022,February,China,Asia,5820
+EV006,2022,March,China,Asia,10120
+EV006,2022,April,China,Asia,11450
+EV006,2022,May,China,Asia,13280
+EV006,2022,June,China,Asia,15640
+EV006,2022,July,China,Asia,17890
+EV006,2022,August,China,Asia,18420
+EV006,2022,September,China,Asia,19750
+EV006,2022,October,China,Asia,21340
+EV006,2022,November,China,Asia,23120
+EV006,2022,December,China,Asia,25480
+EV006,2023,January,China,Asia,14320
+EV006,2023,February,China,Asia,16840
+EV006,2023,March,China,Asia,22450
+EV006,2023,April,China,Asia,24180
+EV006,2023,May,China,Asia,25640
+EV006,2023,June,China,Asia,26890
+EV006,2023,July,China,Asia,24750
+EV006,2023,August,China,Asia,25920
+EV006,2023,September,China,Asia,27410
+EV006,2023,October,China,Asia,28650
+EV006,2023,November,China,Asia,30120
+EV006,2023,December,China,Asia,31840
+EV006,2024,January,China,Asia,18950
+EV006,2024,February,China,Asia,15420
+EV006,2024,March,China,Asia,23680
+EV006,2024,April,China,Asia,25140
+EV006,2024,May,China,Asia,26450
+EV006,2024,June,China,Asia,27820
+EV006,2024,July,China,Asia,25390
+EV006,2024,August,China,Asia,26740
+EV006,2024,September,China,Asia,28190
+EV006,2024,October,China,Asia,29450
+EV006,2024,November,China,Asia,30890
+EV006,2024,December,China,Asia,32410
+EV006,2025,January,China,Asia,19840
+EV006,2025,February,China,Asia,17650
+EV006,2025,March,China,Asia,24920
+EV006,2025,April,China,Asia,26310
+EV006,2025,May,China,Asia,27540
+EV006,2025,June,China,Asia,28910
+EV006,2025,July,China,Asia,26480
+EV006,2025,August,China,Asia,27820
+EV006,2025,September,China,Asia,29150
+EV006,2025,October,China,Asia,30420
+EV006,2025,November,China,Asia,31760
+EV006,2025,December,China,Asia,33190
+EV006,2026,January,China,Asia,20450
+EV006,2026,February,China,Asia,18920
+EV006,2026,March,China,Asia,25680
+EV006,2026,April,China,Asia,27120
+EV006,2026,May,China,Asia,28450
+EV006,2026,June,China,Asia,29780
+EV006,2026,July,China,Asia,27340
+EV006,2026,August,China,Asia,28690
+EV006,2026,September,China,Asia,30120
+EV007,2017,July,USA,North America,30
+EV007,2017,August,USA,North America,75
+EV007,2017,September,USA,North America,115
+EV007,2017,October,USA,North America,145
+EV007,2017,November,USA,North America,345
+EV007,2017,December,USA,North America,1060
+EV007,2018,January,USA,North America,1875
+EV007,2018,February,USA,North America,2485
+EV007,2018,March,USA,North America,3820
+EV007,2018,April,USA,North America,3750
+EV007,2018,May,USA,North America,6250
+EV007,2018,June,USA,North America,6062
+EV007,2018,July,USA,North America,14250
+EV007,2018,August,USA,North America,17800
+EV007,2018,September,USA,North America,22250
+EV007,2018,October,USA,North America,17750
+EV007,2018,November,USA,North America,18650
+EV007,2018,December,USA,North America,25250
+EV007,2019,January,USA,North America,6500
+EV007,2019,February,USA,North America,5750
+EV007,2019,March,USA,North America,10175
+EV007,2019,April,USA,North America,10050
+EV007,2019,May,USA,North America,13950
+EV007,2019,June,USA,North America,21225
+EV007,2019,July,USA,North America,12550
+EV007,2019,August,USA,North America,12350
+EV007,2019,September,USA,North America,19100
+EV007,2019,October,USA,North America,10325
+EV007,2019,November,USA,North America,10500
+EV007,2019,December,USA,North America,20500
+EV007,2020,January,USA,North America,8200
+EV007,2020,February,USA,North America,9400
+EV007,2020,March,USA,North America,13500
+EV007,2020,April,USA,North America,5100
+EV007,2020,May,USA,North America,7800
+EV007,2020,June,USA,North America,15200
+EV007,2020,July,USA,North America,11800
+EV007,2020,August,USA,North America,13200
+EV007,2020,September,USA,North America,18900
+EV007,2020,October,USA,North America,13400
+EV007,2020,November,USA,North America,15600
+EV007,2020,December,USA,North America,22400
+EV007,2021,January,USA,North America,10200
+EV007,2021,February,USA,North America,11400
+EV007,2021,March,USA,North America,16800
+EV007,2021,April,USA,North America,11200
+EV007,2021,May,USA,North America,12600
+EV007,2021,June,USA,North America,18400
+EV007,2021,July,USA,North America,12900
+EV007,2021,August,USA,North America,14100
+EV007,2021,September,USA,North America,19500
+EV007,2021,October,USA,North America,13800
+EV007,2021,November,USA,North America,15200
+EV007,2021,December,USA,North America,21600
+EV007,2022,January,USA,North America,14500
+EV007,2022,February,USA,North America,15200
+EV007,2022,March,USA,North America,21400
+EV007,2022,April,USA,North America,14800
+EV007,2022,May,USA,North America,15900
+EV007,2022,June,USA,North America,20800
+EV007,2022,July,USA,North America,16200
+EV007,2022,August,USA,North America,17400
+EV007,2022,September,USA,North America,23100
+EV007,2022,October,USA,North America,16900
+EV007,2022,November,USA,North America,18100
+EV007,2022,December,USA,North America,24500
+EV007,2023,January,USA,North America,17200
+EV007,2023,February,USA,North America,18400
+EV007,2023,March,USA,North America,24900
+EV007,2023,April,USA,North America,16500
+EV007,2023,May,USA,North America,17800
+EV007,2023,June,USA,North America,23600
+EV007,2023,July,USA,North America,16800
+EV007,2023,August,USA,North America,17500
+EV007,2023,September,USA,North America,21400
+EV007,2023,October,USA,North America,15200
+EV007,2023,November,USA,North America,16100
+EV007,2023,December,USA,North America,20900
+EV007,2024,January,USA,North America,11800
+EV007,2024,February,USA,North America,12400
+EV007,2024,March,USA,North America,16900
+EV007,2024,April,USA,North America,13500
+EV007,2024,May,USA,North America,14800
+EV007,2024,June,USA,North America,19200
+EV007,2024,July,USA,North America,15600
+EV007,2024,August,USA,North America,16400
+EV007,2024,September,USA,North America,20500
+EV007,2024,October,USA,North America,14900
+EV007,2024,November,USA,North America,16200
+EV007,2024,December,USA,North America,21800
+EV007,2025,January,USA,North America,13400
+EV007,2025,February,USA,North America,14100
+EV007,2025,March,USA,North America,18700
+EV007,2025,April,USA,North America,14900
+EV007,2025,May,USA,North America,15800
+EV007,2025,June,USA,North America,20400
+EV007,2025,July,USA,North America,15200
+EV007,2025,August,USA,North America,16100
+EV007,2025,September,USA,North America,19800
+EV007,2025,October,USA,North America,14600
+EV007,2025,November,USA,North America,15900
+EV007,2025,December,USA,North America,21100
+EV007,2026,January,USA,North America,12900
+EV007,2026,February,USA,North America,13600
+EV007,2026,March,USA,North America,17900
+EV007,2026,April,USA,North America,14200
+EV007,2026,May,USA,North America,15100
+EV007,2026,June,USA,North America,19400
+EV007,2026,July,USA,North America,14800
+EV007,2026,August,USA,North America,15700
+EV007,2026,September,USA,North America,19200
+EV007,2026,October,USA,North America,18400
+EV008,2017,September,Japan,Asia,1450
+EV008,2017,October,Japan,Asia,3280
+EV008,2017,November,Japan,Asia,2940
+EV008,2017,December,Japan,Asia,2610
+EV008,2018,January,Japan,Asia,2180
+EV008,2018,February,Japan,Asia,2540
+EV008,2018,March,Japan,Asia,3890
+EV008,2018,April,Japan,Asia,1720
+EV008,2018,May,Japan,Asia,1950
+EV008,2018,June,Japan,Asia,2240
+EV008,2018,July,Japan,Asia,2110
+EV008,2018,August,Japan,Asia,1890
+EV008,2018,September,Japan,Asia,2650
+EV008,2018,October,Japan,Asia,1820
+EV008,2018,November,Japan,Asia,1740
+EV008,2018,December,Japan,Asia,1590
+EV008,2019,January,Japan,Asia,1680
+EV008,2019,February,Japan,Asia,1920
+EV008,2019,March,Japan,Asia,2840
+EV008,2019,April,Japan,Asia,1350
+EV008,2019,May,Japan,Asia,1490
+EV008,2019,June,Japan,Asia,1760
+EV008,2019,July,Japan,Asia,1640
+EV008,2019,August,Japan,Asia,1420
+EV008,2019,September,Japan,Asia,2110
+EV008,2019,October,Japan,Asia,1290
+EV008,2019,November,Japan,Asia,1340
+EV008,2019,December,Japan,Asia,1180
+EV008,2020,January,Japan,Asia,1120
+EV008,2020,February,Japan,Asia,1280
+EV008,2020,March,Japan,Asia,1890
+EV008,2020,April,Japan,Asia,740
+EV008,2020,May,Japan,Asia,810
+EV008,2020,June,Japan,Asia,980
+EV008,2020,July,Japan,Asia,1050
+EV008,2020,August,Japan,Asia,920
+EV008,2020,September,Japan,Asia,1340
+EV008,2020,October,Japan,Asia,890
+EV008,2020,November,Japan,Asia,940
+EV008,2020,December,Japan,Asia,860
+EV008,2021,January,Japan,Asia,820
+EV008,2021,February,Japan,Asia,950
+EV008,2021,March,Japan,Asia,1480
+EV008,2021,April,Japan,Asia,790
+EV008,2021,May,Japan,Asia,840
+EV008,2021,June,Japan,Asia,960
+EV008,2021,July,Japan,Asia,910
+EV008,2021,August,Japan,Asia,830
+EV008,2021,September,Japan,Asia,1190
+EV008,2021,October,Japan,Asia,810
+EV008,2021,November,Japan,Asia,850
+EV008,2021,December,Japan,Asia,780
+EV008,2022,January,Japan,Asia,840
+EV008,2022,February,Japan,Asia,980
+EV008,2022,March,Japan,Asia,1520
+EV008,2022,April,Japan,Asia,860
+EV008,2022,May,Japan,Asia,910
+EV008,2022,June,Japan,Asia,1040
+EV008,2022,July,Japan,Asia,990
+EV008,2022,August,Japan,Asia,890
+EV008,2022,September,Japan,Asia,1240
+EV008,2022,October,Japan,Asia,880
+EV008,2022,November,Japan,Asia,920
+EV008,2022,December,Japan,Asia,830
+EV008,2023,January,Japan,Asia,760
+EV008,2023,February,Japan,Asia,890
+EV008,2023,March,Japan,Asia,1380
+EV008,2023,April,Japan,Asia,720
+EV008,2023,May,Japan,Asia,780
+EV008,2023,June,Japan,Asia,890
+EV008,2023,July,Japan,Asia,840
+EV008,2023,August,Japan,Asia,770
+EV008,2023,September,Japan,Asia,1090
+EV008,2023,October,Japan,Asia,750
+EV008,2023,November,Japan,Asia,790
+EV008,2023,December,Japan,Asia,710
+EV008,2024,January,Japan,Asia,680
+EV008,2024,February,Japan,Asia,790
+EV008,2024,March,Japan,Asia,1210
+EV008,2024,April,Japan,Asia,640
+EV008,2024,May,Japan,Asia,690
+EV008,2024,June,Japan,Asia,780
+EV008,2024,July,Japan,Asia,740
+EV008,2024,August,Japan,Asia,670
+EV008,2024,September,Japan,Asia,950
+EV008,2024,October,Japan,Asia,660
+EV008,2024,November,Japan,Asia,700
+EV008,2024,December,Japan,Asia,630
+EV008,2025,January,Japan,Asia,610
+EV008,2025,February,Japan,Asia,710
+EV008,2025,March,Japan,Asia,1080
+EV008,2025,April,Japan,Asia,590
+EV008,2025,May,Japan,Asia,630
+EV008,2025,June,Japan,Asia,720
+EV008,2025,July,Japan,Asia,680
+EV008,2025,August,Japan,Asia,610
+EV008,2025,September,Japan,Asia,870
+EV008,2025,October,Japan,Asia,600
+EV008,2025,November,Japan,Asia,640
+EV008,2025,December,Japan,Asia,580
+EV008,2026,January,Japan,Asia,560
+EV008,2026,February,Japan,Asia,650
+EV008,2026,March,Japan,Asia,990
+EV008,2026,April,Japan,Asia,540
+EV008,2026,May,Japan,Asia,580
+EV008,2026,June,Japan,Asia,660
+EV008,2026,July,Japan,Asia,620
+EV008,2026,August,Japan,Asia,560
+EV008,2026,September,Japan,Asia,810
+EV008,2026,October,Japan,Asia,550
+EV009,2021,November,Germany,Europe,240
+EV009,2021,December,Germany,Europe,580
+EV009,2022,January,Germany,Europe,420
+EV009,2022,February,Germany,Europe,510
+EV009,2022,March,Germany,Europe,790
+EV009,2022,April,Germany,Europe,640
+EV009,2022,May,Germany,Europe,720
+EV009,2022,June,Germany,Europe,910
+EV009,2022,July,Germany,Europe,850
+EV009,2022,August,Germany,Europe,890
+EV009,2022,September,Germany,Europe,1180
+EV009,2022,October,Germany,Europe,1040
+EV009,2022,November,Germany,Europe,1320
+EV009,2022,December,Germany,Europe,1890
+EV009,2023,January,Germany,Europe,690
+EV009,2023,February,Germany,Europe,840
+EV009,2023,March,Germany,Europe,1210
+EV009,2023,April,Germany,Europe,980
+EV009,2023,May,Germany,Europe,1120
+EV009,2023,June,Germany,Europe,1450
+EV009,2023,July,Germany,Europe,1310
+EV009,2023,August,Germany,Europe,1680
+EV009,2023,September,Germany,Europe,1290
+EV009,2023,October,Germany,Europe,1380
+EV009,2023,November,Germany,Europe,1540
+EV009,2023,December,Germany,Europe,1920
+EV009,2024,January,Germany,Europe,820
+EV009,2024,February,Germany,Europe,950
+EV009,2024,March,Germany,Europe,1340
+EV009,2024,April,Germany,Europe,1150
+EV009,2024,May,Germany,Europe,1280
+EV009,2024,June,Germany,Europe,1560
+EV009,2024,July,Germany,Europe,1420
+EV009,2024,August,Germany,Europe,1390
+EV009,2024,September,Germany,Europe,1610
+EV009,2024,October,Germany,Europe,1490
+EV009,2024,November,Germany,Europe,1680
+EV009,2024,December,Germany,Europe,2050
+EV009,2025,January,Germany,Europe,940
+EV009,2025,February,Germany,Europe,1080
+EV009,2025,March,Germany,Europe,1480
+EV009,2025,April,Germany,Europe,1290
+EV009,2025,May,Germany,Europe,1410
+EV009,2025,June,Germany,Europe,1690
+EV009,2025,July,Germany,Europe,1540
+EV009,2025,August,Germany,Europe,1490
+EV009,2025,September,Germany,Europe,1740
+EV009,2025,October,Germany,Europe,1620
+EV009,2025,November,Germany,Europe,1790
+EV009,2025,December,Germany,Europe,2180
+EV009,2026,January,Germany,Europe,1020
+EV009,2026,February,Germany,Europe,1150
+EV009,2026,March,Germany,Europe,1560
+EV009,2026,April,Germany,Europe,1380
+EV009,2026,May,Germany,Europe,1490
+EV009,2026,June,Germany,Europe,1780
+EV009,2026,July,Germany,Europe,1620
+EV009,2026,August,Germany,Europe,1570
+EV009,2026,September,Germany,Europe,1810
+EV009,2026,October,Germany,Europe,1690
+EV010,2020,December,Germany,Europe,2450
+EV010,2021,January,Germany,Europe,640
+EV010,2021,February,Germany,Europe,720
+EV010,2021,March,Germany,Europe,1180
+EV010,2021,April,Germany,Europe,980
+EV010,2021,May,Germany,Europe,1050
+EV010,2021,June,Germany,Europe,1340
+EV010,2021,July,Germany,Europe,1120
+EV010,2021,August,Germany,Europe,990
+EV010,2021,September,Germany,Europe,1210
+EV010,2021,October,Germany,Europe,1080
+EV010,2021,November,Germany,Europe,1150
+EV010,2021,December,Germany,Europe,1480
+EV010,2022,January,Germany,Europe,890
+EV010,2022,February,Germany,Europe,1020
+EV010,2022,March,Germany,Europe,1450
+EV010,2022,April,Germany,Europe,1210
+EV010,2022,May,Germany,Europe,1380
+EV010,2022,June,Germany,Europe,1690
+EV010,2022,July,Germany,Europe,1540
+EV010,2022,August,Germany,Europe,1780
+EV010,2022,September,Germany,Europe,2120
+EV010,2022,October,Germany,Europe,2340
+EV010,2022,November,Germany,Europe,2890
+EV010,2022,December,Germany,Europe,4520
+EV010,2023,January,Germany,Europe,1420
+EV010,2023,February,Germany,Europe,1680
+EV010,2023,March,Germany,Europe,2490
+EV010,2023,April,Germany,Europe,2150
+EV010,2023,May,Germany,Europe,2580
+EV010,2023,June,Germany,Europe,3120
+EV010,2023,July,Germany,Europe,2890
+EV010,2023,August,Germany,Europe,4180
+EV010,2023,September,Germany,Europe,2410
+EV010,2023,October,Germany,Europe,2290
+EV010,2023,November,Germany,Europe,2640
+EV010,2023,December,Germany,Europe,3450
+EV010,2024,January,Germany,Europe,1290
+EV010,2024,February,Germany,Europe,1450
+EV010,2024,March,Germany,Europe,1890
+EV010,2024,April,Germany,Europe,1620
+EV010,2024,May,Germany,Europe,1780
+EV010,2024,June,Germany,Europe,2140
+EV010,2024,July,Germany,Europe,1950
+EV010,2024,August,Germany,Europe,1820
+EV010,2024,September,Germany,Europe,2080
+EV010,2024,October,Germany,Europe,2210
+EV010,2024,November,Germany,Europe,2450
+EV010,2024,December,Germany,Europe,2980
+EV010,2025,January,Germany,Europe,1480
+EV010,2025,February,Germany,Europe,1640
+EV010,2025,March,Germany,Europe,2120
+EV010,2025,April,Germany,Europe,1890
+EV010,2025,May,Germany,Europe,2040
+EV010,2025,June,Germany,Europe,2380
+EV010,2025,July,Germany,Europe,2190
+EV010,2025,August,Germany,Europe,2050
+EV010,2025,September,Germany,Europe,2310
+EV010,2025,October,Germany,Europe,2460
+EV010,2025,November,Germany,Europe,2690
+EV010,2025,December,Germany,Europe,3240
+EV010,2026,January,Germany,Europe,1620
+EV010,2026,February,Germany,Europe,1790
+EV010,2026,March,Germany,Europe,2280
+EV010,2026,April,Germany,Europe,2050
+EV010,2026,May,Germany,Europe,2190
+EV010,2026,June,Germany,Europe,2540
+EV010,2026,July,Germany,Europe,2320
+EV010,2026,August,Germany,Europe,2180
+EV010,2026,September,Germany,Europe,2450
+EV010,2026,October,Germany,Europe,2590
+EV011,2021,August,Germany,Europe,145
+EV011,2021,September,Germany,Europe,280
+EV011,2021,October,Germany,Europe,390
+EV011,2021,November,Germany,Europe,510
+EV011,2021,December,Germany,Europe,680
+EV011,2022,January,Germany,Europe,420
+EV011,2022,February,Germany,Europe,460
+EV011,2022,March,Germany,Europe,610
+EV011,2022,April,Germany,Europe,530
+EV011,2022,May,Germany,Europe,590
+EV011,2022,June,Germany,Europe,690
+EV011,2022,July,Germany,Europe,640
+EV011,2022,August,Germany,Europe,610
+EV011,2022,September,Germany,Europe,740
+EV011,2022,October,Germany,Europe,710
+EV011,2022,November,Germany,Europe,820
+EV011,2022,December,Germany,Europe,980
+EV011,2023,January,Germany,Europe,490
+EV011,2023,February,Germany,Europe,520
+EV011,2023,March,Germany,Europe,680
+EV010,2023,April,Germany,Europe,580
+EV011,2023,May,Germany,Europe,620
+EV011,2023,June,Germany,Europe,710
+EV011,2023,July,Germany,Europe,650
+EV011,2023,August,Germany,Europe,790
+EV011,2023,September,Germany,Europe,610
+EV011,2023,October,Germany,Europe,590
+EV011,2023,November,Germany,Europe,640
+EV011,2023,December,Germany,Europe,780
+EV011,2024,January,Germany,Europe,380
+EV011,2024,February,Germany,Europe,410
+EV011,2024,March,Germany,Europe,540
+EV011,2024,April,Germany,Europe,470
+EV011,2024,May,Germany,Europe,510
+EV011,2024,June,Germany,Europe,590
+EV011,2024,July,Germany,Europe,550
+EV011,2024,August,Germany,Europe,520
+EV011,2024,September,Germany,Europe,610
+EV011,2024,October,Germany,Europe,580
+EV011,2024,November,Germany,Europe,630
+EV011,2024,December,Germany,Europe,740
+EV011,2025,January,Germany,Europe,410
+EV011,2025,February,Germany,Europe,440
+EV011,2025,March,Germany,Europe,580
+EV011,2025,April,Germany,Europe,510
+EV011,2025,May,Germany,Europe,550
+EV011,2025,June,Germany,Europe,630
+EV011,2025,July,Germany,Europe,580
+EV011,2025,August,Germany,Europe,540
+EV011,2025,September,Germany,Europe,640
+EV011,2025,October,Germany,Europe,610
+EV011,2025,November,Germany,Europe,670
+EV011,2025,December,Germany,Europe,790
+EV011,2026,January,Germany,Europe,430
+EV011,2026,February,Germany,Europe,460
+EV011,2026,March,Germany,Europe,600
+EV011,2026,April,Germany,Europe,530
+EV011,2026,May,Germany,Europe,570
+EV011,2026,June,Germany,Europe,650
+EV011,2026,July,Germany,Europe,600
+EV011,2026,August,Germany,Europe,560
+EV011,2026,September,Germany,Europe,660
+EV011,2026,October,Germany,Europe,620
+EV012,2023,November,Sweden,Europe,180
+EV012,2023,December,Sweden,Europe,490
+EV012,2024,January,Sweden,Europe,620
+EV012,2024,February,Sweden,Europe,890
+EV012,2024,March,Sweden,Europe,1340
+EV012,2024,April,Sweden,Europe,1480
+EV012,2024,May,Sweden,Europe,1620
+EV012,2024,June,Sweden,Europe,1890
+EV012,2024,July,Sweden,Europe,1210
+EV012,2024,August,Sweden,Europe,1390
+EV012,2024,September,Sweden,Europe,1740
+EV012,2024,October,Sweden,Europe,1680
+EV012,2024,November,Sweden,Europe,1820
+EV012,2024,December,Sweden,Europe,2150
+EV012,2025,January,Sweden,Europe,1120
+EV012,2025,February,Sweden,Europe,1290
+EV012,2025,March,Sweden,Europe,1680
+EV012,2025,April,Sweden,Europe,1590
+EV012,2025,May,Sweden,Europe,1740
+EV012,2025,June,Sweden,Europe,1950
+EV012,2025,July,Sweden,Europe,1320
+EV012,2025,August,Sweden,Europe,1460
+EV012,2025,September,Sweden,Europe,1810
+EV012,2025,October,Sweden,Europe,1750
+EV012,2025,November,Sweden,Europe,1890
+EV012,2025,December,Sweden,Europe,2240
+EV012,2026,January,Sweden,Europe,1190
+EV012,2026,February,Sweden,Europe,1350
+EV012,2026,March,Sweden,Europe,1760
+EV012,2026,April,Sweden,Europe,1640
+EV012,2026,May,Sweden,Europe,1810
+EV012,2026,June,Sweden,Europe,2020
+EV012,2026,July,Sweden,Europe,1380
+EV012,2026,August,Sweden,Europe,1520
+EV012,2026,September,Sweden,Europe,1880
+EV012,2026,October,Sweden,Europe,1820
+EV013,2022,May,France,Europe,420
+EV013,2022,June,France,Europe,1180
+EV013,2022,July,France,Europe,1340
+EV013,2022,August,France,Europe,1090
+EV013,2022,September,France,Europe,1820
+EV013,2022,October,France,Europe,2150
+EV013,2022,November,France,Europe,2480
+EV013,2022,December,France,Europe,3120
+EV013,2023,January,France,Europe,1290
+EV013,2023,February,France,Europe,1450
+EV013,2023,March,France,Europe,1980
+EV013,2023,April,France,Europe,1620
+EV013,2023,May,France,Europe,1790
+EV013,2023,June,France,Europe,2240
+EV013,2023,July,France,Europe,1510
+EV013,2023,August,France,Europe,1180
+EV013,2023,September,France,Europe,1640
+EV013,2023,October,France,Europe,1590
+EV013,2023,November,France,Europe,1720
+EV013,2023,December,France,Europe,2180
+EV013,2024,January,France,Europe,1140
+EV013,2024,February,France,Europe,1320
+EV013,2024,March,France,Europe,1760
+EV013,2024,April,France,Europe,1490
+EV013,2024,May,France,Europe,1580
+EV013,2024,June,France,Europe,1940
+EV013,2024,July,France,Europe,1380
+EV013,2024,August,France,Europe,1050
+EV013,2024,September,France,Europe,1480
+EV013,2024,October,France,Europe,1520
+EV013,2024,November,France,Europe,1640
+EV013,2024,December,France,Europe,1990
+EV013,2025,January,France,Europe,1080
+EV013,2025,February,France,Europe,1210
+EV013,2025,March,France,Europe,1620
+EV013,2025,April,France,Europe,1390
+EV013,2025,May,France,Europe,1470
+EV013,2025,June,France,Europe,1810
+EV013,2025,July,France,Europe,1290
+EV013,2025,August,France,Europe,980
+EV013,2025,September,France,Europe,1360
+EV013,2025,October,France,Europe,1410
+EV013,2025,November,France,Europe,1520
+EV013,2025,December,France,Europe,1840
+EV013,2026,January,France,Europe,1020
+EV013,2026,February,France,Europe,1150
+EV013,2026,March,France,Europe,1540
+EV013,2026,April,France,Europe,1310
+EV013,2026,May,France,Europe,1390
+EV013,2026,June,France,Europe,1720
+EV013,2026,July,France,Europe,1210
+EV013,2026,August,France,Europe,920
+EV013,2026,September,France,Europe,1280
+EV013,2026,October,France,Europe,1340
+EV014,2023,September,United Kingdom,Europe,195
+EV014,2023,October,United Kingdom,Europe,240
+EV014,2023,November,United Kingdom,Europe,285
+EV014,2023,December,United Kingdom,Europe,310
+EV014,2024,January,United Kingdom,Europe,220
+EV014,2024,February,United Kingdom,Europe,190
+EV014,2024,March,United Kingdom,Europe,540
+EV014,2024,April,United Kingdom,Europe,310
+EV014,2024,May,United Kingdom,Europe,340
+EV014,2024,June,United Kingdom,Europe,420
+EV014,2024,July,United Kingdom,Europe,330
+EV014,2024,August,United Kingdom,Europe,260
+EV014,2024,September,United Kingdom,Europe,580
+EV014,2024,October,United Kingdom,Europe,350
+EV014,2024,November,United Kingdom,Europe,380
+EV014,2024,December,United Kingdom,Europe,410
+EV014,2025,January,United Kingdom,Europe,260
+EV014,2025,February,United Kingdom,Europe,210
+EV014,2025,March,United Kingdom,Europe,590
+EV014,2025,April,United Kingdom,Europe,340
+EV014,2025,May,United Kingdom,Europe,370
+EV014,2025,June,United Kingdom,Europe,450
+EV014,2025,July,United Kingdom,Europe,360
+EV014,2025,August,United Kingdom,Europe,280
+EV014,2025,September,United Kingdom,Europe,610
+EV014,2025,October,United Kingdom,Europe,380
+EV014,2025,November,United Kingdom,Europe,410
+EV014,2025,December,United Kingdom,Europe,440
+EV014,2026,January,United Kingdom,Europe,280
+EV014,2026,February,United Kingdom,Europe,230
+EV014,2026,March,United Kingdom,Europe,620
+EV014,2026,April,United Kingdom,Europe,360
+EV014,2026,May,United Kingdom,Europe,390
+EV014,2026,June,United Kingdom,Europe,470
+EV014,2026,July,United Kingdom,Europe,380
+EV014,2026,August,United Kingdom,Europe,295
+EV014,2026,September,United Kingdom,Europe,640
+EV014,2026,October,United Kingdom,Europe,405
+EV015,2022,May,Japan,Asia,85
+EV015,2022,June,Japan,Asia,140
+EV015,2022,July,Japan,Asia,10
+EV015,2022,August,Japan,Asia,5
+EV015,2022,September,Japan,Asia,15
+EV015,2022,October,Japan,Asia,190
+EV015,2022,November,Japan,Asia,260
+EV015,2022,December,Japan,Asia,310
+EV015,2023,January,Japan,Asia,240
+EV015,2023,February,Japan,Asia,290
+EV015,2023,March,Japan,Asia,450
+EV015,2023,April,Japan,Asia,220
+EV015,2023,May,Japan,Asia,250
+EV015,2023,June,Japan,Asia,310
+EV015,2023,July,Japan,Asia,290
+EV015,2023,August,Japan,Asia,260
+EV015,2023,September,Japan,Asia,380
+EV015,2023,October,Japan,Asia,270
+EV015,2023,November,Japan,Asia,290
+EV015,2023,December,Japan,Asia,260
+EV015,2024,January,Japan,Asia,230
+EV015,2024,February,Japan,Asia,280
+EV015,2024,March,Japan,Asia,420
+EV015,2024,April,Japan,Asia,210
+EV015,2024,May,Japan,Asia,240
+EV015,2024,June,Japan,Asia,295
+EV015,2024,July,Japan,Asia,275
+EV015,2024,August,Japan,Asia,245
+EV015,2024,September,Japan,Asia,360
+EV015,2024,October,Japan,Asia,255
+EV015,2024,November,Japan,Asia,275
+EV015,2024,December,Japan,Asia,245
+EV015,2025,January,Japan,Asia,250
+EV015,2025,February,Japan,Asia,305
+EV015,2025,March,Japan,Asia,460
+EV015,2025,April,Japan,Asia,235
+EV015,2025,May,Japan,Asia,265
+EV015,2025,June,Japan,Asia,320
+EV015,2025,July,Japan,Asia,295
+EV015,2025,August,Japan,Asia,265
+EV015,2025,September,Japan,Asia,390
+EV015,2025,October,Japan,Asia,280
+EV015,2025,November,Japan,Asia,300
+EV015,2025,December,Japan,Asia,270
+EV015,2026,January,Japan,Asia,265
+EV015,2026,February,Japan,Asia,320
+EV015,2026,March,Japan,Asia,485
+EV015,2026,April,Japan,Asia,250
+EV015,2026,May,Japan,Asia,280
+EV015,2026,June,Japan,Asia,340
+EV015,2026,July,Japan,Asia,310
+EV015,2026,August,Japan,Asia,280
+EV015,2026,September,Japan,Asia,410
+EV015,2026,October,Japan,Asia,295
+EV016,2021,June,Germany,Europe,310
+EV016,2021,July,Germany,Europe,480
+EV016,2021,August,Germany,Europe,590
+EV016,2021,September,Germany,Europe,740
+EV016,2021,October,Germany,Europe,820
+EV016,2021,November,Germany,Europe,960
+EV016,2021,December,Germany,Europe,1180
+EV016,2022,January,Germany,Europe,620
+EV016,2022,February,Germany,Europe,710
+EV016,2022,March,Germany,Europe,980
+EV016,2022,April,Germany,Europe,810
+EV016,2022,May,Germany,Europe,890
+EV016,2022,June,Germany,Europe,1120
+EV016,2022,July,Germany,Europe,990
+EV016,2022,August,Germany,Europe,1050
+EV016,2022,September,Germany,Europe,1280
+EV016,2022,October,Germany,Europe,1210
+EV016,2022,November,Germany,Europe,1450
+EV016,2022,December,Germany,Europe,2140
+EV016,2023,January,Germany,Europe,780
+EV016,2023,February,Germany,Europe,920
+EV016,2023,March,Germany,Europe,1390
+EV016,2023,April,Germany,Europe,1180
+EV016,2023,May,Germany,Europe,1340
+EV016,2023,June,Germany,Europe,1620
+EV016,2023,July,Germany,Europe,1480
+EV016,2023,August,Germany,Europe,1950
+EV016,2023,September,Germany,Europe,1420
+EV016,2023,October,Germany,Europe,1510
+EV016,2023,November,Germany,Europe,1690
+EV016,2023,December,Germany,Europe,2180
+EV016,2024,January,Germany,Europe,910
+EV016,2024,February,Germany,Europe,1040
+EV016,2024,March,Germany,Europe,1460
+EV016,2024,April,Germany,Europe,1250
+EV016,2024,May,Germany,Europe,1380
+EV016,2024,June,Germany,Europe,1680
+EV016,2024,July,Germany,Europe,1520
+EV016,2024,August,Germany,Europe,1440
+EV016,2024,September,Germany,Europe,1690
+EV016,2024,October,Germany,Europe,1580
+EV016,2024,November,Germany,Europe,1760
+EV016,2024,December,Germany,Europe,2190
+EV016,2025,January,Germany,Europe,980
+EV016,2025,February,Germany,Europe,1120
+EV016,2025,March,Germany,Europe,1540
+EV016,2025,April,Germany,Europe,1340
+EV016,2025,May,Germany,Europe,1470
+EV016,2025,June,Germany,Europe,1760
+EV016,2025,July,Germany,Europe,1610
+EV016,2025,August,Germany,Europe,1530
+EV016,2025,September,Germany,Europe,1780
+EV016,2025,October,Germany,Europe,1670
+EV016,2025,November,Germany,Europe,1850
+EV016,2025,December,Germany,Europe,2290
+EV016,2026,January,Germany,Europe,1040
+EV016,2026,February,Germany,Europe,1190
+EV016,2026,March,Germany,Europe,1620
+EV016,2026,April,Germany,Europe,1410
+EV016,2026,May,Germany,Europe,1540
+EV016,2026,June,Germany,Europe,1840
+EV016,2026,July,Germany,Europe,1680
+EV016,2026,August,Germany,Europe,1590
+EV016,2026,September,Germany,Europe,1860
+EV016,2026,October,Germany,Europe,1740
+EV017,2020,December,USA,North America,245
+EV017,2021,January,USA,North America,1180
+EV017,2021,February,USA,North America,1640
+EV017,2021,March,USA,North America,2640
+EV017,2021,April,USA,North America,1950
+EV017,2021,May,USA,North America,2120
+EV017,2021,June,USA,North America,2465
+EV017,2021,July,USA,North America,2854
+EV017,2021,August,USA,North America,2180
+EV017,2021,September,USA,North America,2340
+EV017,2021,October,USA,North America,2848
+EV017,2021,November,USA,North America,2510
+EV017,2021,December,USA,North America,2413
+EV017,2022,January,USA,North America,2370
+EV017,2022,February,USA,North America,2001
+EV017,2022,March,USA,North America,2363
+EV017,2022,April,USA,North America,3805
+EV017,2022,May,USA,North America,5179
+EV017,2022,June,USA,North America,2910
+EV017,2022,July,USA,North America,4970
+EV017,2022,August,USA,North America,3120
+EV017,2022,September,USA,North America,2324
+EV017,2022,October,USA,North America,3055
+EV017,2022,November,USA,North America,3568
+EV017,2022,December,USA,North America,4775
+EV017,2023,January,USA,North America,2626
+EV017,2023,February,USA,North America,1783
+EV017,2023,March,USA,North America,998
+EV017,2023,April,USA,North America,1723
+EV017,2023,May,USA,North America,2819
+EV017,2023,June,USA,North America,4099
+EV017,2023,July,USA,North America,3947
+EV017,2023,August,USA,North America,4645
+EV017,2023,September,USA,North America,5872
+EV017,2023,October,USA,North America,3590
+EV017,2023,November,USA,North America,4294
+EV017,2023,December,USA,North America,4375
+EV017,2024,January,USA,North America,1295
+EV017,2024,February,USA,North America,2930
+EV017,2024,March,USA,North America,5364
+EV017,2024,April,USA,North America,4893
+EV017,2024,May,USA,North America,4254
+EV017,2024,June,USA,North America,3512
+EV017,2024,July,USA,North America,4592
+EV017,2024,August,USA,North America,5341
+EV017,2024,September,USA,North America,3390
+EV017,2024,October,USA,North America,3313
+EV017,2024,November,USA,North America,5938
+EV017,2024,December,USA,North America,6923
+EV017,2025,January,USA,North America,3120
+EV017,2025,February,USA,North America,3480
+EV017,2025,March,USA,North America,4890
+EV017,2025,April,USA,North America,4420
+EV017,2025,May,USA,North America,4680
+EV017,2025,June,USA,North America,5120
+EV017,2025,July,USA,North America,4750
+EV017,2025,August,USA,North America,5040
+EV017,2025,September,USA,North America,4610
+EV017,2025,October,USA,North America,4390
+EV017,2025,November,USA,North America,5210
+EV017,2025,December,USA,North America,6140
+EV017,2026,January,USA,North America,3340
+EV017,2026,February,USA,North America,3690
+EV017,2026,March,USA,North America,5140
+EV017,2026,April,USA,North America,4680
+EV017,2026,May,USA,North America,4920
+EV017,2026,June,USA,North America,5380
+EV017,2026,July,USA,North America,4980
+EV017,2026,August,USA,North America,5290
+EV017,2026,September,USA,North America,4850
+EV017,2026,October,USA,North America,4620
+EV018,2016,December,USA,North America,579
+EV018,2017,January,USA,North America,1162
+EV018,2017,February,USA,North America,952
+EV018,2017,March,USA,North America,978
+EV018,2017,April,USA,North America,1292
+EV018,2017,May,USA,North America,1566
+EV018,2017,June,USA,North America,1642
+EV018,2017,July,USA,North America,1971
+EV018,2017,August,USA,North America,2107
+EV018,2017,September,USA,North America,2632
+EV018,2017,October,USA,North America,2781
+EV018,2017,November,USA,North America,2987
+EV018,2017,December,USA,North America,3227
+EV018,2018,January,USA,North America,1177
+EV018,2018,February,USA,North America,1424
+EV018,2018,March,USA,North America,1774
+EV018,2018,April,USA,North America,1025
+EV018,2018,May,USA,North America,1125
+EV018,2018,June,USA,North America,1325
+EV018,2018,July,USA,North America,1175
+EV018,2018,August,USA,North America,1225
+EV018,2018,September,USA,North America,1525
+EV018,2018,October,USA,North America,1810
+EV018,2018,November,USA,North America,2040
+EV018,2018,December,USA,North America,2390
+EV018,2019,January,USA,North America,1120
+EV018,2019,February,USA,North America,1280
+EV018,2019,March,USA,North America,1910
+EV018,2019,April,USA,North America,1080
+EV018,2019,May,USA,North America,1190
+EV018,2019,June,USA,North America,1390
+EV018,2019,July,USA,North America,1240
+EV018,2019,August,USA,North America,1310
+EV018,2019,September,USA,North America,1410
+EV018,2019,October,USA,North America,1380
+EV018,2019,November,USA,North America,1460
+EV018,2019,December,USA,North America,1649
+EV018,2020,January,USA,North America,1420
+EV018,2020,February,USA,North America,1680
+EV018,2020,March,USA,North America,2772
+EV018,2020,April,USA,North America,790
+EV018,2020,May,USA,North America,860
+EV018,2020,June,USA,North America,820
+EV018,2020,July,USA,North America,1780
+EV018,2020,August,USA,North America,1940
+EV018,2020,September,USA,North America,2114
+EV018,2020,October,USA,North America,2120
+EV018,2020,November,USA,North America,2190
+EV018,2020,December,USA,North America,2268
+EV018,2021,January,USA,North America,2410
+EV018,2021,February,USA,North America,2890
+EV018,2021,March,USA,North America,3725
+EV018,2021,April,USA,North America,3640
+EV018,2021,May,USA,North America,3890
+EV018,2021,June,USA,North America,3753
+EV018,2021,July,USA,North America,2140
+EV018,2021,August,USA,North America,1580
+EV018,2021,September,USA,North America,795
+EV018,2021,October,USA,North America,10
+EV018,2021,November,USA,North America,8
+EV018,2021,December,USA,North America,7
+EV018,2022,January,USA,North America,45
+EV018,2022,February,USA,North America,85
+EV018,2022,March,USA,North America,228
+EV018,2022,April,USA,North America,1420
+EV018,2022,May,USA,North America,2310
+EV018,2022,June,USA,North America,3210
+EV018,2022,July,USA,North America,4120
+EV018,2022,August,USA,North America,4890
+EV018,2022,September,USA,North America,5695
+EV018,2022,October,USA,North America,4890
+EV018,2022,November,USA,North America,5210
+EV018,2022,December,USA,North America,6007
+EV018,2023,January,USA,North America,5890
+EV018,2023,February,USA,North America,6340
+EV018,2023,March,USA,North America,7474
+EV018,2023,April,USA,North America,4510
+EV018,2023,May,USA,North America,4680
+EV018,2023,June,USA,North America,4795
+EV018,2023,July,USA,North America,5120
+EV018,2023,August,USA,North America,5340
+EV018,2023,September,USA,North America,5385
+EV018,2023,October,USA,North America,4920
+EV018,2023,November,USA,North America,4810
+EV018,2023,December,USA,North America,3380
+EV018,2024,January,USA,North America,1840
+EV018,2024,February,USA,North America,1210
+EV018,2024,March,USA,North America,990
+EV018,2024,April,USA,North America,640
+EV018,2024,May,USA,North America,480
+EV018,2024,June,USA,North America,320
+EV018,2024,July,USA,North America,180
+EV018,2024,August,USA,North America,95
+EV018,2024,September,USA,North America,45
+EV018,2024,October,USA,North America,20
+EV018,2024,November,USA,North America,10
+EV018,2024,December,USA,North America,5
+EV018,2025,January,USA,North America,0
+EV018,2025,February,USA,North America,0
+EV018,2025,March,USA,North America,0
+EV018,2025,April,USA,North America,0
+EV018,2025,May,USA,North America,0
+EV018,2025,June,USA,North America,0
+EV018,2025,July,USA,North America,0
+EV018,2025,August,USA,North America,0
+EV018,2025,September,USA,North America,0
+EV018,2025,October,USA,North America,0
+EV018,2025,November,USA,North America,0
+EV018,2025,December,USA,North America,0
+EV018,2026,January,USA,North America,0
+EV018,2026,February,USA,North America,0
+EV018,2026,March,USA,North America,0
+EV018,2026,April,USA,North America,0
+EV018,2026,May,USA,North America,0
+EV018,2026,June,USA,North America,0
+EV018,2026,July,USA,North America,0
+EV018,2026,August,USA,North America,0
+EV018,2026,September,USA,North America,0
+EV018,2026,October,USA,North America,0
+EV019,2019,December,Germany,Europe,135
+EV019,2020,January,Germany,Europe,180
+EV019,2020,February,Germany,Europe,210
+EV019,2020,March,Germany,Europe,245
+EV019,2020,April,Germany,Europe,115
+EV019,2020,May,Germany,Europe,165
+EV019,2020,June,Germany,Europe,290
+EV019,2020,July,Germany,Europe,310
+EV019,2020,August,Germany,Europe,285
+EV019,2020,September,Germany,Europe,340
+EV019,2020,October,Germany,Europe,320
+EV019,2020,November,Germany,Europe,365
+EV019,2020,December,Germany,Europe,420
+EV019,2021,January,Germany,Europe,240
+EV019,2021,February,Germany,Europe,285
+EV019,2021,March,Germany,Europe,410
+EV019,2021,April,Germany,Europe,365
+EV019,2021,May,Germany,Europe,390
+EV019,2021,June,Germany,Europe,465
+EV019,2021,July,Germany,Europe,430
+EV019,2021,August,Germany,Europe,395
+EV019,2021,September,Germany,Europe,450
+EV019,2021,October,Germany,Europe,440
+EV019,2021,November,Germany,Europe,490
+EV019,2021,December,Germany,Europe,580
+EV019,2022,January,Germany,Europe,290
+EV019,2022,February,Germany,Europe,330
+EV019,2022,March,Germany,Europe,450
+EV019,2022,April,Germany,Europe,340
+EV019,2022,May,Germany,Europe,375
+EV019,2022,June,Germany,Europe,440
+EV019,2022,July,Germany,Europe,415
+EV019,2022,August,Germany,Europe,385
+EV019,2022,September,Germany,Europe,460
+EV019,2022,October,Germany,Europe,430
+EV019,2022,November,Germany,Europe,485
+EV019,2022,December,Germany,Europe,590
+EV019,2023,January,Germany,Europe,310
+EV019,2023,February,Germany,Europe,355
+EV019,2023,March,Germany,Europe,495
+EV019,2023,April,Germany,Europe,410
+EV019,2023,May,Germany,Europe,445
+EV019,2023,June,Germany,Europe,520
+EV019,2023,July,Germany,Europe,480
+EV019,2023,August,Germany,Europe,510
+EV019,2023,September,Germany,Europe,465
+EV019,2023,October,Germany,Europe,440
+EV019,2023,November,Germany,Europe,490
+EV019,2023,December,Germany,Europe,560
+EV019,2024,January,Germany,Europe,245
+EV019,2024,February,Germany,Europe,270
+EV019,2024,March,Germany,Europe,340
+EV019,2024,April,Germany,Europe,295
+EV019,2024,May,Germany,Europe,350
+EV019,2024,June,Germany,Europe,420
+EV019,2024,July,Germany,Europe,410
+EV019,2024,August,Germany,Europe,380
+EV019,2024,September,Germany,Europe,440
+EV019,2024,October,Germany,Europe,415
+EV019,2024,November,Germany,Europe,460
+EV019,2024,December,Germany,Europe,525
+EV019,2025,January,Germany,Europe,290
+EV019,2025,February,Germany,Europe,325
+EV019,2025,March,Germany,Europe,440
+EV019,2025,April,Germany,Europe,380
+EV019,2025,May,Germany,Europe,415
+EV019,2025,June,Germany,Europe,485
+EV019,2025,July,Germany,Europe,450
+EV019,2025,August,Germany,Europe,420
+EV019,2025,September,Germany,Europe,490
+EV019,2025,October,Germany,Europe,465
+EV019,2025,November,Germany,Europe,510
+EV019,2025,December,Germany,Europe,580
+EV019,2026,January,Germany,Europe,310
+EV019,2026,February,Germany,Europe,345
+EV019,2026,March,Germany,Europe,465
+EV019,2026,April,Germany,Europe,405
+EV019,2026,May,Germany,Europe,440
+EV019,2026,June,Germany,Europe,510
+EV019,2026,July,Germany,Europe,475
+EV019,2026,August,Germany,Europe,445
+EV019,2026,September,Germany,Europe,515
+EV019,2026,October,Germany,Europe,485
+EV020,2020,July,Sweden,Europe,215
+EV020,2020,August,Sweden,Europe,490
+EV020,2020,September,Sweden,Europe,620
+EV020,2020,October,Sweden,Europe,580
+EV020,2020,November,Sweden,Europe,640
+EV020,2020,December,Sweden,Europe,890
+EV020,2021,January,Sweden,Europe,240
+EV020,2021,February,Sweden,Europe,290
+EV020,2021,March,Sweden,Europe,460
+EV020,2021,April,Sweden,Europe,410
+EV020,2021,May,Sweden,Europe,480
+EV020,2021,June,Sweden,Europe,610
+EV020,2021,July,Sweden,Europe,390
+EV020,2021,August,Sweden,Europe,440
+EV020,2021,September,Sweden,Europe,590
+EV020,2021,October,Sweden,Europe,640
+EV020,2021,November,Sweden,Europe,720
+EV020,2021,December,Sweden,Europe,980
+EV020,2022,January,Sweden,Europe,340
+EV020,2022,February,Sweden,Europe,410
+EV020,2022,March,Sweden,Europe,620
+EV020,2022,April,Sweden,Europe,540
+EV020,2022,May,Sweden,Europe,610
+EV020,2022,June,Sweden,Europe,780
+EV020,2022,July,Sweden,Europe,490
+EV020,2022,August,Sweden,Europe,560
+EV020,2022,September,Sweden,Europe,740
+EV020,2022,October,Sweden,Europe,710
+EV020,2022,November,Sweden,Europe,820
+EV020,2022,December,Sweden,Europe,1120
+EV020,2023,January,Sweden,Europe,390
+EV020,2023,February,Sweden,Europe,450
+EV020,2023,March,Sweden,Europe,680
+EV020,2023,April,Sweden,Europe,580
+EV020,2023,May,Sweden,Europe,650
+EV020,2023,June,Sweden,Europe,840
+EV020,2023,July,Sweden,Europe,520
+EV020,2023,August,Sweden,Europe,590
+EV020,2023,September,Sweden,Europe,790
+EV020,2023,October,Sweden,Europe,750
+EV020,2023,November,Sweden,Europe,860
+EV020,2023,December,Sweden,Europe,1180
+EV020,2024,January,Sweden,Europe,360
+EV020,2024,February,Sweden,Europe,420
+EV020,2024,March,Sweden,Europe,610
+EV020,2024,April,Sweden,Europe,520
+EV020,2024,May,Sweden,Europe,590
+EV020,2024,June,Sweden,Europe,750
+EV020,2024,July,Sweden,Europe,470
+EV020,2024,August,Sweden,Europe,530
+EV020,2024,September,Sweden,Europe,710
+EV020,2024,October,Sweden,Europe,680
+EV020,2024,November,Sweden,Europe,780
+EV020,2024,December,Sweden,Europe,1040
+EV020,2025,January,Sweden,Europe,380
+EV020,2025,February,Sweden,Europe,440
+EV020,2025,March,Sweden,Europe,640
+EV020,2025,April,Sweden,Europe,550
+EV020,2025,May,Sweden,Europe,620
+EV020,2025,June,Sweden,Europe,790
+EV020,2025,July,Sweden,Europe,495
+EV020,2025,August,Sweden,Europe,560
+EV020,2025,September,Sweden,Europe,740
+EV020,2025,October,Sweden,Europe,710
+EV020,2025,November,Sweden,Europe,810
+EV020,2025,December,Sweden,Europe,1090
+EV020,2026,January,Sweden,Europe,410
+EV020,2026,February,Sweden,Europe,470
+EV020,2026,March,Sweden,Europe,670
+EV020,2026,April,Sweden,Europe,580
+EV020,2026,May,Sweden,Europe,650
+EV020,2026,June,Sweden,Europe,820
+EV020,2026,July,Sweden,Europe,520
+EV020,2026,August,Sweden,Europe,585
+EV020,2026,September,Sweden,Europe,770
+EV020,2026,October,Sweden,Europe,740
+EV021,2021,September,USA,North America,15
+EV021,2021,October,USA,North America,95
+EV021,2021,November,USA,North America,280
+EV021,2021,December,USA,North America,530
+EV021,2022,January,USA,North America,340
+EV021,2022,February,USA,North America,420
+EV021,2022,March,USA,North America,680
+EV021,2022,April,USA,North America,890
+EV021,2022,May,USA,North America,1140
+EV021,2022,June,USA,North America,1420
+EV021,2022,July,USA,North America,1380
+EV021,2022,August,USA,North America,1560
+EV021,2022,September,USA,North America,1890
+EV021,2022,October,USA,North America,1740
+EV021,2022,November,USA,North America,1920
+EV021,2022,December,USA,North America,2340
+EV021,2023,January,USA,North America,1180
+EV021,2023,February,USA,North America,1340
+EV021,2023,March,USA,North America,1790
+EV021,2023,April,USA,North America,1620
+EV021,2023,May,USA,North America,1840
+EV021,2023,June,USA,North America,2210
+EV021,2023,July,USA,North America,1950
+EV021,2023,August,USA,North America,2140
+EV021,2023,September,USA,North America,2480
+EV021,2023,October,USA,North America,1890
+EV021,2023,November,USA,North America,2050
+EV021,2023,December,USA,North America,2390
+EV021,2024,January,USA,North America,1120
+EV021,2024,February,USA,North America,1290
+EV021,2024,March,USA,North America,1640
+EV021,2024,April,USA,North America,1380
+EV021,2024,May,USA,North America,1510
+EV021,2024,June,USA,North America,1790
+EV021,2024,July,USA,North America,1580
+EV021,2024,August,USA,North America,1690
+EV021,2024,September,USA,North America,1940
+EV021,2024,October,USA,North America,1620
+EV021,2024,November,USA,North America,1780
+EV021,2024,December,USA,North America,2080
+EV021,2025,January,USA,North America,1240
+EV021,2025,February,USA,North America,1390
+EV021,2025,March,USA,North America,1780
+EV021,2025,April,USA,North America,1520
+EV021,2025,May,USA,North America,1660
+EV021,2025,June,USA,North America,1920
+EV021,2025,July,USA,North America,1710
+EV021,2025,August,USA,North America,1830
+EV021,2025,September,USA,North America,2090
+EV021,2025,October,USA,North America,1760
+EV021,2025,November,USA,North America,1910
+EV021,2025,December,USA,North America,2240
+EV021,2026,January,USA,North America,1310
+EV021,2026,February,USA,North America,1460
+EV021,2026,March,USA,North America,1850
+EV021,2026,April,USA,North America,1590
+EV021,2026,May,USA,North America,1740
+EV021,2026,June,USA,North America,2010
+EV021,2026,July,USA,North America,1790
+EV021,2026,August,USA,North America,1910
+EV021,2026,September,USA,North America,2180
+EV021,2026,October,USA,North America,1840
+EV022,2021,October,USA,North America,15
+EV022,2021,November,USA,North America,40
+EV022,2021,December,USA,North America,70
+EV022,2022,January,USA,North America,90
+EV022,2022,February,USA,North America,110
+EV022,2022,March,USA,North America,160
+EV022,2022,April,USA,North America,190
+EV022,2022,May,USA,North America,220
+EV022,2022,June,USA,North America,269
+EV022,2022,July,USA,North America,380
+EV022,2022,August,USA,North America,450
+EV022,2022,September,USA,North America,568
+EV022,2022,October,USA,North America,590
+EV022,2022,November,USA,North America,640
+EV022,2022,December,USA,North America,702
+EV022,2023,January,USA,North America,410
+EV022,2023,February,USA,North America,460
+EV022,2023,March,USA,North America,536
+EV022,2023,April,USA,North America,420
+EV022,2023,May,USA,North America,465
+EV022,2023,June,USA,North America,519
+EV022,2023,July,USA,North America,450
+EV022,2023,August,USA,North America,480
+EV022,2023,September,USA,North America,527
+EV022,2023,October,USA,North America,510
+EV022,2023,November,USA,North America,560
+EV022,2023,December,USA,North America,664
+EV022,2024,January,USA,North America,580
+EV022,2024,February,USA,North America,640
+EV022,2024,March,USA,North America,747
+EV022,2024,April,USA,North America,690
+EV022,2024,May,USA,North America,780
+EV022,2024,June,USA,North America,924
+EV022,2024,July,USA,North America,840
+EV022,2024,August,USA,North America,910
+EV022,2024,September,USA,North America,1031
+EV022,2024,October,USA,North America,920
+EV022,2024,November,USA,North America,990
+EV022,2024,December,USA,North America,1189
+EV022,2025,January,USA,North America,740
+EV022,2025,February,USA,North America,810
+EV022,2025,March,USA,North America,960
+EV022,2025,April,USA,North America,850
+EV022,2025,May,USA,North America,920
+EV022,2025,June,USA,North America,1080
+EV022,2025,July,USA,North America,950
+EV022,2025,August,USA,North America,1020
+EV022,2025,September,USA,North America,1150
+EV022,2025,October,USA,North America,1010
+EV022,2025,November,USA,North America,1090
+EV022,2025,December,USA,North America,1290
+EV022,2026,January,USA,North America,790
+EV022,2026,February,USA,North America,860
+EV022,2026,March,USA,North America,1020
+EV022,2026,April,USA,North America,910
+EV022,2026,May,USA,North America,980
+EV022,2026,June,USA,North America,1140
+EV022,2026,July,USA,North America,1010
+EV022,2026,August,USA,North America,1080
+EV022,2026,September,USA,North America,1210
+EV022,2026,October,USA,North America,1090
+EV023,2022,March,China,Asia,163
+EV023,2022,April,China,Asia,693
+EV023,2022,May,China,Asia,1707
+EV023,2022,June,China,Asia,4349
+EV023,2022,July,China,Asia,2473
+EV023,2022,August,China,Asia,3126
+EV023,2022,September,China,Asia,2928
+EV023,2022,October,China,Asia,3050
+EV023,2022,November,China,Asia,3207
+EV023,2022,December,China,Asia,1379
+EV023,2023,January,China,Asia,680
+EV023,2023,February,China,Asia,840
+EV023,2023,March,China,Asia,1120
+EV023,2023,April,China,Asia,790
+EV023,2023,May,China,Asia,910
+EV023,2023,June,China,Asia,1240
+EV023,2023,July,China,Asia,1080
+EV023,2023,August,China,Asia,1150
+EV023,2023,September,China,Asia,1320
+EV023,2023,October,China,Asia,1190
+EV023,2023,November,China,Asia,1280
+EV023,2023,December,China,Asia,1450
+EV023,2024,January,China,Asia,740
+EV023,2024,February,China,Asia,620
+EV023,2024,March,China,Asia,980
+EV023,2024,April,China,Asia,1140
+EV023,2024,May,China,Asia,1480
+EV023,2024,June,China,Asia,1690
+EV023,2024,July,China,Asia,1390
+EV023,2024,August,China,Asia,1460
+EV023,2024,September,China,Asia,1620
+EV023,2024,October,China,Asia,1510
+EV023,2024,November,China,Asia,1680
+EV023,2024,December,China,Asia,1890
+EV023,2025,January,China,Asia,890
+EV023,2025,February,China,Asia,760
+EV023,2025,March,China,Asia,1180
+EV023,2025,April,China,Asia,1290
+EV023,2025,May,China,Asia,1520
+EV023,2025,June,China,Asia,1740
+EV023,2025,July,China,Asia,1480
+EV023,2025,August,China,Asia,1560
+EV023,2025,September,China,Asia,1710
+EV023,2025,October,China,Asia,1620
+EV023,2025,November,China,Asia,1780
+EV023,2025,December,China,Asia,1960
+EV023,2026,January,China,Asia,940
+EV023,2026,February,China,Asia,810
+EV023,2026,March,China,Asia,1240
+EV023,2026,April,China,Asia,1350
+EV023,2026,May,China,Asia,1590
+EV023,2026,June,China,Asia,1810
+EV023,2026,July,China,Asia,1540
+EV023,2026,August,China,Asia,1630
+EV023,2026,September,China,Asia,1790
+EV023,2026,October,China,Asia,1680
+EV024,2023,July,China,Asia,3937
+EV024,2023,August,China,Asia,7068
+EV024,2023,September,China,Asia,8132
+EV024,2023,October,China,Asia,8741
+EV024,2023,November,China,Asia,8750
+EV024,2023,December,China,Asia,7663
+EV024,2024,January,China,Asia,1803
+EV024,2024,February,China,Asia,1161
+EV024,2024,March,China,Asia,3164
+EV024,2024,April,China,Asia,3845
+EV024,2024,May,China,Asia,4520
+EV024,2024,June,China,Asia,5480
+EV024,2024,July,China,Asia,4890
+EV024,2024,August,China,Asia,5120
+EV024,2024,September,China,Asia,6450
+EV024,2024,October,China,Asia,6890
+EV024,2024,November,China,Asia,7340
+EV024,2024,December,China,Asia,8120
+EV024,2025,January,China,Asia,4150
+EV024,2025,February,China,Asia,3680
+EV024,2025,March,China,Asia,5840
+EV024,2025,April,China,Asia,6210
+EV024,2025,May,China,Asia,6750
+EV024,2025,June,China,Asia,7420
+EV024,2025,July,China,Asia,6890
+EV024,2025,August,China,Asia,7180
+EV024,2025,September,China,Asia,7940
+EV024,2025,October,China,Asia,8310
+EV024,2025,November,China,Asia,8890
+EV024,2025,December,China,Asia,9640
+EV024,2026,January,China,Asia,4920
+EV024,2026,February,China,Asia,4380
+EV024,2026,March,China,Asia,6540
+EV024,2026,April,China,Asia,6980
+EV024,2026,May,China,Asia,7450
+EV024,2026,June,China,Asia,8120
+EV024,2026,July,China,Asia,7560
+EV024,2026,August,China,Asia,7890
+EV024,2026,September,China,Asia,8640
+EV024,2026,October,China,Asia,9120
+EV025,2020,August,China,Asia,1420
+EV025,2020,September,China,Asia,2180
+EV025,2020,October,China,Asia,2640
+EV025,2020,November,China,Asia,3120
+EV025,2020,December,China,Asia,3580
+EV025,2021,January,China,Asia,1640
+EV025,2021,February,China,Asia,1290
+EV025,2021,March,China,Asia,2150
+EV025,2021,April,China,Asia,2340
+EV025,2021,May,China,Asia,2580
+EV025,2021,June,China,Asia,2890
+EV025,2021,July,China,Asia,2740
+EV025,2021,August,China,Asia,2920
+EV025,2021,September,China,Asia,3180
+EV025,2021,October,China,Asia,3420
+EV025,2021,November,China,Asia,3690
+EV025,2021,December,China,Asia,4120
+EV025,2022,January,China,Asia,2140
+EV025,2022,February,China,Asia,1850
+EV025,2022,March,China,Asia,2680
+EV025,2022,April,China,Asia,2420
+EV025,2022,May,China,Asia,2790
+EV025,2022,June,China,Asia,3140
+EV025,2022,July,China,Asia,2980
+EV025,2022,August,China,Asia,3120
+EV025,2022,September,China,Asia,3390
+EV025,2022,October,China,Asia,3540
+EV025,2022,November,China,Asia,3810
+EV025,2022,December,China,Asia,4250
+EV025,2023,January,China,Asia,1920
+EV025,2023,February,China,Asia,2180
+EV025,2023,March,China,Asia,2840
+EV025,2023,April,China,Asia,2690
+EV025,2023,May,China,Asia,2910
+EV025,2023,June,China,Asia,3240
+EV025,2023,July,China,Asia,3050
+EV025,2023,August,China,Asia,3190
+EV025,2023,September,China,Asia,3450
+EV025,2023,October,China,Asia,3620
+EV025,2023,November,China,Asia,3890
+EV025,2023,December,China,Asia,4310
+EV025,2024,January,China,Asia,1780
+EV025,2024,February,China,Asia,1490
+EV025,2024,March,China,Asia,2340
+EV025,2024,April,China,Asia,2480
+EV025,2024,May,China,Asia,2690
+EV025,2024,June,China,Asia,2950
+EV025,2024,July,China,Asia,2780
+EV025,2024,August,China,Asia,2890
+EV025,2024,September,China,Asia,3140
+EV025,2024,October,China,Asia,3290
+EV025,2024,November,China,Asia,3520
+EV025,2024,December,China,Asia,3890
+EV025,2025,January,China,Asia,1650
+EV025,2025,February,China,Asia,1420
+EV025,2025,March,China,Asia,2190
+EV025,2025,April,China,Asia,2310
+EV025,2025,May,China,Asia,2490
+EV025,2025,June,China,Asia,2740
+EV025,2025,July,China,Asia,2580
+EV025,2025,August,China,Asia,2690
+EV025,2025,September,China,Asia,2910
+EV025,2025,October,China,Asia,3060
+EV025,2025,November,China,Asia,3280
+EV025,2025,December,China,Asia,3610
+EV025,2026,January,China,Asia,1540
+EV025,2026,February,China,Asia,1350
+EV025,2026,March,China,Asia,2040
+EV025,2026,April,China,Asia,2160
+EV025,2026,May,China,Asia,2320
+EV025,2026,June,China,Asia,2560
+EV025,2026,July,China,Asia,2410
+EV025,2026,August,China,Asia,2520
+EV025,2026,September,China,Asia,2740
+EV025,2026,October,China,Asia,2890
+EV026,2021,October,China,Asia,199
+EV026,2021,November,China,Asia,2012
+EV026,2021,December,China,Asia,3796
+EV026,2022,January,China,Asia,3530
+EV026,2022,February,China,Asia,2916
+EV026,2022,March,China,Asia,1795
+EV026,2022,April,China,Asia,2137
+EV026,2022,May,China,Asia,4330
+EV026,2022,June,China,Asia,4302
+EV026,2022,July,China,Asia,5022
+EV026,2022,August,China,Asia,7166
+EV026,2022,September,China,Asia,8276
+EV026,2022,October,China,Asia,10119
+EV026,2022,November,China,Asia,11011
+EV026,2022,December,China,Asia,11337
+EV026,2023,January,China,Asia,3116
+EV026,2023,February,China,Asia,5455
+EV026,2023,March,China,Asia,6663
+EV026,2023,April,China,Asia,6463
+EV026,2023,May,China,Asia,6312
+EV026,2023,June,China,Asia,6904
+EV026,2023,July,China,Asia,6812
+EV026,2023,August,China,Asia,6415
+EV026,2023,September,China,Asia,6210
+EV026,2023,October,China,Asia,6520
+EV026,2023,November,China,Asia,6890
+EV026,2023,December,China,Asia,7480
+EV026,2024,January,China,Asia,5240
+EV026,2024,February,China,Asia,4120
+EV026,2024,March,China,Asia,7540
+EV026,2024,April,China,Asia,11267
+EV026,2024,May,China,Asia,13480
+EV026,2024,June,China,Asia,14383
+EV026,2024,July,China,Asia,9415
+EV026,2024,August,China,Asia,10240
+EV026,2024,September,China,Asia,11450
+EV026,2024,October,China,Asia,11890
+EV026,2024,November,China,Asia,12450
+EV026,2024,December,China,Asia,13680
+EV026,2025,January,China,Asia,7840
+EV026,2025,February,China,Asia,6920
+EV026,2025,March,China,Asia,10450
+EV026,2025,April,China,Asia,11620
+EV026,2025,May,China,Asia,12480
+EV026,2025,June,China,Asia,13290
+EV026,2025,July,China,Asia,11420
+EV026,2025,August,China,Asia,12150
+EV026,2025,September,China,Asia,13120
+EV026,2025,October,China,Asia,13680
+EV026,2025,November,China,Asia,14250
+EV026,2025,December,China,Asia,15480
+EV026,2026,January,China,Asia,8450
+EV026,2026,February,China,Asia,7520
+EV026,2026,March,China,Asia,11240
+EV026,2026,April,China,Asia,12380
+EV026,2026,May,China,Asia,13190
+EV026,2026,June,China,Asia,14050
+EV026,2026,July,China,Asia,12180
+EV026,2026,August,China,Asia,12940
+EV026,2026,September,China,Asia,13890
+EV026,2026,October,China,Asia,14520
+EV027,2022,June,China,Asia,2150
+EV027,2022,July,China,Asia,7320
+EV027,2022,August,China,Asia,10450
+EV027,2022,September,China,Asia,11890
+EV027,2022,October,China,Asia,12420
+EV027,2022,November,China,Asia,13680
+EV027,2022,December,China,Asia,15140
+EV027,2023,January,China,Asia,8420
+EV027,2023,February,China,Asia,9650
+EV027,2023,March,China,Asia,11280
+EV027,2023,April,China,Asia,10450
+EV027,2023,May,China,Asia,11890
+EV027,2023,June,China,Asia,12640
+EV027,2023,July,China,Asia,11920
+EV027,2023,August,China,Asia,13150
+EV027,2023,September,China,Asia,14280
+EV027,2023,October,China,Asia,14890
+EV027,2023,November,China,Asia,15640
+EV027,2023,December,China,Asia,16920
+EV027,2024,January,China,Asia,9840
+EV027,2024,February,China,Asia,8120
+EV027,2024,March,China,Asia,12450
+EV027,2024,April,China,Asia,11890
+EV027,2024,May,China,Asia,12760
+EV027,2024,June,China,Asia,13540
+EV027,2024,July,China,Asia,12480
+EV027,2024,August,China,Asia,13290
+EV027,2024,September,China,Asia,14150
+EV027,2024,October,China,Asia,14780
+EV027,2024,November,China,Asia,15420
+EV027,2024,December,China,Asia,16680
+EV027,2025,January,China,Asia,10240
+EV027,2025,February,China,Asia,8950
+EV027,2025,March,China,Asia,13120
+EV027,2025,April,China,Asia,12540
+EV027,2025,May,China,Asia,13480
+EV027,2025,June,China,Asia,14290
+EV027,2025,July,China,Asia,13180
+EV027,2025,August,China,Asia,13950
+EV027,2025,September,China,Asia,14820
+EV027,2025,October,China,Asia,15460
+EV027,2025,November,China,Asia,16120
+EV027,2025,December,China,Asia,17390
+EV027,2026,January,China,Asia,10850
+EV027,2026,February,China,Asia,9420
+EV027,2026,March,China,Asia,13780
+EV027,2026,April,China,Asia,13150
+EV027,2026,May,China,Asia,14090
+EV027,2026,June,China,Asia,14920
+EV027,2026,July,China,Asia,13840
+EV027,2026,August,China,Asia,14590
+EV027,2026,September,China,Asia,15480
+EV027,2026,October,China,Asia,16120
+EV028,2017,March,China,Asia,1120
+EV028,2017,April,China,Asia,1480
+EV028,2017,May,China,Asia,1890
+EV028,2017,June,China,Asia,2340
+EV028,2017,July,China,Asia,2680
+EV028,2017,August,China,Asia,3120
+EV028,2017,September,China,Asia,3490
+EV028,2017,October,China,Asia,3820
+EV028,2017,November,China,Asia,4190
+EV028,2017,December,China,Asia,4650
+EV028,2018,January,China,Asia,2140
+EV028,2018,February,China,Asia,1890
+EV028,2018,March,China,Asia,2850
+EV028,2018,April,China,Asia,3240
+EV028,2018,May,China,Asia,3680
+EV028,2018,June,China,Asia,4120
+EV028,2018,July,China,Asia,3890
+EV028,2018,August,China,Asia,4150
+EV028,2018,September,China,Asia,4480
+EV028,2018,October,China,Asia,4720
+EV028,2018,November,China,Asia,5140
+EV028,2018,December,China,Asia,5680
+EV028,2019,January,China,Asia,2640
+EV028,2019,February,China,Asia,2180
+EV028,2019,March,China,Asia,3420
+EV028,2019,April,China,Asia,3190
+EV028,2019,May,China,Asia,3540
+EV028,2019,June,China,Asia,3980
+EV028,2019,July,China,Asia,2840
+EV028,2019,August,China,Asia,2960
+EV028,2019,September,China,Asia,3280
+EV028,2019,October,China,Asia,3450
+EV028,2019,November,China,Asia,3790
+EV028,2019,December,China,Asia,4210
+EV028,2020,January,China,Asia,1950
+EV028,2020,February,China,Asia,980
+EV028,2020,March,China,Asia,2140
+EV028,2020,April,China,Asia,2580
+EV028,2020,May,China,Asia,2940
+EV028,2020,June,China,Asia,3380
+EV028,2020,July,China,Asia,3210
+EV028,2020,August,China,Asia,3560
+EV028,2020,September,China,Asia,3920
+EV028,2020,October,China,Asia,4280
+EV028,2020,November,China,Asia,4690
+EV028,2020,December,China,Asia,5180
+EV028,2021,January,China,Asia,3420
+EV028,2021,February,China,Asia,2890
+EV028,2021,March,China,Asia,4560
+EV028,2021,April,China,Asia,4920
+EV028,2021,May,China,Asia,5380
+EV028,2021,June,China,Asia,5840
+EV028,2021,July,China,Asia,5610
+EV028,2021,August,China,Asia,6120
+EV028,2021,September,China,Asia,6590
+EV028,2021,October,China,Asia,7140
+EV028,2021,November,China,Asia,7680
+EV028,2021,December,China,Asia,8450
+EV028,2022,January,China,Asia,5420
+EV028,2022,February,China,Asia,4680
+EV028,2022,March,China,Asia,6890
+EV028,2022,April,China,Asia,5940
+EV028,2022,May,China,Asia,6480
+EV028,2022,June,China,Asia,7120
+EV028,2022,July,China,Asia,6850
+EV028,2022,August,China,Asia,7240
+EV028,2022,September,China,Asia,7690
+EV028,2022,October,China,Asia,7980
+EV028,2022,November,China,Asia,8340
+EV028,2022,December,China,Asia,8920
+EV028,2023,January,China,Asia,3890
+EV028,2023,February,China,Asia,4250
+EV028,2023,March,China,Asia,5480
+EV028,2023,April,China,Asia,5120
+EV028,2023,May,China,Asia,5590
+EV028,2023,June,China,Asia,6040
+EV028,2023,July,China,Asia,5720
+EV028,2023,August,China,Asia,6150
+EV028,2023,September,China,Asia,6480
+EV028,2023,October,China,Asia,6790
+EV028,2023,November,China,Asia,7120
+EV028,2023,December,China,Asia,7640
+EV028,2024,January,China,Asia,3450
+EV028,2024,February,China,Asia,2980
+EV028,2024,March,China,Asia,4620
+EV028,2024,April,China,Asia,4480
+EV028,2024,May,China,Asia,4890
+EV028,2024,June,China,Asia,5240
+EV028,2024,July,China,Asia,4950
+EV028,2024,August,China,Asia,5310
+EV028,2024,September,China,Asia,5640
+EV028,2024,October,China,Asia,5890
+EV028,2024,November,China,Asia,6180
+EV028,2024,December,China,Asia,6620
+EV028,2025,January,China,Asia,3180
+EV028,2025,February,China,Asia,2740
+EV028,2025,March,China,Asia,4290
+EV028,2025,April,China,Asia,4150
+EV028,2025,May,China,Asia,4520
+EV028,2025,June,China,Asia,4860
+EV028,2025,July,China,Asia,4590
+EV028,2025,August,China,Asia,4910
+EV028,2025,September,China,Asia,5210
+EV028,2025,October,China,Asia,5450
+EV028,2025,November,China,Asia,5720
+EV028,2025,December,China,Asia,6140
+EV028,2026,January,China,Asia,2940
+EV028,2026,February,China,Asia,2560
+EV028,2026,March,China,Asia,3980
+EV028,2026,April,China,Asia,3840
+EV028,2026,May,China,Asia,4190
+EV028,2026,June,China,Asia,4510
+EV028,2026,July,China,Asia,4260
+EV028,2026,August,China,Asia,4560
+EV028,2026,September,China,Asia,4840
+EV028,2026,October,China,Asia,5080
+EV029,2020,November,China,Asia,2016
+EV029,2020,December,China,Asia,3450
+EV029,2021,January,China,Asia,2084
+EV029,2021,February,China,Asia,1890
+EV029,2021,March,China,Asia,2640
+EV029,2021,April,China,Asia,2980
+EV029,2021,May,China,Asia,3120
+EV029,2021,June,China,Asia,3490
+EV029,2021,July,China,Asia,3820
+EV029,2021,August,China,Asia,4150
+EV029,2021,September,China,Asia,5085
+EV029,2021,October,China,Asia,7845
+EV029,2021,November,China,Asia,8855
+EV029,2021,December,China,Asia,10685
+EV029,2022,January,China,Asia,9020
+EV029,2022,February,China,Asia,4120
+EV029,2022,March,China,Asia,6340
+EV029,2022,April,China,Asia,2980
+EV029,2022,May,China,Asia,4650
+EV029,2022,June,China,Asia,6120
+EV029,2022,July,China,Asia,5890
+EV029,2022,August,China,Asia,6420
+EV029,2022,September,China,Asia,6950
+EV029,2022,October,China,Asia,6210
+EV029,2022,November,China,Asia,6540
+EV029,2022,December,China,Asia,7180
+EV029,2023,January,China,Asia,2840
+EV029,2023,February,China,Asia,3450
+EV029,2023,March,China,Asia,4890
+EV029,2023,April,China,Asia,5120
+EV029,2023,May,China,Asia,5640
+EV029,2023,June,China,Asia,6280
+EV029,2023,July,China,Asia,5940
+EV029,2023,August,China,Asia,6310
+EV029,2023,September,China,Asia,6750
+EV029,2023,October,China,Asia,7120
+EV029,2023,November,China,Asia,7480
+EV029,2023,December,China,Asia,7950
+EV029,2024,January,China,Asia,3620
+EV029,2024,February,China,Asia,2940
+EV029,2024,March,China,Asia,4580
+EV029,2024,April,China,Asia,4320
+EV029,2024,May,China,Asia,4790
+EV029,2024,June,China,Asia,5180
+EV029,2024,July,China,Asia,4850
+EV029,2024,August,China,Asia,5120
+EV029,2024,September,China,Asia,5490
+EV029,2024,October,China,Asia,5780
+EV029,2024,November,China,Asia,6040
+EV029,2024,December,China,Asia,6490
+EV029,2025,January,China,Asia,3380
+EV029,2025,February,China,Asia,2810
+EV029,2025,March,China,Asia,4320
+EV029,2025,April,China,Asia,4150
+EV029,2025,May,China,Asia,4510
+EV029,2025,June,China,Asia,4890
+EV029,2025,July,China,Asia,4620
+EV029,2025,August,China,Asia,4880
+EV029,2025,September,China,Asia,5210
+EV029,2025,October,China,Asia,5480
+EV029,2025,November,China,Asia,5740
+EV029,2025,December,China,Asia,6150
+EV029,2026,January,China,Asia,3190
+EV029,2026,February,China,Asia,2680
+EV029,2026,March,China,Asia,4090
+EV029,2026,April,China,Asia,3920
+EV029,2026,May,China,Asia,4280
+EV029,2026,June,China,Asia,4640
+EV029,2026,July,China,Asia,4380
+EV029,2026,August,China,Asia,4620
+EV029,2026,September,China,Asia,4950
+EV029,2026,October,China,Asia,5190
+EV030,2021,February,China,Asia,410
+EV030,2021,March,China,Asia,780
+EV030,2021,April,China,Asia,920
+EV030,2021,May,China,Asia,1040
+EV030,2021,June,China,Asia,1180
+EV030,2021,July,China,Asia,990
+EV030,2021,August,China,Asia,1060
+EV030,2021,September,China,Asia,1210
+EV030,2021,October,China,Asia,1140
+EV030,2021,November,China,Asia,1290
+EV030,2021,December,China,Asia,1480
+EV030,2022,January,China,Asia,840
+EV030,2022,February,China,Asia,710
+EV030,2022,March,China,Asia,1020
+EV030,2022,April,China,Asia,690
+EV030,2022,May,China,Asia,880
+EV030,2022,June,China,Asia,1090
+EV030,2022,July,China,Asia,980
+EV030,2022,August,China,Asia,1040
+EV030,2022,September,China,Asia,1150
+EV030,2022,October,China,Asia,1190
+EV030,2022,November,China,Asia,1260
+EV030,2022,December,China,Asia,1410
+EV030,2023,January,China,Asia,720
+EV030,2023,February,China,Asia,790
+EV030,2023,March,China,Asia,960
+EV030,2023,April,China,Asia,890
+EV030,2023,May,China,Asia,940
+EV030,2023,June,China,Asia,1050
+EV030,2023,July,China,Asia,910
+EV030,2023,August,China,Asia,970
+EV030,2023,September,China,Asia,1080
+EV030,2023,October,China,Asia,1120
+EV030,2023,November,China,Asia,1190
+EV030,2023,December,China,Asia,1320
+EV030,2024,January,China,Asia,640
+EV030,2024,February,China,Asia,580
+EV030,2024,March,China,Asia,820
+EV030,2024,April,China,Asia,780
+EV030,2024,May,China,Asia,840
+EV030,2024,June,China,Asia,920
+EV030,2024,July,China,Asia,810
+EV030,2024,August,China,Asia,860
+EV030,2024,September,China,Asia,940
+EV030,2024,October,China,Asia,990
+EV030,2024,November,China,Asia,1050
+EV030,2024,December,China,Asia,1160
+EV030,2025,January,China,Asia,590
+EV030,2025,February,China,Asia,530
+EV030,2025,March,China,Asia,760
+EV030,2025,April,China,Asia,720
+EV030,2025,May,China,Asia,780
+EV030,2025,June,China,Asia,850
+EV030,2025,July,China,Asia,750
+EV030,2025,August,China,Asia,790
+EV030,2025,September,China,Asia,870
+EV030,2025,October,China,Asia,910
+EV030,2025,November,China,Asia,970
+EV030,2025,December,China,Asia,1080
+EV030,2026,January,China,Asia,540
+EV030,2026,February,China,Asia,490
+EV030,2026,March,China,Asia,710
+EV030,2026,April,China,Asia,670
+EV030,2026,May,China,Asia,730
+EV030,2026,June,China,Asia,790
+EV030,2026,July,China,Asia,690
+EV030,2026,August,China,Asia,740
+EV030,2026,September,China,Asia,810
+EV030,2026,October,China,Asia,850
+EV031,2024,March,China,Asia,3420
+EV031,2024,April,China,Asia,4850
+EV031,2024,May,China,Asia,5640
+EV031,2024,June,China,Asia,6420
+EV031,2024,July,China,Asia,6180
+EV031,2024,August,China,Asia,6890
+EV031,2024,September,China,Asia,7450
+EV031,2024,October,China,Asia,7920
+EV031,2024,November,China,Asia,8460
+EV031,2024,December,China,Asia,9150
+EV031,2025,January,China,Asia,5420
+EV031,2025,February,China,Asia,4890
+EV031,2025,March,China,Asia,7240
+EV031,2025,April,China,Asia,7680
+EV031,2025,May,China,Asia,8190
+EV031,2025,June,China,Asia,8840
+EV031,2025,July,China,Asia,8310
+EV031,2025,August,China,Asia,8750
+EV031,2025,September,China,Asia,9340
+EV031,2025,October,China,Asia,9820
+EV031,2025,November,China,Asia,10450
+EV031,2025,December,China,Asia,11280
+EV031,2026,January,China,Asia,6450
+EV031,2026,February,China,Asia,5820
+EV031,2026,March,China,Asia,8340
+EV031,2026,April,China,Asia,8790
+EV031,2026,May,China,Asia,9260
+EV031,2026,June,China,Asia,9940
+EV031,2026,July,China,Asia,9380
+EV031,2026,August,China,Asia,9850
+EV031,2026,September,China,Asia,10520
+EV031,2026,October,China,Asia,10980
+EV032,2022,September,Vietnam,Asia,100
+EV032,2022,October,Vietnam,Asia,340
+EV032,2022,November,Vietnam,Asia,590
+EV032,2022,December,Vietnam,Asia,2730
+EV032,2023,January,Vietnam,Asia,204
+EV032,2023,February,Vietnam,Asia,266
+EV032,2023,March,Vietnam,Asia,395
+EV032,2023,April,Vietnam,Asia,1232
+EV032,2023,May,Vietnam,Asia,1274
+EV032,2023,June,Vietnam,Asia,1184
+EV032,2023,July,Vietnam,Asia,443
+EV032,2023,August,Vietnam,Asia,480
+EV032,2023,September,Vietnam,Asia,560
+EV032,2023,October,Vietnam,Asia,640
+EV032,2023,November,Vietnam,Asia,790
+EV032,2023,December,Vietnam,Asia,1120
+EV032,2024,January,Vietnam,Asia,510
+EV032,2024,February,Vietnam,Asia,380
+EV032,2024,March,Vietnam,Asia,640
+EV032,2024,April,Vietnam,Asia,720
+EV032,2024,May,Vietnam,Asia,810
+EV032,2024,June,Vietnam,Asia,950
+EV032,2024,July,Vietnam,Asia,890
+EV032,2024,August,Vietnam,Asia,960
+EV032,2024,September,Vietnam,Asia,1080
+EV032,2024,October,Vietnam,Asia,1140
+EV032,2024,November,Vietnam,Asia,1250
+EV032,2024,December,Vietnam,Asia,1490
+EV032,2025,January,Vietnam,Asia,680
+EV032,2025,February,Vietnam,Asia,540
+EV032,2025,March,Vietnam,Asia,790
+EV032,2025,April,Vietnam,Asia,860
+EV032,2025,May,Vietnam,Asia,940
+EV032,2025,June,Vietnam,Asia,1090
+EV032,2025,July,Vietnam,Asia,1020
+EV032,2025,August,Vietnam,Asia,1110
+EV032,2025,September,Vietnam,Asia,1240
+EV032,2025,October,Vietnam,Asia,1310
+EV032,2025,November,Vietnam,Asia,1420
+EV032,2025,December,Vietnam,Asia,1680
+EV032,2026,January,Vietnam,Asia,750
+EV032,2026,February,Vietnam,Asia,610
+EV032,2026,March,Vietnam,Asia,880
+EV032,2026,April,Vietnam,Asia,950
+EV032,2026,May,Vietnam,Asia,1040
+EV032,2026,June,Vietnam,Asia,1190
+EV032,2026,July,Vietnam,Asia,1120
+EV032,2026,August,Vietnam,Asia,1210
+EV032,2026,September,Vietnam,Asia,1350
+EV032,2026,October,Vietnam,Asia,1440
+EV033,2021,April,China,Asia,1120
+EV033,2021,May,China,Asia,2180
+EV033,2021,June,China,Asia,2640
+EV033,2021,July,China,Asia,3120
+EV033,2021,August,China,Asia,3490
+EV033,2021,September,China,Asia,3850
+EV033,2021,October,China,Asia,4320
+EV033,2021,November,China,Asia,5140
+EV033,2021,December,China,Asia,6280
+EV033,2022,January,China,Asia,6420
+EV033,2022,February,China,Asia,4180
+EV033,2022,March,China,Asia,9540
+EV033,2022,April,China,Asia,6890
+EV033,2022,May,China,Asia,8420
+EV033,2022,June,China,Asia,10240
+EV033,2022,July,China,Asia,11480
+EV033,2022,August,China,Asia,12150
+EV033,2022,September,China,Asia,13420
+EV033,2022,October,China,Asia,12890
+EV033,2022,November,China,Asia,13640
+EV033,2022,December,China,Asia,14920
+EV033,2023,January,China,Asia,5420
+EV033,2023,February,China,Asia,12980
+EV033,2023,March,China,Asia,14520
+EV033,2023,April,China,Asia,21065
+EV033,2023,May,China,Asia,19306
+EV033,2023,June,China,Asia,20537
+EV033,2023,July,China,Asia,17861
+EV033,2023,August,China,Asia,26713
+EV033,2023,September,China,Asia,27004
+EV033,2023,October,China,Asia,22840
+EV033,2023,November,China,Asia,21450
+EV033,2023,December,China,Asia,23180
+EV033,2024,January,China,Asia,10420
+EV033,2024,February,China,Asia,8650
+EV033,2024,March,China,Asia,14280
+EV033,2024,April,China,Asia,13540
+EV033,2024,May,China,Asia,15120
+EV033,2024,June,China,Asia,16480
+EV033,2024,July,China,Asia,14890
+EV033,2024,August,China,Asia,15740
+EV033,2024,September,China,Asia,17120
+EV033,2024,October,China,Asia,17890
+EV033,2024,November,China,Asia,18640
+EV033,2024,December,China,Asia,20150
+EV033,2025,January,China,Asia,11240
+EV033,2025,February,China,Asia,9480
+EV033,2025,March,China,Asia,15120
+EV033,2025,April,China,Asia,14390
+EV033,2025,May,China,Asia,15840
+EV033,2025,June,China,Asia,17190
+EV033,2025,July,China,Asia,15640
+EV033,2025,August,China,Asia,16480
+EV033,2025,September,China,Asia,17850
+EV033,2025,October,China,Asia,18520
+EV033,2025,November,China,Asia,19340
+EV033,2025,December,China,Asia,20890
+EV033,2026,January,China,Asia,11890
+EV033,2026,February,China,Asia,10120
+EV033,2026,March,China,Asia,15840
+EV033,2026,April,China,Asia,14980
+EV033,2026,May,China,Asia,16420
+EV033,2026,June,China,Asia,17810
+EV033,2026,July,China,Asia,16240
+EV033,2026,August,China,Asia,17090
+EV033,2026,September,China,Asia,18460
+EV033,2026,October,China,Asia,19180
+EV034,2024,January,China,Asia,1840
+EV034,2024,February,China,Asia,1520
+EV034,2024,March,China,Asia,2640
+EV034,2024,April,China,Asia,3180
+EV034,2024,May,China,Asia,3690
+EV034,2024,June,China,Asia,4120
+EV034,2024,July,China,Asia,3890
+EV034,2024,August,China,Asia,4340
+EV034,2024,September,China,Asia,4780
+EV034,2024,October,China,Asia,5120
+EV034,2024,November,China,Asia,5490
+EV034,2024,December,China,Asia,5980
+EV034,2025,January,China,Asia,3420
+EV034,2025,February,China,Asia,2980
+EV034,2025,March,China,Asia,4560
+EV034,2025,April,China,Asia,4890
+EV034,2025,May,China,Asia,5240
+EV034,2025,June,China,Asia,5680
+EV034,2025,July,China,Asia,5310
+EV034,2025,August,China,Asia,5740
+EV034,2025,September,China,Asia,6190
+EV034,2025,October,China,Asia,6540
+EV034,2025,November,China,Asia,6920
+EV034,2025,December,China,Asia,7450
+EV034,2026,January,China,Asia,4180
+EV034,2026,February,China,Asia,3640
+EV034,2026,March,China,Asia,5320
+EV034,2026,April,China,Asia,5690
+EV034,2026,May,China,Asia,6040
+EV034,2026,June,China,Asia,6480
+EV034,2026,July,China,Asia,6120
+EV034,2026,August,China,Asia,6550
+EV034,2026,September,China,Asia,6980
+EV034,2026,October,China,Asia,7340
+EV035,2024,April,China,Asia,2381
+EV035,2024,May,China,Asia,12965
+EV035,2024,June,China,Asia,23864
+EV035,2024,July,China,Asia,24856
+EV035,2024,August,China,Asia,24897
+EV035,2024,September,China,Asia,25393
+EV035,2024,October,China,Asia,25814
+EV035,2024,November,China,Asia,24380
+EV035,2024,December,China,Asia,27769
+EV035,2025,January,China,Asia,13918
+EV035,2025,February,China,Asia,12450
+EV035,2025,March,China,Asia,18920
+EV035,2025,April,China,Asia,20450
+EV035,2025,May,China,Asia,21890
+EV035,2025,June,China,Asia,23410
+EV035,2025,July,China,Asia,21950
+EV035,2025,August,China,Asia,22840
+EV035,2025,September,China,Asia,24120
+EV035,2025,October,China,Asia,24980
+EV035,2025,November,China,Asia,25640
+EV035,2025,December,China,Asia,28120
+EV035,2026,January,China,Asia,15120
+EV035,2026,February,China,Asia,13480
+EV035,2026,March,China,Asia,19840
+EV035,2026,April,China,Asia,21320
+EV035,2026,May,China,Asia,22690
+EV035,2026,June,China,Asia,24180
+EV035,2026,July,China,Asia,22740
+EV035,2026,August,China,Asia,23590
+EV035,2026,September,China,Asia,24860
+EV035,2026,October,China,Asia,25740
+EV036,2020,July,China,Asia,7348
+EV036,2020,August,China,Asia,15000
+EV036,2020,September,China,Asia,14495
+EV036,2020,October,China,Asia,20631
+EV036,2020,November,China,Asia,33094
+EV036,2020,December,China,Asia,35388
+EV036,2021,January,China,Asia,25778
+EV036,2021,February,China,Asia,17307
+EV036,2021,March,China,Asia,29413
+EV036,2021,April,China,Asia,26592
+EV036,2021,May,China,Asia,26742
+EV036,2021,June,China,Asia,27795
+EV036,2021,July,China,Asia,27347
+EV036,2021,August,China,Asia,32847
+EV036,2021,September,China,Asia,35169
+EV036,2021,October,China,Asia,39128
+EV036,2021,November,China,Asia,40395
+EV036,2021,December,China,Asia,50561
+EV036,2022,January,China,Asia,26473
+EV036,2022,February,China,Asia,26116
+EV036,2022,March,China,Asia,41980
+EV036,2022,April,China,Asia,24908
+EV036,2022,May,China,Asia,29169
+EV036,2022,June,China,Asia,39778
+EV036,2022,July,China,Asia,37128
+EV036,2022,August,China,Asia,33866
+EV036,2022,September,China,Asia,37416
+EV036,2022,October,China,Asia,34334
+EV036,2022,November,China,Asia,31982
+EV036,2022,December,China,Asia,34523
+EV036,2023,January,China,Asia,16416
+EV036,2023,February,China,Asia,30267
+EV036,2023,March,China,Asia,23159
+EV036,2023,April,China,Asia,18086
+EV036,2023,May,China,Asia,20348
+EV036,2023,June,China,Asia,13763
+EV036,2023,July,China,Asia,15499
+EV036,2023,August,China,Asia,15854
+EV036,2023,September,China,Asia,16159
+EV036,2023,October,China,Asia,20337
+EV036,2023,November,China,Asia,22929
+EV036,2023,December,China,Asia,25017
+EV036,2024,January,China,Asia,15520
+EV036,2024,February,China,Asia,12649
+EV036,2024,March,China,Asia,16046
+EV036,2024,April,China,Asia,12531
+EV036,2024,May,China,Asia,14120
+EV036,2024,June,China,Asia,15480
+EV036,2024,July,China,Asia,16890
+EV036,2024,August,China,Asia,21450
+EV036,2024,September,China,Asia,28910
+EV036,2024,October,China,Asia,34120
+EV036,2024,November,China,Asia,36840
+EV036,2024,December,China,Asia,38950
+EV036,2025,January,China,Asia,24180
+EV036,2025,February,China,Asia,21450
+EV036,2025,March,China,Asia,27890
+EV036,2025,April,China,Asia,25640
+EV036,2025,May,China,Asia,26920
+EV036,2025,June,China,Asia,28450
+EV036,2025,July,China,Asia,26180
+EV036,2025,August,China,Asia,27540
+EV036,2025,September,China,Asia,29810
+EV036,2025,October,China,Asia,31420
+EV036,2025,November,China,Asia,33190
+EV036,2025,December,China,Asia,35640
+EV036,2026,January,China,Asia,22840
+EV036,2026,February,China,Asia,19920
+EV036,2026,March,China,Asia,26140
+EV036,2026,April,China,Asia,24380
+EV036,2026,May,China,Asia,25690
+EV036,2026,June,China,Asia,27120
+EV036,2026,July,China,Asia,24980
+EV036,2026,August,China,Asia,26340
+EV036,2026,September,China,Asia,28450
+EV036,2026,October,China,Asia,29890
+EV037,2024,April,China,Asia,7058
+EV037,2024,May,China,Asia,8630
+EV037,2024,June,China,Asia,14296
+EV037,2024,July,China,Asia,13120
+EV037,2024,August,China,Asia,13111
+EV037,2024,September,China,Asia,13559
+EV037,2024,October,China,Asia,20726
+EV037,2024,November,China,Asia,23156
+EV037,2024,December,China,Asia,25815
+EV037,2025,January,China,Asia,22897
+EV037,2025,February,China,Asia,23728
+EV037,2025,March,China,Asia,29244
+EV037,2025,April,China,Asia,28585
+EV037,2025,May,China,Asia,27450
+EV037,2025,June,China,Asia,28910
+EV037,2025,July,China,Asia,26480
+EV037,2025,August,China,Asia,27820
+EV037,2025,September,China,Asia,29340
+EV037,2025,October,China,Asia,30450
+EV037,2025,November,China,Asia,31890
+EV037,2025,December,China,Asia,34120
+EV037,2026,January,China,Asia,24650
+EV037,2026,February,China,Asia,22180
+EV037,2026,March,China,Asia,28450
+EV037,2026,April,China,Asia,29120
+EV037,2026,May,China,Asia,30480
+EV037,2026,June,China,Asia,31950
+EV037,2026,July,China,Asia,29840
+EV037,2026,August,China,Asia,31120
+EV037,2026,September,China,Asia,32680
+EV037,2026,October,China,Asia,33940
+EV038,2024,October,France,Europe,1180
+EV038,2024,November,France,Europe,3420
+EV038,2024,December,France,Europe,5390
+EV038,2025,January,France,Europe,2480
+EV038,2025,February,France,Europe,2890
+EV038,2025,March,France,Europe,3940
+EV038,2025,April,France,Europe,3320
+EV038,2025,May,France,Europe,3680
+EV038,2025,June,France,Europe,4290
+EV038,2025,July,France,Europe,3120
+EV038,2025,August,France,Europe,2450
+EV038,2025,September,France,Europe,3540
+EV038,2025,October,France,Europe,3780
+EV038,2025,November,France,Europe,4120
+EV038,2025,December,France,Europe,4890
+EV038,2026,January,France,Europe,2740
+EV038,2026,February,France,Europe,3150
+EV038,2026,March,France,Europe,4280
+EV038,2026,April,France,Europe,3640
+EV038,2026,May,France,Europe,3920
+EV038,2026,June,France,Europe,4560
+EV038,2026,July,France,Europe,3390
+EV038,2026,August,France,Europe,2680
+EV038,2026,September,France,Europe,3820
+EV038,2026,October,France,Europe,4050
+EV039,2019,November,France,Europe,190
+EV039,2019,December,France,Europe,450
+EV039,2020,January,France,Europe,2537
+EV039,2020,February,France,Europe,2489
+EV039,2020,March,France,Europe,1240
+EV039,2020,April,France,Europe,310
+EV039,2020,May,France,Europe,890
+EV039,2020,June,France,Europe,1980
+EV039,2020,July,France,Europe,1450
+EV039,2020,August,France,Europe,1120
+EV039,2020,September,France,Europe,1640
+EV039,2020,October,France,Europe,1580
+EV039,2020,November,France,Europe,1720
+EV039,2020,December,France,Europe,2190
+EV039,2021,January,France,Europe,1280
+EV039,2021,February,France,Europe,1420
+EV039,2021,March,France,Europe,1890
+EV039,2021,April,France,Europe,1450
+EV039,2021,May,France,Europe,1520
+EV039,2021,June,France,Europe,1840
+EV039,2021,July,France,Europe,1290
+EV039,2021,August,France,Europe,980
+EV039,2021,September,France,Europe,1460
+EV039,2021,October,France,Europe,1510
+EV039,2021,November,France,Europe,1640
+EV039,2021,December,France,Europe,1980
+EV039,2022,January,France,Europe,1340
+EV039,2022,February,France,Europe,1490
+EV039,2022,March,France,Europe,1960
+EV039,2022,April,France,Europe,1540
+EV039,2022,May,France,Europe,1620
+EV039,2022,June,France,Europe,1940
+EV039,2022,July,France,Europe,1380
+EV039,2022,August,France,Europe,1040
+EV039,2022,September,France,Europe,1520
+EV039,2022,October,France,Europe,1590
+EV039,2022,November,France,Europe,1710
+EV039,2022,December,France,Europe,2080
+EV039,2023,January,France,Europe,1620
+EV039,2023,February,France,Europe,1780
+EV039,2023,March,France,Europe,2340
+EV039,2023,April,France,Europe,1890
+EV039,2023,May,France,Europe,1960
+EV039,2023,June,France,Europe,2380
+EV039,2023,July,France,Europe,1690
+EV039,2023,August,France,Europe,1280
+EV039,2023,September,France,Europe,1840
+EV039,2023,October,France,Europe,1910
+EV039,2023,November,France,Europe,2050
+EV039,2023,December,France,Europe,2490
+EV039,2024,January,France,Europe,1740
+EV039,2024,February,France,Europe,1890
+EV039,2024,March,France,Europe,2480
+EV039,2024,April,France,Europe,1980
+EV039,2024,May,France,Europe,2060
+EV039,2024,June,France,Europe,2490
+EV039,2024,July,France,Europe,1780
+EV039,2024,August,France,Europe,1340
+EV039,2024,September,France,Europe,1920
+EV039,2024,October,France,Europe,1990
+EV039,2024,November,France,Europe,2140
+EV039,2024,December,France,Europe,2580
+EV039,2025,January,France,Europe,1650
+EV039,2025,February,France,Europe,1790
+EV039,2025,March,France,Europe,2320
+EV039,2025,April,France,Europe,1860
+EV039,2025,May,France,Europe,1940
+EV039,2025,June,France,Europe,2350
+EV039,2025,July,France,Europe,1680
+EV039,2025,August,France,Europe,1260
+EV039,2025,September,France,Europe,1810
+EV039,2025,October,France,Europe,1880
+EV039,2025,November,France,Europe,2020
+EV039,2025,December,France,Europe,2440
+EV039,2026,January,France,Europe,1580
+EV039,2026,February,France,Europe,1710
+EV039,2026,March,France,Europe,2210
+EV039,2026,April,France,Europe,1780
+EV039,2026,May,France,Europe,1850
+EV039,2026,June,France,Europe,2240
+EV039,2026,July,France,Europe,1610
+EV039,2026,August,France,Europe,1210
+EV039,2026,September,France,Europe,1740
+EV039,2026,October,France,Europe,1810
+EV040,2021,May,Czech Republic,Europe,240
+EV040,2021,June,Czech Republic,Europe,410
+EV040,2021,July,Czech Republic,Europe,380
+EV040,2021,August,Czech Republic,Europe,350
+EV040,2021,September,Czech Republic,Europe,460
+EV040,2021,October,Czech Republic,Europe,490
+EV040,2021,November,Czech Republic,Europe,540
+EV040,2021,December,Czech Republic,Europe,620
+EV040,2022,January,Czech Republic,Europe,310
+EV040,2022,February,Czech Republic,Europe,340
+EV040,2022,March,Czech Republic,Europe,480
+EV040,2022,April,Czech Republic,Europe,410
+EV040,2022,May,Czech Republic,Europe,450
+EV040,2022,June,Czech Republic,Europe,520
+EV040,2022,July,Czech Republic,Europe,470
+EV040,2022,August,Czech Republic,Europe,490
+EV040,2022,September,Czech Republic,Europe,560
+EV040,2022,October,Czech Republic,Europe,580
+EV040,2022,November,Czech Republic,Europe,630
+EV040,2022,December,Czech Republic,Europe,740
+EV040,2023,January,Czech Republic,Europe,390
+EV040,2023,February,Czech Republic,Europe,430
+EV040,2023,March,Czech Republic,Europe,590
+EV040,2023,April,Czech Republic,Europe,510
+EV040,2023,May,Czech Republic,Europe,560
+EV040,2023,June,Czech Republic,Europe,640
+EV040,2023,July,Czech Republic,Europe,580
+EV040,2023,August,Czech Republic,Europe,610
+EV040,2023,September,Czech Republic,Europe,690
+EV040,2023,October,Czech Republic,Europe,720
+EV040,2023,November,Czech Republic,Europe,780
+EV040,2023,December,Czech Republic,Europe,890
+EV040,2024,January,Czech Republic,Europe,460
+EV040,2024,February,Czech Republic,Europe,510
+EV040,2024,March,Czech Republic,Europe,680
+EV040,2024,April,Czech Republic,Europe,590
+EV040,2024,May,Czech Republic,Europe,650
+EV040,2024,June,Czech Republic,Europe,740
+EV040,2024,July,Czech Republic,Europe,670
+EV040,2024,August,Czech Republic,Europe,710
+EV040,2024,September,Czech Republic,Europe,790
+EV040,2024,October,Czech Republic,Europe,830
+EV040,2024,November,Czech Republic,Europe,890
+EV040,2024,December,Czech Republic,Europe,1020
+EV040,2025,January,Czech Republic,Europe,520
+EV040,2025,February,Czech Republic,Europe,570
+EV040,2025,March,Czech Republic,Europe,750
+EV040,2025,April,Czech Republic,Europe,660
+EV040,2025,May,Czech Republic,Europe,720
+EV040,2025,June,Czech Republic,Europe,820
+EV040,2025,July,Czech Republic,Europe,740
+EV040,2025,August,Czech Republic,Europe,780
+EV040,2025,September,Czech Republic,Europe,870
+EV040,2025,October,Czech Republic,Europe,910
+EV040,2025,November,Czech Republic,Europe,980
+EV040,2025,December,Czech Republic,Europe,1120
+EV040,2026,January,Czech Republic,Europe,560
+EV040,2026,February,Czech Republic,Europe,610
+EV040,2026,March,Czech Republic,Europe,810
+EV040,2026,April,Czech Republic,Europe,710
+EV040,2026,May,Czech Republic,Europe,780
+EV040,2026,June,Czech Republic,Europe,880
+EV040,2026,July,Czech Republic,Europe,790
+EV040,2026,August,Czech Republic,Europe,840
+EV040,2026,September,Czech Republic,Europe,930
+EV040,2026,October,Czech Republic,Europe,980
+EV041,2020,October,Italy,Europe,380
+EV041,2020,November,Italy,Europe,890
+EV041,2020,December,Italy,Europe,1420
+EV041,2021,January,Italy,Europe,640
+EV041,2021,February,Italy,Europe,820
+EV041,2021,March,Italy,Europe,1150
+EV041,2021,April,Italy,Europe,980
+EV041,2021,May,Italy,Europe,1120
+EV041,2021,June,Italy,Europe,1240
+EV041,2021,July,Italy,Europe,940
+EV041,2021,August,Italy,Europe,520
+EV041,2021,September,Italy,Europe,1080
+EV041,2021,October,Italy,Europe,990
+EV041,2021,November,Italy,Europe,1050
+EV041,2021,December,Italy,Europe,1190
+EV041,2022,January,Italy,Europe,580
+EV041,2022,February,Italy,Europe,740
+EV041,2022,March,Italy,Europe,1020
+EV041,2022,April,Italy,Europe,860
+EV041,2022,May,Italy,Europe,940
+EV041,2022,June,Italy,Europe,1080
+EV041,2022,July,Italy,Europe,810
+EV041,2022,August,Italy,Europe,450
+EV041,2022,September,Italy,Europe,920
+EV041,2022,October,Italy,Europe,840
+EV041,2022,November,Italy,Europe,890
+EV041,2022,December,Italy,Europe,980
+EV041,2023,January,Italy,Europe,490
+EV041,2023,February,Italy,Europe,610
+EV041,2023,March,Italy,Europe,840
+EV041,2023,April,Italy,Europe,710
+EV041,2023,May,Italy,Europe,780
+EV041,2023,June,Italy,Europe,890
+EV041,2023,July,Italy,Europe,670
+EV041,2023,August,Italy,Europe,380
+EV041,2023,September,Italy,Europe,760
+EV041,2023,October,Italy,Europe,690
+EV041,2023,November,Italy,Europe,740
+EV041,2023,December,Italy,Europe,810
+EV041,2024,January,Italy,Europe,420
+EV041,2024,February,Italy,Europe,510
+EV041,2024,March,Italy,Europe,690
+EV041,2024,April,Italy,Europe,580
+EV041,2024,May,Italy,Europe,640
+EV041,2024,June,Italy,Europe,720
+EV041,2024,July,Italy,Europe,540
+EV041,2024,August,Italy,Europe,310
+EV041,2024,September,Italy,Europe,610
+EV041,2024,October,Italy,Europe,560
+EV041,2024,November,Italy,Europe,600
+EV041,2024,December,Italy,Europe,650
+EV041,2025,January,Italy,Europe,450
+EV041,2025,February,Italy,Europe,540
+EV041,2025,March,Italy,Europe,730
+EV041,2025,April,Italy,Europe,620
+EV041,2025,May,Italy,Europe,680
+EV041,2025,June,Italy,Europe,760
+EV041,2025,July,Italy,Europe,570
+EV041,2025,August,Italy,Europe,330
+EV041,2025,September,Italy,Europe,640
+EV041,2025,October,Italy,Europe,590
+EV041,2025,November,Italy,Europe,630
+EV041,2025,December,Italy,Europe,680
+EV041,2026,January,Italy,Europe,470
+EV041,2026,February,Italy,Europe,560
+EV041,2026,March,Italy,Europe,760
+EV041,2026,April,Italy,Europe,650
+EV041,2026,May,Italy,Europe,710
+EV041,2026,June,Italy,Europe,790
+EV041,2026,July,Italy,Europe,590
+EV041,2026,August,Italy,Europe,340
+EV041,2026,September,Italy,Europe,670
+EV041,2026,October,Italy,Europe,620
+EV042,2020,March,United Kingdom,Europe,310
+EV042,2020,April,United Kingdom,Europe,45
+EV042,2020,May,United Kingdom,Europe,180
+EV042,2020,June,United Kingdom,Europe,420
+EV042,2020,July,United Kingdom,Europe,390
+EV042,2020,August,United Kingdom,Europe,280
+EV042,2020,September,United Kingdom,Europe,740
+EV042,2020,October,United Kingdom,Europe,410
+EV042,2020,November,United Kingdom,Europe,460
+EV042,2020,December,United Kingdom,Europe,520
+EV042,2021,January,United Kingdom,Europe,340
+EV042,2021,February,United Kingdom,Europe,260
+EV042,2021,March,United Kingdom,Europe,890
+EV042,2021,April,United Kingdom,Europe,480
+EV042,2021,May,United Kingdom,Europe,520
+EV042,2021,June,United Kingdom,Europe,640
+EV042,2021,July,United Kingdom,Europe,490
+EV042,2021,August,United Kingdom,Europe,380
+EV042,2021,September,United Kingdom,Europe,960
+EV042,2021,October,United Kingdom,Europe,540
+EV042,2021,November,United Kingdom,Europe,590
+EV042,2021,December,United Kingdom,Europe,680
+EV042,2022,January,United Kingdom,Europe,410
+EV042,2022,February,United Kingdom,Europe,320
+EV042,2022,March,United Kingdom,Europe,980
+EV042,2022,April,United Kingdom,Europe,530
+EV042,2022,May,United Kingdom,Europe,580
+EV042,2022,June,United Kingdom,Europe,710
+EV042,2022,July,United Kingdom,Europe,550
+EV042,2022,August,United Kingdom,Europe,420
+EV042,2022,September,United Kingdom,Europe,1040
+EV042,2022,October,United Kingdom,Europe,610
+EV042,2022,November,United Kingdom,Europe,660
+EV042,2022,December,United Kingdom,Europe,750
+EV042,2023,January,United Kingdom,Europe,450
+EV042,2023,February,United Kingdom,Europe,350
+EV042,2023,March,United Kingdom,Europe,1080
+EV042,2023,April,United Kingdom,Europe,580
+EV042,2023,May,United Kingdom,Europe,630
+EV042,2023,June,United Kingdom,Europe,760
+EV042,2023,July,United Kingdom,Europe,590
+EV042,2023,August,United Kingdom,Europe,460
+EV042,2023,September,United Kingdom,Europe,1120
+EV042,2023,October,United Kingdom,Europe,650
+EV042,2023,November,United Kingdom,Europe,710
+EV042,2023,December,United Kingdom,Europe,790
+EV042,2024,January,United Kingdom,Europe,390
+EV042,2024,February,United Kingdom,Europe,310
+EV042,2024,March,United Kingdom,Europe,940
+EV042,2024,April,United Kingdom,Europe,620
+EV042,2024,May,United Kingdom,Europe,710
+EV042,2024,June,United Kingdom,Europe,880
+EV042,2024,July,United Kingdom,Europe,690
+EV042,2024,August,United Kingdom,Europe,540
+EV042,2024,September,United Kingdom,Europe,1290
+EV042,2024,October,United Kingdom,Europe,760
+EV042,2024,November,United Kingdom,Europe,820
+EV042,2024,December,United Kingdom,Europe,910
+EV042,2025,January,United Kingdom,Europe,540
+EV042,2025,February,United Kingdom,Europe,430
+EV042,2025,March,United Kingdom,Europe,1240
+EV042,2025,April,United Kingdom,Europe,720
+EV042,2025,May,United Kingdom,Europe,790
+EV042,2025,June,United Kingdom,Europe,950
+EV042,2025,July,United Kingdom,Europe,760
+EV042,2025,August,United Kingdom,Europe,590
+EV042,2025,September,United Kingdom,Europe,1380
+EV042,2025,October,United Kingdom,Europe,820
+EV042,2025,November,United Kingdom,Europe,890
+EV042,2025,December,United Kingdom,Europe,980
+EV042,2026,January,United Kingdom,Europe,580
+EV042,2026,February,United Kingdom,Europe,460
+EV042,2026,March,United Kingdom,Europe,1310
+EV042,2026,April,United Kingdom,Europe,760
+EV042,2026,May,United Kingdom,Europe,840
+EV042,2026,June,United Kingdom,Europe,1010
+EV042,2026,July,United Kingdom,Europe,810
+EV042,2026,August,United Kingdom,Europe,630
+EV042,2026,September,United Kingdom,Europe,1450
+EV042,2026,October,United Kingdom,Europe,870
+EV043,2022,May,Japan,Asia,65
+EV043,2022,June,Japan,Asia,110
+EV043,2022,July,Japan,Asia,5
+EV043,2022,August,Japan,Asia,0
+EV043,2022,September,Japan,Asia,10
+EV043,2022,October,Japan,Asia,145
+EV043,2022,November,Japan,Asia,210
+EV043,2022,December,Japan,Asia,260
+EV043,2023,January,Japan,Asia,195
+EV043,2023,February,Japan,Asia,230
+EV043,2023,March,Japan,Asia,380
+EV043,2023,April,Japan,Asia,180
+EV043,2023,May,Japan,Asia,210
+EV043,2023,June,Japan,Asia,265
+EV043,2023,July,Japan,Asia,240
+EV043,2023,August,Japan,Asia,215
+EV043,2023,September,Japan,Asia,320
+EV043,2023,October,Japan,Asia,225
+EV043,2023,November,Japan,Asia,245
+EV043,2023,December,Japan,Asia,220
+EV043,2024,January,Japan,Asia,185
+EV043,2024,February,Japan,Asia,220
+EV043,2024,March,Japan,Asia,350
+EV043,2024,April,Japan,Asia,175
+EV043,2024,May,Japan,Asia,195
+EV043,2024,June,Japan,Asia,245
+EV043,2024,July,Japan,Asia,225
+EV043,2024,August,Japan,Asia,200
+EV043,2024,September,Japan,Asia,295
+EV043,2024,October,Japan,Asia,210
+EV043,2024,November,Japan,Asia,230
+EV043,2024,December,Japan,Asia,205
+EV043,2025,January,Japan,Asia,195
+EV043,2025,February,Japan,Asia,235
+EV043,2025,March,Japan,Asia,370
+EV043,2025,April,Japan,Asia,190
+EV043,2025,May,Japan,Asia,210
+EV043,2025,June,Japan,Asia,260
+EV043,2025,July,Japan,Asia,240
+EV043,2025,August,Japan,Asia,215
+EV043,2025,September,Japan,Asia,315
+EV043,2025,October,Japan,Asia,225
+EV043,2025,November,Japan,Asia,245
+EV043,2025,December,Japan,Asia,215
+EV043,2026,January,Japan,Asia,205
+EV043,2026,February,Japan,Asia,245
+EV043,2026,March,Japan,Asia,390
+EV043,2026,April,Japan,Asia,200
+EV043,2026,May,Japan,Asia,220
+EV043,2026,June,Japan,Asia,275
+EV043,2026,July,Japan,Asia,250
+EV043,2026,August,Japan,Asia,225
+EV043,2026,September,Japan,Asia,330
+EV043,2026,October,Japan,Asia,235
+EV044,2020,October,Japan,Asia,420
+EV044,2020,November,Japan,Asia,510
+EV044,2020,December,Japan,Asia,580
+EV044,2021,January,Japan,Asia,340
+EV044,2021,February,Japan,Asia,390
+EV044,2021,March,Japan,Asia,610
+EV044,2021,April,Japan,Asia,280
+EV044,2021,May,Japan,Asia,310
+EV044,2021,June,Japan,Asia,360
+EV044,2021,July,Japan,Asia,330
+EV044,2021,August,Japan,Asia,290
+EV044,2021,September,Japan,Asia,440
+EV044,2021,October,Japan,Asia,310
+EV044,2021,November,Japan,Asia,330
+EV044,2021,December,Japan,Asia,295
+EV044,2022,January,Japan,Asia,240
+EV044,2022,February,Japan,Asia,280
+EV044,2022,March,Japan,Asia,430
+EV044,2022,April,Japan,Asia,210
+EV044,2022,May,Japan,Asia,230
+EV044,2022,June,Japan,Asia,270
+EV044,2022,July,Japan,Asia,250
+EV044,2022,August,Japan,Asia,220
+EV044,2022,September,Japan,Asia,340
+EV044,2022,October,Japan,Asia,240
+EV044,2022,November,Japan,Asia,260
+EV044,2022,December,Japan,Asia,230
+EV044,2023,January,Japan,Asia,195
+EV044,2023,February,Japan,Asia,225
+EV044,2023,March,Japan,Asia,350
+EV044,2023,April,Japan,Asia,180
+EV044,2023,May,Japan,Asia,195
+EV044,2023,June,Japan,Asia,230
+EV044,2023,July,Japan,Asia,210
+EV044,2023,August,Japan,Asia,190
+EV044,2023,September,Japan,Asia,380
+EV044,2023,October,Japan,Asia,340
+EV044,2023,November,Japan,Asia,360
+EV044,2023,December,Japan,Asia,320
+EV044,2024,January,Japan,Asia,260
+EV044,2024,February,Japan,Asia,295
+EV044,2024,March,Japan,Asia,450
+EV044,2024,April,Japan,Asia,230
+EV044,2024,May,Japan,Asia,250
+EV044,2024,June,Japan,Asia,290
+EV044,2024,July,Japan,Asia,270
+EV044,2024,August,Japan,Asia,240
+EV044,2024,September,Japan,Asia,370
+EV044,2024,October,Japan,Asia,265
+EV044,2024,November,Japan,Asia,285
+EV044,2024,December,Japan,Asia,255
+EV044,2025,January,Japan,Asia,235
+EV044,2025,February,Japan,Asia,270
+EV044,2025,March,Japan,Asia,410
+EV044,2025,April,Japan,Asia,210
+EV044,2025,May,Japan,Asia,230
+EV044,2025,June,Japan,Asia,265
+EV044,2025,July,Japan,Asia,245
+EV044,2025,August,Japan,Asia,220
+EV044,2025,September,Japan,Asia,340
+EV044,2025,October,Japan,Asia,240
+EV044,2025,November,Japan,Asia,260
+EV044,2025,December,Japan,Asia,230
+EV044,2026,January,Japan,Asia,215
+EV044,2026,February,Japan,Asia,245
+EV044,2026,March,Japan,Asia,375
+EV044,2026,April,Japan,Asia,195
+EV044,2026,May,Japan,Asia,215
+EV044,2026,June,Japan,Asia,245
+EV044,2026,July,Japan,Asia,225
+EV044,2026,August,Japan,Asia,205
+EV044,2026,September,Japan,Asia,310
+EV044,2026,October,Japan,Asia,220
+EV045,2021,October,South Korea,Asia,145
+EV045,2021,November,South Korea,Asia,410
+EV045,2021,December,South Korea,Asia,635
+EV045,2022,January,South Korea,Asia,340
+EV045,2022,February,South Korea,Asia,420
+EV045,2022,March,South Korea,Asia,560
+EV045,2022,April,South Korea,Asia,510
+EV045,2022,May,South Korea,Asia,540
+EV045,2022,June,South Korea,Asia,590
+EV045,2022,July,South Korea,Asia,480
+EV045,2022,August,South Korea,Asia,440
+EV045,2022,September,South Korea,Asia,490
+EV045,2022,October,South Korea,Asia,420
+EV045,2022,November,South Korea,Asia,450
+EV045,2022,December,South Korea,Asia,392
+EV045,2023,January,South Korea,Asia,240
+EV045,2023,February,South Korea,Asia,290
+EV045,2023,March,South Korea,Asia,380
+EV045,2023,April,South Korea,Asia,340
+EV045,2023,May,South Korea,Asia,360
+EV045,2023,June,South Korea,Asia,390
+EV045,2023,July,South Korea,Asia,310
+EV045,2023,August,South Korea,Asia,280
+EV045,2023,September,South Korea,Asia,320
+EV045,2023,October,South Korea,Asia,270
+EV045,2023,November,South Korea,Asia,290
+EV045,2023,December,South Korea,Asia,250
+EV045,2024,January,South Korea,Asia,160
+EV045,2024,February,South Korea,Asia,185
+EV045,2024,March,South Korea,Asia,240
+EV045,2024,April,South Korea,Asia,215
+EV045,2024,May,South Korea,Asia,230
+EV045,2024,June,South Korea,Asia,255
+EV045,2024,July,South Korea,Asia,210
+EV045,2024,August,South Korea,Asia,195
+EV045,2024,September,South Korea,Asia,220
+EV045,2024,October,South Korea,Asia,190
+EV045,2024,November,South Korea,Asia,205
+EV045,2024,December,South Korea,Asia,180
+EV045,2025,January,South Korea,Asia,210
+EV045,2025,February,South Korea,Asia,245
+EV045,2025,March,South Korea,Asia,340
+EV045,2025,April,South Korea,Asia,310
+EV045,2025,May,South Korea,Asia,335
+EV045,2025,June,South Korea,Asia,365
+EV045,2025,July,South Korea,Asia,295
+EV045,2025,August,South Korea,Asia,275
+EV045,2025,September,South Korea,Asia,310
+EV045,2025,October,South Korea,Asia,280
+EV045,2025,November,South Korea,Asia,295
+EV045,2025,December,South Korea,Asia,260
+EV045,2026,January,South Korea,Asia,225
+EV045,2026,February,South Korea,Asia,260
+EV045,2026,March,South Korea,Asia,355
+EV045,2026,April,South Korea,Asia,325
+EV045,2026,May,South Korea,Asia,350
+EV045,2026,June,South Korea,Asia,380
+EV045,2026,July,South Korea,Asia,310
+EV045,2026,August,South Korea,Asia,290
+EV045,2026,September,South Korea,Asia,325
+EV045,2026,October,South Korea,Asia,295
+EV046,2022,July,USA,North America,15
+EV046,2022,August,USA,North America,25
+EV046,2022,September,USA,North America,36
+EV046,2022,October,USA,North America,12
+EV046,2022,November,USA,North America,16
+EV046,2022,December,USA,North America,18
+EV046,2023,January,USA,North America,210
+EV046,2023,February,USA,North America,320
+EV046,2023,March,USA,North America,438
+EV046,2023,April,USA,North America,380
+EV046,2023,May,USA,North America,440
+EV046,2023,June,USA,North America,530
+EV046,2023,July,USA,North America,890
+EV046,2023,August,USA,North America,980
+EV046,2023,September,USA,North America,1148
+EV046,2023,October,USA,North America,1190
+EV046,2023,November,USA,North America,1260
+EV046,2023,December,USA,North America,1368
+EV046,2024,January,USA,North America,1640
+EV046,2024,February,USA,North America,1890
+EV046,2024,March,USA,North America,2270
+EV046,2024,April,USA,North America,2180
+EV046,2024,May,USA,North America,2450
+EV046,2024,June,USA,North America,2667
+EV046,2024,July,USA,North America,2210
+EV046,2024,August,USA,North America,2390
+EV046,2024,September,USA,North America,2624
+EV046,2024,October,USA,North America,2480
+EV046,2024,November,USA,North America,2690
+EV046,2024,December,USA,North America,2918
+EV046,2025,January,USA,North America,1950
+EV046,2025,February,USA,North America,2180
+EV046,2025,March,USA,North America,2640
+EV046,2025,April,USA,North America,2410
+EV046,2025,May,USA,North America,2680
+EV046,2025,June,USA,North America,2940
+EV046,2025,July,USA,North America,2560
+EV046,2025,August,USA,North America,2740
+EV046,2025,September,USA,North America,3010
+EV046,2025,October,USA,North America,2790
+EV046,2025,November,USA,North America,2980
+EV046,2025,December,USA,North America,3250
+EV046,2026,January,USA,North America,2120
+EV046,2026,February,USA,North America,2340
+EV046,2026,March,USA,North America,2810
+EV046,2026,April,USA,North America,2590
+EV046,2026,May,USA,North America,2850
+EV046,2026,June,USA,North America,3120
+EV046,2026,July,USA,North America,2740
+EV046,2026,August,USA,North America,2920
+EV046,2026,September,USA,North America,3190
+EV046,2026,October,USA,North America,2960
+EV047,2019,April,United Kingdom,Europe,0
+EV047,2019,May,United Kingdom,Europe,0
+EV047,2019,June,United Kingdom,Europe,0
+EV047,2019,July,United Kingdom,Europe,0
+EV047,2019,August,United Kingdom,Europe,0
+EV047,2019,September,United Kingdom,Europe,0
+EV047,2019,October,United Kingdom,Europe,0
+EV047,2019,November,United Kingdom,Europe,0
+EV047,2019,December,United Kingdom,Europe,0
+EV047,2020,January,United Kingdom,Europe,0
+EV047,2020,February,United Kingdom,Europe,0
+EV047,2020,March,United Kingdom,Europe,0
+EV047,2020,April,United Kingdom,Europe,0
+EV047,2020,May,United Kingdom,Europe,0
+EV047,2020,June,United Kingdom,Europe,0
+EV047,2020,July,United Kingdom,Europe,0
+EV047,2020,August,United Kingdom,Europe,0
+EV047,2020,September,United Kingdom,Europe,0
+EV047,2020,October,United Kingdom,Europe,0
+EV047,2020,November,United Kingdom,Europe,0
+EV047,2020,December,United Kingdom,Europe,0
+EV047,2021,January,United Kingdom,Europe,0
+EV047,2021,February,United Kingdom,Europe,0
+EV047,2021,March,United Kingdom,Europe,0
+EV047,2021,April,United Kingdom,Europe,0
+EV047,2021,May,United Kingdom,Europe,0
+EV047,2021,June,United Kingdom,Europe,0
+EV047,2021,July,United Kingdom,Europe,0
+EV047,2021,August,United Kingdom,Europe,0
+EV047,2021,September,United Kingdom,Europe,0
+EV047,2021,October,United Kingdom,Europe,0
+EV047,2021,November,United Kingdom,Europe,0
+EV047,2021,December,United Kingdom,Europe,0
+EV047,2022,January,United Kingdom,Europe,0
+EV047,2022,February,United Kingdom,Europe,0
+EV047,2022,March,United Kingdom,Europe,0
+EV047,2022,April,United Kingdom,Europe,0
+EV047,2022,May,United Kingdom,Europe,0
+EV047,2022,June,United Kingdom,Europe,0
+EV047,2022,July,United Kingdom,Europe,0
+EV047,2022,August,United Kingdom,Europe,0
+EV047,2022,September,United Kingdom,Europe,0
+EV047,2022,October,United Kingdom,Europe,0
+EV047,2022,November,United Kingdom,Europe,0
+EV047,2022,December,United Kingdom,Europe,0
+EV047,2023,January,United Kingdom,Europe,0
+EV047,2023,February,United Kingdom,Europe,0
+EV047,2023,March,United Kingdom,Europe,0
+EV047,2023,April,United Kingdom,Europe,0
+EV047,2023,May,United Kingdom,Europe,0
+EV047,2023,June,United Kingdom,Europe,0
+EV047,2023,July,United Kingdom,Europe,0
+EV047,2023,August,United Kingdom,Europe,0
+EV047,2023,September,United Kingdom,Europe,0
+EV047,2023,October,United Kingdom,Europe,0
+EV047,2023,November,United Kingdom,Europe,0
+EV047,2023,December,United Kingdom,Europe,0
+EV047,2024,January,United Kingdom,Europe,0
+EV047,2024,February,United Kingdom,Europe,0
+EV047,2024,March,United Kingdom,Europe,0
+EV047,2024,April,United Kingdom,Europe,0
+EV047,2024,May,United Kingdom,Europe,0
+EV047,2024,June,United Kingdom,Europe,0
+EV047,2024,July,United Kingdom,Europe,0
+EV047,2024,August,United Kingdom,Europe,0
+EV047,2024,September,United Kingdom,Europe,0
+EV047,2024,October,United Kingdom,Europe,0
+EV047,2024,November,United Kingdom,Europe,0
+EV047,2024,December,United Kingdom,Europe,0
+EV047,2025,January,United Kingdom,Europe,0
+EV047,2025,February,United Kingdom,Europe,0
+EV047,2025,March,United Kingdom,Europe,0
+EV047,2025,April,United Kingdom,Europe,0
+EV047,2025,May,United Kingdom,Europe,0
+EV047,2025,June,United Kingdom,Europe,0
+EV047,2025,July,United Kingdom,Europe,0
+EV047,2025,August,United Kingdom,Europe,0
+EV047,2025,September,United Kingdom,Europe,0
+EV047,2025,October,United Kingdom,Europe,0
+EV047,2025,November,United Kingdom,Europe,0
+EV047,2025,December,United Kingdom,Europe,0
+EV047,2026,January,United Kingdom,Europe,0
+EV047,2026,February,United Kingdom,Europe,0
+EV047,2026,March,United Kingdom,Europe,0
+EV047,2026,April,United Kingdom,Europe,0
+EV047,2026,May,United Kingdom,Europe,0
+EV047,2026,June,United Kingdom,Europe,0
+EV047,2026,July,United Kingdom,Europe,0
+EV047,2026,August,United Kingdom,Europe,0
+EV047,2026,September,United Kingdom,Europe,0
+EV047,2026,October,United Kingdom,Europe,0
+EV048,2018,July,United Kingdom,Europe,65
+EV048,2018,August,United Kingdom,Europe,90
+EV048,2018,September,United Kingdom,Europe,310
+EV048,2018,October,United Kingdom,Europe,215
+EV048,2018,November,United Kingdom,Europe,240
+EV048,2018,December,United Kingdom,Europe,285
+EV048,2019,January,United Kingdom,Europe,190
+EV048,2019,February,United Kingdom,Europe,145
+EV048,2019,March,United Kingdom,Europe,580
+EV048,2019,April,United Kingdom,Europe,260
+EV048,2019,May,United Kingdom,Europe,290
+EV048,2019,June,United Kingdom,Europe,370
+EV048,2019,July,United Kingdom,Europe,280
+EV048,2019,August,United Kingdom,Europe,210
+EV048,2019,September,United Kingdom,Europe,620
+EV048,2019,October,United Kingdom,Europe,310
+EV048,2019,November,United Kingdom,Europe,340
+EV048,2019,December,United Kingdom,Europe,395
+EV048,2020,January,United Kingdom,Europe,220
+EV048,2020,February,United Kingdom,Europe,175
+EV048,2020,March,United Kingdom,Europe,490
+EV048,2020,April,United Kingdom,Europe,40
+EV048,2020,May,United Kingdom,Europe,130
+EV048,2020,June,United Kingdom,Europe,310
+EV048,2020,July,United Kingdom,Europe,290
+EV048,2020,August,United Kingdom,Europe,220
+EV048,2020,September,United Kingdom,Europe,590
+EV048,2020,October,United Kingdom,Europe,320
+EV048,2020,November,United Kingdom,Europe,350
+EV048,2020,December,United Kingdom,Europe,410
+EV048,2021,January,United Kingdom,Europe,210
+EV048,2021,February,United Kingdom,Europe,165
+EV048,2021,March,United Kingdom,Europe,540
+EV048,2021,April,United Kingdom,Europe,280
+EV048,2021,May,United Kingdom,Europe,310
+EV048,2021,June,United Kingdom,Europe,380
+EV048,2021,July,United Kingdom,Europe,290
+EV048,2021,August,United Kingdom,Europe,215
+EV048,2021,September,United Kingdom,Europe,560
+EV048,2021,October,United Kingdom,Europe,295
+EV048,2021,November,United Kingdom,Europe,320
+EV048,2021,December,United Kingdom,Europe,365
+EV048,2022,January,United Kingdom,Europe,185
+EV048,2022,February,United Kingdom,Europe,140
+EV048,2022,March,United Kingdom,Europe,460
+EV048,2022,April,United Kingdom,Europe,230
+EV048,2022,May,United Kingdom,Europe,255
+EV048,2022,June,United Kingdom,Europe,310
+EV048,2022,July,United Kingdom,Europe,240
+EV048,2022,August,United Kingdom,Europe,180
+EV048,2022,September,United Kingdom,Europe,480
+EV048,2022,October,United Kingdom,Europe,250
+EV048,2022,November,United Kingdom,Europe,275
+EV048,2022,December,United Kingdom,Europe,315
+EV048,2023,January,United Kingdom,Europe,160
+EV048,2023,February,United Kingdom,Europe,125
+EV048,2023,March,United Kingdom,Europe,410
+EV048,2023,April,United Kingdom,Europe,205
+EV048,2023,May,United Kingdom,Europe,225
+EV048,2023,June,United Kingdom,Europe,275
+EV048,2023,July,United Kingdom,Europe,210
+EV048,2023,August,United Kingdom,Europe,155
+EV048,2023,September,United Kingdom,Europe,420
+EV048,2023,October,United Kingdom,Europe,220
+EV048,2023,November,United Kingdom,Europe,240
+EV048,2023,December,United Kingdom,Europe,275
+EV048,2024,January,United Kingdom,Europe,135
+EV048,2024,February,United Kingdom,Europe,105
+EV048,2024,March,United Kingdom,Europe,340
+EV048,2024,April,United Kingdom,Europe,170
+EV048,2024,May,United Kingdom,Europe,185
+EV048,2024,June,United Kingdom,Europe,220
+EV048,2024,July,United Kingdom,Europe,165
+EV048,2024,August,United Kingdom,Europe,120
+EV048,2024,September,United Kingdom,Europe,290
+EV048,2024,October,United Kingdom,Europe,140
+EV048,2024,November,United Kingdom,Europe,110
+EV048,2024,December,United Kingdom,Europe,85
+EV048,2025,January,United Kingdom,Europe,25
+EV048,2025,February,United Kingdom,Europe,10
+EV048,2025,March,United Kingdom,Europe,5
+EV048,2025,April,United Kingdom,Europe,0
+EV048,2025,May,United Kingdom,Europe,0
+EV048,2025,June,United Kingdom,Europe,0
+EV048,2025,July,United Kingdom,Europe,0
+EV048,2025,August,United Kingdom,Europe,0
+EV048,2025,September,United Kingdom,Europe,0
+EV048,2025,October,United Kingdom,Europe,0
+EV048,2025,November,United Kingdom,Europe,0
+EV048,2025,December,United Kingdom,Europe,0
+EV048,2026,January,United Kingdom,Europe,0
+EV048,2026,February,United Kingdom,Europe,0
+EV048,2026,March,United Kingdom,Europe,0
+EV048,2026,April,United Kingdom,Europe,0
+EV048,2026,May,United Kingdom,Europe,0
+EV048,2026,June,United Kingdom,Europe,0
+EV048,2026,July,United Kingdom,Europe,0
+EV048,2026,August,United Kingdom,Europe,0
+EV048,2026,September,United Kingdom,Europe,0
+EV048,2026,October,United Kingdom,Europe,0
+EV049,2023,March,China,Asia,145
+EV049,2023,April,China,Asia,280
+EV049,2023,May,China,Asia,340
+EV049,2023,June,China,Asia,410
+EV049,2023,July,China,Asia,365
+EV049,2023,August,China,Asia,390
+EV049,2023,September,China,Asia,445
+EV049,2023,October,China,Asia,420
+EV049,2023,November,China,Asia,480
+EV049,2023,December,China,Asia,560
+EV049,2024,January,China,Asia,290
+EV049,2024,February,China,Asia,245
+EV049,2024,March,China,Asia,380
+EV049,2024,April,China,Asia,415
+EV049,2024,May,China,Asia,450
+EV049,2024,June,China,Asia,510
+EV049,2024,July,China,Asia,475
+EV049,2024,August,China,Asia,505
+EV049,2024,September,China,Asia,540
+EV049,2024,October,China,Asia,520
+EV049,2024,November,China,Asia,575
+EV049,2024,December,China,Asia,640
+EV049,2025,January,China,Asia,330
+EV049,2025,February,China,Asia,285
+EV049,2025,March,China,Asia,420
+EV049,2025,April,China,Asia,455
+EV049,2025,May,China,Asia,490
+EV049,2025,June,China,Asia,550
+EV049,2025,July,China,Asia,510
+EV049,2025,August,China,Asia,535
+EV049,2025,September,China,Asia,580
+EV049,2025,October,China,Asia,560
+EV049,2025,November,China,Asia,615
+EV049,2025,December,China,Asia,685
+EV049,2026,January,China,Asia,355
+EV049,2026,February,China,Asia,310
+EV049,2026,March,China,Asia,450
+EV049,2026,April,China,Asia,485
+EV049,2026,May,China,Asia,520
+EV049,2026,June,China,Asia,580
+EV049,2026,July,China,Asia,540
+EV049,2026,August,China,Asia,565
+EV049,2026,September,China,Asia,610
+EV049,2026,October,China,Asia,590
+EV050,2021,December,USA,North America,1
+EV050,2022,January,USA,North America,25
+EV050,2022,February,USA,North America,35
+EV050,2022,March,USA,North America,39
+EV050,2022,April,USA,North America,75
+EV050,2022,May,USA,North America,90
+EV050,2022,June,USA,North America,107
+EV050,2022,July,USA,North America,125
+EV050,2022,August,USA,North America,135
+EV050,2022,September,USA,North America,151
+EV050,2022,October,USA,North America,25
+EV050,2022,November,USA,North America,22
+EV050,2022,December,USA,North America,25
+EV050,2023,January,USA,North America,0
+EV050,2023,February,USA,North America,1
+EV050,2023,March,USA,North America,1
+EV050,2023,April,USA,North America,10
+EV050,2023,May,USA,North America,15
+EV050,2023,June,USA,North America,22
+EV050,2023,July,USA,North America,280
+EV050,2023,August,USA,North America,360
+EV050,2023,September,USA,North America,527
+EV050,2023,October,USA,North America,640
+EV050,2023,November,USA,North America,710
+EV050,2023,December,USA,North America,727
+EV050,2024,January,USA,North America,490
+EV050,2024,February,USA,North America,540
+EV050,2024,March,USA,North America,638
+EV050,2024,April,USA,North America,890
+EV050,2024,May,USA,North America,980
+EV050,2024,June,USA,North America,1055
+EV050,2024,July,USA,North America,1340
+EV050,2024,August,USA,North America,1450
+EV050,2024,September,USA,North America,1515
+EV050,2024,October,USA,North America,1480
+EV050,2024,November,USA,North America,1560
+EV050,2024,December,USA,North America,1655
+EV050,2025,January,USA,North America,1120
+EV050,2025,February,USA,North America,1210
+EV050,2025,March,USA,North America,1450
+EV050,2025,April,USA,North America,1380
+EV050,2025,May,USA,North America,1490
+EV050,2025,June,USA,North America,1620
+EV050,2025,July,USA,North America,1510
+EV050,2025,August,USA,North America,1590
+EV050,2025,September,USA,North America,1680
+EV050,2025,October,USA,North America,1560
+EV050,2025,November,USA,North America,1640
+EV050,2025,December,USA,North America,1790
+EV050,2026,January,USA,North America,1190
+EV050,2026,February,USA,North America,1280
+EV050,2026,March,USA,North America,1520
+EV050,2026,April,USA,North America,1450
+EV050,2026,May,USA,North America,1560
+EV050,2026,June,USA,North America,1690
+EV050,2026,July,USA,North America,1580
+EV050,2026,August,USA,North America,1660
+EV050,2026,September,USA,North America,1750
+EV050,2026,October,USA,North America,1630

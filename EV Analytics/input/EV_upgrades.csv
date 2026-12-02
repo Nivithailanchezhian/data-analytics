@@ -1,0 +1,51 @@
+Upgrade_ID,Vehicle_ID,Upgrade_Year,Upgrade_Type,Previous_Value,Updated_Value,Upgrade_Descripiton
+UPG001,EV001,2023,Battery Capacity ,30.2 kWh,40.5 kWh,Introduced Long Range(LR) variant with larger battery pack and V2L support
+UPG002,EV002,2024,Infotainmenet & cabin,7-inch Display,10.25-inch Dual Screens,"Launched Pro variant with dual HD screens, dual-zone climate control, and wireless CarPlay"
+UPG003,EV003,2023,Platform & Dimensions,39.2 / 64 kWh (Gen 1),48.4 / 65.4 kWh (Gen 2),"Second-generation redesign with larger cabin, dual 12.3-inch screens, and V2L"
+UPG004,EV004,2024,Battery Capacity ,77.4 kWh,84.0 kWh,Mid-cycle facelift featuring higher energy-density 84 kWh battery and Star Map lighting
+UPG005,EV005,2022,Battery & Range,44.5 kWh (419 km),50.3 kWh (461 km),"Facelift with larger 50.3 kWh battery pack, 360-degree camera, and redesigned grille"
+UPG006,EV006,2024, Display,12.8-inch Rotating Screen,15.6-inch Rotating Screen,"Updated model year with larger 15.6-inch display, new Cosmos Black trim, and upgraded tires"
+UPG007,EV007,2023,Exterior & Cabin(Highland),2017 Gen 1 Body,Highland Refresh,"Aerodynamic restyle, ventilated seats, rear 8-inch passenger screen, and acoustic glass"
+UPG008,EV008,2019,Battery & Power(e+),40 kWh (110 kW),62 KWh (160 kW),Introduced Leaf e+ variant boosting range to 363 km and motor output to 214 hp
+UPG009,EV009,2024,Lighting & Operating System,iDrive 8,iDrive 8.5 + Laser Tailights,"2024 LCI facelift with slimmer adaptive LED headlights, laser taillights, and iDrive 8.5."
+UPG010,EV010,2024,Motor Output & Software,150 kW (201 hp),210 kW (282 hp),"Upgraded APP550 rear motor with higher torque, pre-conditioning, and ID.Software 4.0."
+UPG011,EV011,2024,Battery & Styling,108.4 kWh,118.0 kWh,"Increased usable battery to 118 kWh, added traditional standing star grille and regenerative braking boost."
+UPG012,EV012,2025,Trim Lineup(Cross Country),Standard Urban trim,Cross Country Off-Road Trim,Added rugged Cross Country variant with raised ground clearance and skid plates.
+UPG013,EV013,2024,Thermal Management,Standard AC Charging,Heat Pump + 22 kW AC Standard,Standardized energy-saving heat pump and 22 kW bidirectional AC charger across trims.
+UPG014,EV014,2025,Charging Curve Optimization,78 kW Peak (45 min),85 kW Sustained Curve (38 min),Software update improving DC fast charging thermal stability in cold conditions.
+UPG015,EV015,2024,Cold Weather Charging,Slow Sub-Zero DC Charge,Enhanced Battery Pre-Heating,Upgraded battery-to-battery heat exchanger to speed up DC charging below freezing.
+UPG016,EV016,2024,Powertrain & DC Charging,150 kW / 135 kW DC,210 kW / 175 kW DC,New rear permanent-magnet motor and faster 175 kW peak DC charging speed.
+UPG017,EV017,2024,Motor & Charging Speed,38 min (10-80% DC),32.3 min (10-80% DC),"In-house rear motor, 20% faster DC charging, and Bronze Appearance Package."
+UPG018,EV018,2022,Battery & Interior,60 kWh,65 kWh + Redesigned Cabin,"Refreshed exterior styling, upgraded seats, and 65 kWh battery pack."
+UPG019,EV019,2024,Battery & Charging Speed,93.4 kWh / 270 kW DC,105 kWh / 320 kW DC,"Major 2024 refresh with 35% more range, 320 kW charging, and Active Ride suspension."
+UPG020,EV020,2024,Drivetrain Layout,Front-Wheel Drive(FWD),Rear-Wheel Drive (RWD),Switched base single-motor layout from FWD to RWD with larger 82 kWh battery.
+UPG021,EV021,2024,Electrical Architecture(Gen2),"1,600m Wiring Harness",Zone Architecture (-1.6 miles wire),"Gen 2 hardware overhaul with in-house Ascend motors, LFP base pack, and autonomy platform."
+UPG022,EV022,2024,Heat Pump & Efficiency,Standard Thermal System,DreamDrive Pro + Heat Pump,Added Wunderbox heat pump from Sapphire model across Pure and Touring trims.
+UPG023,EV023,2024,Executive Seating & Processor,First-Gen Seats,Executive Rear Seats + Dual 3K Screens,2024 Executive Edition with 14-way massaging rear seats and upgraded HUD.
+UPG024,EV024,2025,AI Driving Hardware,XNGP Dual Orin-X,AI Hawkeyen Vision System,Upgraded pure-vision autonomous driving suite and faster 5C AI battery option.
+UPG025,EV025,2023,ADAS & Cabin,Geometry C Base,Geometry M6 / HarmonyOS,Updated cabin powered by Huawei HarmonyOS and upgraded L2+ driver assistance.
+UPG026,EV026,2024,Voltage Architecture,400V Platform,800V Architecture (5C Charging),"Major 2024 update moving to 800V architecture, 10-80% charge in 11.5 mins, and roof LiDAR."
+UPG027,EV027,2024,DC Fast Charging,AC Charging Only,30 kW DC Fast Charge Added,Added DC fast-charging port capability to 205 km and 301 km range variants.
+UPG028,EV028,2021,Range Variant,30.6 kWh (301 km),40.6 kWh (408 km),Introduced 408 km extended-range variant with upgraded center touchscreen.
+UPG029,EV029,2023,Shifter & Wireless Charging,Rotary Dial Shifter,Column Shifter + 50W Wireless Pad,Moved gear selector to steering column and added 50W fast wireless phone charger.
+UPG030,EV030,2023,Infotainment OS,Venus OS,Zebra Zhixing 5G Cockpit,Upgraded 19.4-inch vertical display software with enhanced 5G V2X connectivity.
+UPG031,EV031,2025,Chipset & Smart Cockpit,Snapdragon 8155,Snapdragon 8295 + LiDAR Trim,Upgraded cockpit chip to Qualcomm 8295 with faster voice recognition.
+UPG032,EV032,2024,Suspension & Software,Firmware v8.x,Firmware v9.x + Revised Dampers,Retuned rear suspension dampers for smoother ride and updated ADAS calibration.
+UPG033,EV033,2023,Body Length & Power (Plus),"4,410 mm (315 kW)","4,535 mm (150 kW - Aion Y Plus)","Launched Aion Y Plus with stretched rear overhang, 150 kW motor, and ambient lighting."
+UPG034,EV034,2025,Interior Trim & OTA,Standard Trim,Fantasy Edition + Auto Park Update,Added new dual-tone interior theme and enhanced automated parking OTA update.
+UPG035,EV035,2025,Autonomoud Driving (AD Pro/Max),AD Max 3.0,End-to-End VLM Autonomous Update,OTA rollout of Vision-Language Model (VLM) for complex urban navigation.
+UPG036,EV036,2022,Battery & Range(Gameboy),13.9 kWh (170 km),26.5 kWh (300 km - Gameboy),Introduced Macaron and Gameboy editions with 300 km range and driver airbag.
+UPG037,EV037,2025,Performance Track Pack(ultra),495 kW (Max AWD),"1,138 kW(SU7 Ultra Prototype/Spec)",Introduced tri-motor Ultra specification and enhanced HyperOS car-home link.
+UPG038,EV038,2025,Entry Battery Option,52 kWh(410 km), 40 kWh urban Range Added,Added more affordable 40 kWh battery variant for city buyers.
+UPG039,EV039,2023,Battery & Motor Power,50 kWh (100 kW),51 kWh (115 kW / 400 km),"Facelift with new 156 hp motor, 51 kWh battery, and three-claw LED signature."
+UPG040,EV040,2024,Powertrain & Charging (85),Enyaq 80 (150 kW / 135 kW DC),Enyaq 5 (210 kW / 175 kW DC),"Replaced 80 variant with 85 featuring 286 hp motor, pre-heating, and new UI."
+UPG041,EV041,2023,Body Style(3+1 Door),2-Door Hatchback,3+1 Rear Suicide Door Option,Added innovative passenger-side rear half-door for easier rear seat access.
+UPG042,EV042,2024,Platform & Battery (J01),32.6 kWh (234 km),54.2 kWh (402 km),All-new J01 generation with circular OLED display and nearly doubled range.
+UPG043,EV043,2024,Charging Speed & Steering,Round Steering Wheel,Squircle Wheel + Faster Cold DC,"Added paddle-controlled regen levels, squircle wheel, and faster cold charging."
+UPG044,EV044,2023,Range Extender (e-Skyactiv R-EV),35.5 kWh BEV Only,17.8 kWh + 830cc Rotary Generator,Introduced rotary plug-in hybrid R-EV version extending total range to 680 km.
+UPG045,EV045,2025,Battery & Display,77.4 kWh / Dual 12.3-inch,84.0 kWh / 27 inch OLED Display,Facelift featuring unified 27-inch OLED screen and larger 84 kWh battery pack.
+UPG046,EV046,2024,Drivetrain & Trim Lineup,Single Debut Edition,"Tech, Luxury & Sport Trims(AWD)",Expanded into 3 distinct trims with 500 hp dual-motor AWD option.
+UPG047,EV047,2019,Project Status,155-Unit Production Plan,R&D Prototype Development Only,Commercial production cancelled; program pivoted to bespoke EV powertrain R&D.
+UPG048,EV048,2023,Exterior Styling & Infotainment,Mesh Grille,Smooth Atlas Grey Grille + Pivi Pro,Final model year refresh with smooth closed-off grille and wireless Alexa.
+UPG049,EV049,2025,Autonomous Hardware & Naming,Eletre / S / R,600 / 900 Trim Structure + LiDAR,Updated trim structure with deployable LiDAR and enhanced highway assist
+UPG050,EV050,2024,Battery & Power (3X),"212.7 kWh (1,000 hp)",246 kWh(24-Module Pack),Added massive 24-module battery option extending range to 613 km

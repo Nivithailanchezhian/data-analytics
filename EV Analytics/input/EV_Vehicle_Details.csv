@@ -1,0 +1,52 @@
+Vehicle_ID,Manufacturer,Vechicle_Model,Variant,Vehicle_Type,Launch_Year,Market,Battery_Capacity_kWh,Battery_Chemistry,Motor_Power_kW,Certified_Range_Km,Real_World_Range_km,AC_Charging_kW,DC_Fast_Charging_kW,AC_Charging_Hours,DC_Charging_Hours,Vehicle_Price,warranty_Years
+EV001,Tata Motors,Nexon EV,Creative+MR,SUV,2020,India,30,LFP,95,325,210 - 230,7.2,50,6,0.9,"16,29,000",3
+EV002,Mahindra,XUV400 EV,EL Pro 39.4 kWh,SUV,2022,India,39.4,NMC,100,456,250 - 270,7.2,50,6.5,0.8,"17,49,000",3
+EV003,Hyundai,Kona Electric,64 kWh Premium,SUV,2018,South korea,64,NMC,150,484,380 - 400,7.2,50,6,0.9,"55,70,000",3
+EV004,Kia,EV6,GT-Line AWD,Crossover/SUV,2021,South korea,77.4,NMC,239,528,410 - 430,11,350,7.3,0.3,"65,97,937",3
+EV005,MG Motor,ZS EV,Long Range Exclusive,SUV,2018,China,50.3,LFP,130,461,350 - 370,7.4,50,7,1,"20,75,000",3
+EV006,BYD,Atto 3,Extended Range,SUV,2021,China,60.4,LFP,150,420,340 - 360,7,80,9.5,0.75,"33,99,000",3
+EV007,Tesla,Model 3,Long Range AWD,Sedan,2017,USA,75,NMC,366,629,480 - 510,11,250,6.5,0.4,"65,00,000",4
+EV008,Nissan,Leaf,e+ 62 kWh,Hatchback,2017,Japan,62,NMC,160,385,300 - 320,6.6,50,6,0.65,"45,00,000",3
+EV009,BMW,i4,eDrive40,Sedan,2021,Germany,80.7,NMC,250,590,460 - 490,11,205,8.25,0.5,"72,50,000",3
+EV010,Volkswagen,ID.4,Pro,SUV,2020,Germany,77,NMC,150,522,390 - 410,11,135,7.5,0.5,"60,00,000",3
+EV011,Mercedes-Benz,EQS,450+,Sedan,2021,Germany,107.8,NMC,245,784,600 - 640,11,200,10.5,0.5,"77,50,000",3
+EV012,Volvo,EX30,Single Motor Extended Range,SUV,2023,Sweden,64,NMC,200,476,360 - 380,11,134,6,0.4,"57,90,000",3
+EV013,Renault,Megane E-Tech Electric,EV60 Techno,Hatchback/Crossover,2021,France,60,NMC,160,450,330 - 350,22,130,6,0.5,"40,00,000",3
+EV014,Honda,e:Ny1,Advance,SUV,2023,United Kingdom,61.9,NMC,150,412,290 - 310,11,78,6,0.75,"22,00,000",3
+EV015,Toyota,bZ4X,Long Range AWD,SUV,2021,Japan,64,NMC,160,460,310 - 330,11,150,7,0.5,"60,00,000",3
+EV016,Audi,Q4 e-tron,45 e-tron quattro,SUV,2021,Germany,77,NMC,210,533,400 - 420,11,135,7.5,0.5,"85,00,000",3
+EV017,Ford,Mustang Mach-E,Extended Range AWD,SUV/Crossover,2019,USA,91,NMC,258,600,450 - 480,11,150,7.5,0.6,"75,00,000",3
+EV018,Cherolet,Bolt EV,2LT,Hatchback,2016,USA,65,NMC,150,417,360 - 380,11,55,6.5,1,"42,00,000",3
+EV019,Porsche,Taycan,45,Sedan,2019,Germany,71,NMC,390,463,360 - 390,11,270,8,0.35,"1,82,00,000",2
+EV020,Polestar,Plestar 2,Long Range Dual Motor,Sedan/Liftback,2019,Sweden,79,NMC,220,654,490 - 520,11,150,7,0.5,"65,00,000",3
+EV021,Rivian,R1T,Dual-Motor Large Pack,Pickup,2021,USA,135,NMC,400,566,460 - 490,11.5,220,12,0.75,"78,00,000",5
+EV022,Lucid Motors,Air,RWD,Sedan,2020,USA,88,NMC,321,660,540 - 570,19.2,300,10,0.3,"75,00,000",4
+EV023,NIO,ET7,Dual-Motor AWD,Sedan,2021,China,100,NMC,480,505,420 - 520,11,130,9,0.75,"60,00,000",3
+EV024,Xpeng,G6,Standard Range,SUV,2023,China,66,LFP,210,435,350 - 370,11,280,6,0.3,"35,00,000",5
+EV025,Geely,Geometry C,Standard Range,SUV/Crossover,2020,China,70,NMC,150,350,280 - 300,11,75,5.5,0.65,"28,00,000",3
+EV026,Zeekr,1,AWD Performance,Shooting Brake/Hatchback,2021,China,100,NMC,400,580,460 - 490,11,200,9.5,0.5,"85,00,000",4
+EV027,Changan,Lumin,Standard L,Micro Hatchback,2022,China,28,LFP,35,301,190 - 210,3.3,30,9.5,0.6,"28,00,000",3
+EV028,Chery,eQ1,Little Ant,Micro Hatchback,2017,China,28,LFP,36,251,170 - `190,3.3,30,7,0.5,"28,00,000",7
+EV029,Great Wall Motor,ORA 03,Comfort ,Hatchback,2020,China,63,LFP,126,310,230 - 250,11,64,5.5,0.75,"24,00,000",5
+EV030,SAIC Motor,Roewe Marvel R,Comfort RWD,SUV,2021,China,70,NMC,132,402,290 - 310,11,94,7,0.65,"25,00,000",3
+EV031,Leapmotor,C10,Design,SUV,2024,China,69.9,LFP,158,420,330 - 350,11,80,6,0.5,"12,00,000",3
+EV032,VinFast,VF 8,Eco AWD,SUV,2022,Vietnam,87.7,NMC,260,471,350 - 380,11,160,8,0.5,"26,00,000",10
+EV033,GAC,Aion Y,Plus Premium,MPV/SUV,2021,China,63.2,LFP,150,490,380 - 410,7,80,7,0.75,"28,00,000",4
+EV034,Dongfeng,Nammi 01,E2/E3,Hatchback,2024,China,42.3,LFP,70,330,220 - 300,7,50,4.5,0.5,"9,50,000",3
+EV035,Li Auto,L6,Pro EREV,SUV,2024,China,36.8,LFP,300,212,160 - 170,7,75,4.5,0.35,"29,50,000",5
+EV036,Wuling,Hongguang Mini EV,Macaron,Micro Hatchback,2020,China,25.1,LFP,30,170,110 -140,2,0,6.5,0,"5,80,000",3
+EV037,Xiaomi,SU7,Standard RWD,Sedan,2023,China,73.6,LFP,220,700,480 - 510,11,486,6.5,0.3,"35,00,000",5
+EV038,Renault,5 E-Tech Electric,Comfort Range Techno,Hatchback,2024,France,52,NMC,110,400,300 - 320,11,100,4.5,0.5,"24,50,000",3
+EV039,Peugeot,e-208,Electric 136/156,Hatchback,2019,France,54,NMC,115,362,275 - 310,11,100,5,0.5,"26,00,000",3
+EV040,Skoda,Enyaq,85,SUV,2020,Czech Republic,82,NMC,210,565,420 - 440,11,135,7.5,0.5,"55,00,000",2
+EV041,Fiat,500e La Prima,Hatchback,Hatchback,2020,Italy,87,NMC,420,320,230 - 250,11,85,4.2,0.4,"32,00,000",3
+EV042,Mini,Cooper SE,New Generation,Hatchback,2019,Germany,54.2,NMC,160,402,300 - 320,11,50,3.5,0.6,"53,50,000",2
+EV043,Subaru,Solterra,AWD Limited,SUV,2021,Japan,71.4,NMC,160,414,300 - 320,11,150,6.5,0.5,"55,00,000",3
+EV044,Mazda,MX-30,Standard,SUV/Crossover,2019,Japan,35.5,NMC,107,200,140 - 160,11,50,3,0.6,"32,00,000",3
+EV045,Genesis,GV60,Standard AWD,SUV/Crossover,2021,South korea,77.4,NMC,234,470,345 - 365,11,350,6,0.3,"65,00,000",5
+EV046,Cadillac,Lyriq,RWD,SUV,2021,USA,102,NMC,255,530,420 - 440,19.2,190,6.5,0.65,"62,00,000",4
+EV047,Aston Martin,Rapide E,Standard,Seden/Sports Car,2019,United Kingdom,65,NMC,450,320,230 - 250,11,100,4,0.6,"2,50,00,000",3
+EV048,Jaguar,I-Pace,EV-400,SUV,2018,United Kingdom,90,NMC,294,470,350 - 370,11,100,8.5,0.65,"1,25,62,000",3
+EV049,Lotus,Eletre,Base/S,SUV,2022,United Kingdom,112,NMC,450,600,440 - 470,22,350,5.5,0.3,"2,99,00,000",3
+EV050,GMC,Hummer EV Pickup,2X,Pickup Truck,2020,USA,212,NMC,462,530,400 - 430,11.5,350,12,0.7,"95,00,000",3
+,,, ,,,,,,,,,,,,,,

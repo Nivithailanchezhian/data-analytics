@@ -1,0 +1,51 @@
+Review_ID,Vehicle_ID,Review_Date,Market,Rating,Review_Category,Review_Text
+REV001,EV001,15-06-2024,India,4.5,Value & City Commute,Great daily driver with low running costs and smooth city performance
+REV002,EV002,10-08-2024,India,4.1,Comfort & Space,"Spacious cabin and punchy acceleration, though infotainment feels slighty dated"
+REV003,EV003,22-09-2023,South korea,4.4,Efficiency & Reliability,Very reliable powertrain with impressive real-world efficiency even after years of use
+REV004,EV004,19-05-2024,South korea,4.8,Charging & Performance,Ultra-fast 800v charging and futuristic styling make highway trips effortless
+REV005,EV005,14-02-2024,China,4.2,Features & Parcticality,Feature-packed family crossover with a comfortable ride and decent range
+REV006,EV006,08-07-2024,China,4.6,Battery & Build Quality,"Blade battery inspires high confidence, and the interior build uality stands out"
+REV007,EV007,30-04-2024,USA,4.7,Tech & Charging Network,"Unmatched Supercharger network and seamless software experience, through ride is firm"
+REV008,EV008,12-11-2023,Japan,3.9,Daily Commuting,"Dependable and easy to drive in traffic, but air-cooled battery limits fast-charging trips"
+REV009,EV009,05-09-2024,Germany,4.7,Driving Dynamics,"Handles just like a traditional sport seden withquiet, effortless electric torque"
+REV010,EV010,27-03-2024,Germany,4.2,Family Comfort,"Smooth suspension and roomy cargo space, though touch sliders take getting used to"
+REV011,EV011,29-06-2024,Germany,4.6,Luxury & Range,Whisper-quiet cabin with massive real-world highway range and plush ride comfort
+REV012,EV012,18-01-2025,Sweden,4.4,Design & Safety,"Minimalist Scandinavian interior with brisk acceleration, though rear legroom is tight"
+REV013,EV013,11-05-2024,France,4.5,Infotainment & Handling,Google intergrated infotainment is super responsive and the chassis feels agile
+REV014,EV014,03-10-2024,United Kingdom,3.8,Build & Ergonomics,"Solid build quality and comfortable seats, but DC charging speed is modest"
+REV015,EV015,21-08-2024,Japan,4,Ride & Reliability,"Comfortable ride and reassuring brand backing, though cold-weather range drops noticeably"
+REV016,EV016,14-07-2024,Germany,4.4,Interior & Refinement,Premium cabin ergonomics with physical climate buttons and refined highway cruising
+REV017,EV017,06-04-2024,USA,4.5,Style & Performance,"Sporty handling and eye-catching design, with plenty of power for highway passing"
+REV018,EV018,19-10-2023,USA,4.3,Affordability & Range,Best bang-for-the-buck compact EV with nimble city handling and solid range
+REV019,EV019,16-09-2024,Germany,4.9,Performance & Handling,Benchmark EV driving dynamics with repeatable acceleration and rapid 800V charging
+REV020,EV020,02-06-2024,Sweden,4.5,Design & Driving Feel,"Sharp styling, solid build, and engaging rear-biased handling in newer models"
+REV021,EV021,29-08-2024,USA,4.8,Off-Road & Utility,Incredible off-road capability paired with luxury truck comfort and clever storage
+REV022,EV022,24-05-2024,USA,4.7,Range & Efficiency,"Class-leading range and aerodynamics with a spacious, airy luxury cabin"
+REV023,EV023,11-07-2024,China,4.6,Battery Swap & Luxury,"Battery swap convenience eliminates charging waits, and the lounge-like cabin excels"
+REV024,EV024,09-02-2025,China,4.6,Charging & Tech,800V architecture delivers rapid charging and smart driver assists at a competitive price
+REV025,EV025,25-01-2024,China,4.1,Practically & Value,Good everyday range and straightforward controls for budget-conscious buyers
+REV026,EV026,19-09-2024,China,4.8,Performance & Luxury,Shooting-brake styling with supercar-level acceleration and high-end interior materials
+REV027,EV027,14-03-2024,China,4.2,City Micro-EV,Cute design and ultra-easy parking in congested urban streets at a tiny price
+REV028,EV028,08-12-2023,China,3.9,Urban Mobility,Lightweight aluminum body keeps efficiency high for short daily city errands
+REV029,EV029,17-06-2024,China,4.3,Reto Styling & Comfort,"Charming retro interior and plush seats, though boot space is on the smaller side"
+REV030,EV030,21-04-2024,China,4.1,Cabin Tech,"Large vertical touchscreen and smooth cruising, though software feels busy"
+REV031,EV031,04-03-2025,China,4.4,Space & Value,Generous rear passenger space and clean minimalist cabin for the price segment
+REV032,EV032,02-11-2024,Vietnam,3.7,Warranty & Space,"Spacious SUV with strong warranty coverage, though suspension tuning feels firm"
+REV033,EV033,13-05-2024,China,4.3,Interior Versatility,Flat-folding front seats turn the cabin into a lounge; great family utility
+REV034,EV034,27-01-2025,China,4.2,Compact Value,Frameless doors and tidy city dimensions make it stand out among budget hatchbacks
+REV035,EV035,12-04-2025,China,4.7,Family & Range Extender,Zero range anxiety on long family road trips with plush seats and rear screens
+REV036,EV036,06-02-2024,China,4.1,Budget Commuter,"Unbeatable affordability for short neighborhood trips, though basic in safety tech"
+REV037,EV037,28-03-2025,China,4.8,Ecosystem & Speed,"Seamless smartphone integration, sleek sports sedan stance, and blisteringly fast"
+REV038,EV038,16-05-2025,France,4.7,Design & Fun Factor,Retro-modern styling done right with lively handling and useful V2L capability
+REV039,EV039,19-03-2024,France,4.2,Style & City Agility,Sharp exterior looks and upscale i-Cockpit interior for urban commuters
+REV040,EV040,07-08-2024,Czech Republic,4.6,Practically & Comfort,"Simply clever storage solutions, huge boot, and composed long-distance comfort"
+REV041,EV041,25-06-2024,Italy,4.3,Urban Style, Chic Italian styling and tight turning radius ideal for narrow European streets
+REV042,EV042,11-04-2024,Germany,4.4,Go-Kart Handling,"Thrilling cornering agility and iconic design, best suited for shorter daily commutes"
+REV043,EV043,14-09-2024,Japan,4,All-Weather Capability,"Standard AWD and good ground clearance for snow and trails, though charging is slow."
+REV044,EV044,30-10-2023,Japan,3.8,Craftsmanship & Handling,"Sustainable cork interior and natural steering feel, held back by small battery range"
+REV045,EV045,23-07-2024,South korea,4.7,Luxury & Tech,"Crystal Sphere shifter, biometric entry, and rapid charging in a plush compact SUV"
+REV046,EV046,19-10-2024,USA,4.5,Comfort & Display,"Stunning 33-inch curved LED display and serene, isolated highway ride quality"
+REV047,EV047,10-09-2022,United Kingdom,4.3,Collector Prototype,"Rare engineering showcase with classic Aston elegance, never reached retail sales"
+REV048,EV048,12-01-2024,United Kingdom,4.4,Driving Dynamics,"Engaging chassis balance and timeless design, though charging speed shows its age"
+REV049,EV049,19-02-2025,United Kingdom,4.6,Hyper-suv Performance,"Exotic styling, massive power, and razor-sharp handling for a large electric SUV"
+REV050,EV050,31-08-2024,USA,4.4,Presence & Off-Road,"CrabWalk mode, removable roof panels, and outrageous torque in a massive footprint"

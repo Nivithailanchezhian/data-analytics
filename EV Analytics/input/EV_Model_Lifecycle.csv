@@ -1,0 +1,51 @@
+Vehicle_Id,Market,Launch_Date,First_Sales_Year,Production_Start_Year,Production_End_Year, Discontinued_Year,Current_Status,Lifecycle_Notes
+EV001,India,28-01-2020,2020,2020,-,-,Available,Active/Facelifted
+EV002,India,08-09-2022,2023,2022,-,-,Available,Active/Pro Edition
+EV003,South korea,27-02-2018,2018,2018,-,-,Available,Active / Production
+EV004,South korea,30-03-2021,2021,2021,-,-,Available,Active/Production
+EV005,China,16-11-2018,2019,2018,-,-,Available,Active/Production
+EV006,China,29-08-2021,2022,2021,-,-,Available,Active/Production
+EV007,USA,28-07-2017,2017,2017,-,-,Available,Active/Highland Facelift
+EV008,Japan,06-09-2017,2017,2017,-,-,Available,Active/Production
+EV009,Germany,17-03-2021,2021,2021,-,-,Available,Active/LCI Facelift
+EV010,Germany,23-09-2020,2021,2020,-,-,Available,Active/Production
+EV011,Germany,15-04-2021,2021,2021,-,-,Available,Active/Production
+EV012,Sweden,07-06-2023,2023,2023,-,-,Available,Active/Renamed EX40
+EV013,France,06-09-2021,2022,2022,-,-,Available,Active/Production
+EV014,United Kingdom,12-05-2023,2023,2023,-,-,Available,Active/Production
+EV015,Japan,29-10-2021,2022,2022,-,-,Available,Active/New Launch
+EV016,Germany,14-04-2021,2021,2021,-,-,Available,Active/Production
+EV017,USA,17-11-2019,2020,2020,-,-,Available,Active/Production
+EV018,USA,13-12-2016,2016,2023,-,-,Available,Active/Production
+EV019,Germany,04-09-2019,2019,2019,-,-,Available,Active/Facelifted
+EV020,Sweden,27-02-2019,2020,2020,-,-,Available,Active/Production
+EV021,USA,14-09-2021,2021,2021,-,-,Available,Active/Gen 2 Update
+EV022,USA,09-09-2020,2021,2021,-,-,Available,Active/Production
+EV023,China,09-01-2021,2022,2022,-,-,Available,Active/Production
+EV024,China,09-06-2023,2023,2023,-,-,Available,Active/Production
+EV025,China,07-08-2020,2020,2020,-,-,Available,Active/Production
+EV026,China,16-04-2021,2021,2023,-,-,Available,Active/High Performance
+EV027,China,10-06-2022,2022,2022,-,-,Available,Active/Production
+EV028,China,25-03-2017,2017,2017,-,-,Available,Active/Production
+EV029,China,24-11-2020,2020,2020,-,-,Available,Active/Production
+EV030,China,07-02-2021,2021,2021,-,-,Available,Active/Production
+EV031,China,10-01-2024,2024,2024,-,-,Available,Active/Production
+EV032,Vietnam,06-01-2022,2022,2022,-,-,Available,Active/Production
+EV033,China,29-03-2021,2021,2021,-,-,Available,Active/Production
+EV034,China,07-01-2024,2024,2024,-,-,Available,Active/Production
+EV035,China,18-04-2024,2024,2024,-,-,Available,Active/Production
+EV036,China,24-07-2020,2020,2020,-,-,Available,Active/Production
+EV037,China,28-12-2023,2024,2024,-,-,Available,Active/Production
+EV038,France,26-02-2024,2024,2024,-,-,Available,Active/Production
+EV039,France,19-03-2019,2019,2019,-,-,Available,Active/Facelifted
+EV040,Czech Republic,01-09-2020,2020,2020,-,-,Available,Active/New Battery Update
+EV041,Italy,04-03-2020,2020,2020,-,-,Available,Active/Production
+EV042,Germany,09-07-2019,2020,2019,-,-,Available,Active/New Gen launch
+EV043,Japan,11-11-2021,2022,2022,-,-,Available,Active/Production
+EV044,Japan,23-10-2019,2020,2020,-,-,Available,Active/Production
+EV045,South korea,30-09-2021,2021,2021,-,-,Available,Active/Production
+EV046,USA,21-04-2021,2022,2022,-,-,Available,Active/Production
+EV047,United Kingdom,16-04-2019,2019,2019,2020,2020,Discontinued,Cancelled/Never Sold
+EV048,United Kingdom,01-03-2018,2018,2018,-,2024,Discontinued,Discontinued
+EV049,United Kingdom,29-03-2022,2023,2023,-,-,Available,Active/Production
+EV050,USA,20-10-2020,2021,2021,-,-,Available,Active/Production
